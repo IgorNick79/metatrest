@@ -1,0 +1,1 @@
+<li><details class="mobile-menu-group"><summary class="heading service-name">[+e.title+]<svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#chevron"></use></svg></summary>[+wrap+]<a class="body menu-sub" href="[+url+]">Все: [+e.title+]</a></details></li>

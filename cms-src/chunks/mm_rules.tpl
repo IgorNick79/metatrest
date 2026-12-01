@@ -19,3 +19,15 @@ mm_widget_tags('meta_keywords',','); // Give blog tag editing capabilities to th
 //mm_hideTemplates('0,5,8,9,11,12', '2,3');
 
 //mm_hideTabs('settings, access', '2');
+
+// MetaTrest: content parameters
+mm_createTab('Параметры', 'parameters', '', '', '', '');
+mm_moveFieldsToTab('card_image,project_gallery,project_location,project_customer,project_period,project_tags,object_image,object_large_image,object_type,project_start_date,project_end_date,object_works', 'parameters', '', '');
+
+mm_ddMultipleFields('faq_items', '', '', 'field,textarea', 'Вопрос,Ответ', '300,600', '||', '::');
+mm_createTab('FAQ', 'faq', '', '', '', '');
+mm_moveFieldsToTab('faq_items', 'faq', '', '');
+
+mm_createTab('Этапы', 'stages', '', '8,10', '', '');
+mm_ddMultipleFields('page_stages', '', '8,10', 'field,textarea,image', 'Название,Описание,Картинка', '250,450,200', '||', '::');
+mm_moveFieldsToTab('page_stages', 'stages', '', '8,10');

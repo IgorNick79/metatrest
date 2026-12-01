@@ -151,7 +151,10 @@
     <img class="footer-mark" src="assets/svg/footer-mark.svg" alt="">
   </footer>
   <!-- /shared:footer -->
-<dialog class="case-lightbox" aria-label="Просмотр фотографии"><button type="button" data-case-close aria-label="Закрыть фотографию">Закрыть ×</button><img alt=""><p class="body case-caption"></p></dialog>
+<dialog class="case-lightbox" aria-labelledby="gallery-popup-title">
+  <header class="gallery-popup-header flex align-center"><h2 class="heading gallery-popup-title" id="gallery-popup-title">Фотогалерея объекта</h2><span class="data gallery-popup-count" aria-live="polite"></span><button type="button" data-case-close aria-label="Закрыть фотогалерею"><img src="assets/svg/gallery/close.svg" width="16" height="16" alt=""></button></header>
+  <div class="gallery-popup-body"><div class="gallery-popup-photo-wrap"><figure class="gallery-popup-photo"><img class="gallery-active-image" alt=""><div class="gallery-popup-arrows flex justify-between"><button type="button" data-gallery-prev aria-label="Предыдущее фото"><img src="assets/svg/gallery/left.svg" width="24" height="24" alt=""></button><button type="button" data-gallery-next aria-label="Следующее фото"><img src="assets/svg/gallery/right.svg" width="24" height="24" alt=""></button></div><figcaption class="body gallery-popup-caption" aria-live="polite"></figcaption></figure></div><div class="gallery-popup-previews"><div class="gallery-popup-thumbs" aria-label="Выбрать фотографию"></div></div></div>
+</dialog>
 <!-- shared:estimate-popup -->
 <dialog class="estimate-popup" id="estimate-popup" aria-labelledby="estimate-title" aria-describedby="estimate-description">
   <header class="estimate-popup-header grid"><div class="estimate-popup-intro"><h2 class="heading estimate-title" id="estimate-title" tabindex="-1">Запрос расчёта</h2><p class="body estimate-description" id="estimate-description">Прикрепите ТЗ, проект или ведомость объёмов — это поможет определить состав работ</p></div><div class="estimate-close-column"><button class="estimate-close" type="button" data-estimate-close aria-label="Закрыть запрос расчёта"><picture><source media="(max-width:1024px)" srcset="assets/svg/estimate/close-mobile.svg"><source media="(max-width:1439px)" srcset="assets/svg/estimate/close-compact.svg"><img src="assets/svg/estimate/close.svg" alt=""></picture></button></div></header>

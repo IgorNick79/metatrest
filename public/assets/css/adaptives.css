@@ -736,3 +736,13 @@
   }
   .estimate-popup::backdrop { background-image: url('../svg/estimate/backdrop-1280.svg'); }
 }
+
+@media (1024px < width < 1760px) {
+  .case-lightbox { --gallery-x: 50px; --gallery-y: 32px; --gallery-pad: 32px; --gallery-header: 72px; --gallery-title: 28px; --gallery-caption: 20px; --gallery-caption-height: 72px; --gallery-close: 36px; --gallery-rail: 115px; --gallery-thumb: 72px; --gallery-thumb-pad: 32px; --gallery-arrow: 40px; --gallery-arrow-icon: 20px; --gallery-arrow-pad: 20px; }
+  .case-lightbox::backdrop { background-image: url('../svg/estimate/backdrop-1600.svg'); }
+}
+@media (1024px < width < 1440px) {
+  .case-lightbox { --gallery-x: 40px; --gallery-y: 24px; --gallery-pad: 24px; --gallery-header: 56px; --gallery-title: 24px; --gallery-caption: 16px; --gallery-caption-height: 62px; --gallery-close: 32px; --gallery-rail: 85px; --gallery-thumb: 56px; --gallery-thumb-pad: 24px; --gallery-arrow: 32px; --gallery-arrow-icon: 16px; --gallery-arrow-pad: 16px; }
+  .case-lightbox::backdrop { background-image: url('../svg/estimate/backdrop-1280.svg'); }
+  .gallery-popup-header [data-case-close] img { width: 12px; height: 12px; }
+}

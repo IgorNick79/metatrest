@@ -22,7 +22,8 @@ if (services && services.querySelector('[data-service]')) {
   async function updateImage(control) {
     const version = ++request;
     const source = control || controls[0];
-    preview.dataset.variant = source.dataset.service;
+    preview.dataset.variant = source.dataset.serviceNumber || source.dataset.service;
+    if (preview.matches('a') && source.matches('a')) preview.href = source.href;
     previewNumber.textContent = source.dataset.serviceNumber || source.dataset.service;
     if (!source.dataset.image) {
       if (previewImage) previewImage.remove();
@@ -94,8 +95,10 @@ if (services && services.querySelector('[data-service]')) {
     control.addEventListener('pointerenter', event => {
       if (!mobileLayout.matches && event.pointerType === 'mouse') showDesktopService(control);
     });
-    control.addEventListener('click', () => {
+    control.addEventListener('focus', () => { if (!mobileLayout.matches) showDesktopService(control); });
+    control.addEventListener('click', event => {
       if (mobileLayout.matches) {
+        event.preventDefault();
         showMobileService(control === mobileSelected ? null : control);
       } else {
         desktopSelected = control;
@@ -104,7 +107,7 @@ if (services && services.querySelector('[data-service]')) {
     });
   }
   services.addEventListener('pointerleave', event => {
-    if (!mobileLayout.matches && event.pointerType === 'mouse') showDesktopService(desktopSelected || (currentDesktop ? controls[0] : null));
+    if (!mobileLayout.matches && event.pointerType === 'mouse') showDesktopService(desktopSelected || currentDesktop || controls[0]);
   });
   mobileLayout.addEventListener('change', syncServiceLayout);
   syncServiceLayout();
@@ -185,6 +188,13 @@ if (estimatePopup) {
   const estimateStatus = estimatePopup.querySelector('.estimate-form-status');
   const attachment = estimateForm.elements.attachment;
   const filename = estimatePopup.querySelector('.estimate-file-name');
+  const success = document.createElement('section');
+  success.className = 'estimate-success';
+  success.hidden = true;
+  success.setAttribute('role', 'status');
+  success.innerHTML = '<h2 class="heading estimate-title" tabindex="-1">Заявка отправлена</h2><p class="body large">Спасибо за обращение! Мы свяжемся с вами по указанным контактам.</p><button class="button button--primary label" type="button"><span class="button-text">Закрыть</span><span class="button-icon" aria-hidden="true">×</span></button>';
+  estimateForm.after(success);
+  success.querySelector('button').addEventListener('click', () => estimatePopup.close());
   let estimateOpener = null;
   let backdropPress = false;
   const syncEstimateFields = () => {
@@ -199,6 +209,9 @@ if (estimatePopup) {
     if (!opener || estimatePopup.open) return;
     event.preventDefault();
     estimateOpener = opener;
+    success.hidden = true;
+    estimateForm.hidden = false;
+    estimatePopup.classList.remove('estimate-sent');
     estimateStatus.hidden = true;
     estimateStatus.textContent = '';
     estimatePopup.showModal();
@@ -230,11 +243,33 @@ if (estimatePopup) {
     filename.hidden = !filename.textContent;
     if (error) attachment.reportValidity();
   });
-  estimateForm.addEventListener('submit', event => {
+  estimateForm.addEventListener('submit', async event => {
     event.preventDefault();
-    estimateStatus.textContent = 'Отправка заявок пока не подключена.';
+    const submit = estimateForm.querySelector('[type="submit"]');
+    submit.disabled = true;
     estimateStatus.hidden = false;
-    estimateStatus.scrollIntoView({ block: 'nearest' });
+    estimateStatus.textContent = 'Отправляем…';
+    try {
+      const tokenResponse = await fetch('/includes/do_action.php', {credentials:'same-origin'});
+      const token = await tokenResponse.json();
+      const data = new FormData(estimateForm); data.set('token', token.token);
+      data.set('page_url', location.href);
+      data.set('page_title', document.title);
+      const response = await fetch('/includes/do_action.php', {method:'POST', body:data, credentials:'same-origin'});
+      const result = await response.json();
+      estimateStatus.textContent = result.message;
+      if (response.ok && result.ok) {
+        estimateForm.reset();
+        attachment.setCustomValidity(''); filename.textContent = ''; filename.hidden = true;
+        estimateForm.hidden = true; success.hidden = false;
+        estimatePopup.classList.add('estimate-sent');
+        success.querySelector('h2').focus({preventScroll:true});
+      }
+    } catch {
+      estimateStatus.textContent = 'Не удалось отправить заявку. Попробуйте позже или позвоните нам.';
+    } finally { submit.disabled = false; }
+    estimateStatus.hidden = !success.hidden;
+    if (success.hidden) estimateStatus.scrollIntoView({ block: 'nearest' });
   });
 }
 
@@ -347,14 +382,48 @@ if (casePage) {
   galleryRange.addEventListener('input', () => { gallery.scrollLeft = galleryLimit() * galleryRange.value / 1000; });
   new ResizeObserver(syncGalleryRange).observe(gallery);
   const lightbox = casePage.querySelector('.case-lightbox');
-  for (const photo of gallery.querySelectorAll('[data-case-photo]')) photo.addEventListener('click', event => {
-    event.preventDefault();
-    lightbox.querySelector('img').src = photo.href;
-    lightbox.querySelector('img').alt = photo.querySelector('img').alt;
-    lightbox.querySelector('p').textContent = photo.querySelector('.case-caption').textContent;
-    lightbox.showModal();
+  const photos = [...gallery.querySelectorAll('[data-case-photo]')];
+  const thumbs = lightbox.querySelector('.gallery-popup-thumbs');
+  let photoIndex = 0;
+  let galleryOpener = null;
+  const showPhoto = index => {
+    photoIndex = (index + photos.length) % photos.length;
+    const photo = photos[photoIndex];
+    const image = lightbox.querySelector('.gallery-active-image');
+    image.src = photo.href;
+    image.alt = photo.querySelector('img').alt;
+    lightbox.querySelector('.gallery-popup-caption').textContent = photo.querySelector('.case-caption').textContent;
+    lightbox.querySelector('.gallery-popup-count').textContent = `${photoIndex + 1} / ${photos.length}`;
+    [...thumbs.children].forEach((button, i) => button.setAttribute('aria-pressed', String(i === photoIndex)));
+    thumbs.children[photoIndex]?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  };
+  photos.forEach((photo, index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('aria-label', `Фото ${index + 1}: ${photo.querySelector('img').alt}`);
+    const preview = document.createElement('span');
+    const image = photo.querySelector('img').cloneNode();
+    image.alt = '';
+    preview.append(image); button.append(preview); thumbs.append(button);
+    button.addEventListener('click', () => showPhoto(index));
+    photo.addEventListener('click', event => {
+      event.preventDefault(); galleryOpener = photo;
+      lightbox.showModal(); document.documentElement.classList.add('gallery-open');
+      showPhoto(index);
+    });
+  });
+  lightbox.querySelector('[data-gallery-prev]').addEventListener('click', () => showPhoto(photoIndex - 1));
+  lightbox.querySelector('[data-gallery-next]').addEventListener('click', () => showPhoto(photoIndex + 1));
+  lightbox.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault(); showPhoto(photoIndex + (event.key === 'ArrowRight' ? 1 : -1));
+    }
   });
   lightbox.querySelector('[data-case-close]').addEventListener('click', () => lightbox.close());
+  lightbox.addEventListener('close', () => {
+    document.documentElement.classList.remove('gallery-open');
+    galleryOpener?.focus({ preventScroll: true });
+  });
   const shareURL = new URL(location.href);
   shareURL.hash = '';
   casePage.querySelector('[data-case-share="telegram"]').href = 'https://t.me/share/url?url=' + encodeURIComponent(shareURL.href) + '&text=' + encodeURIComponent(document.title);
@@ -398,4 +467,150 @@ if (warehouseWorks) {
   });
   mobileLayout.addEventListener('change', renderWarehouseWorks);
   renderWarehouseWorks();
+}
+
+
+// Partners move only while hovered; keep the current position when paused.
+for (const panel of document.querySelectorAll('.partners-panel')) {
+  const rows = [...panel.querySelectorAll('.partners-row')];
+  const tracks = rows.map(row => {
+    const originals = [...row.children];
+    for (let copy = 0; copy < 2; copy++) {
+      for (const tile of originals) {
+        const clone = tile.cloneNode(true);
+        clone.setAttribute('aria-hidden', 'true');
+        clone.querySelectorAll('a, button, [tabindex]').forEach(el => el.setAttribute('tabindex', '-1'));
+        row.append(clone);
+      }
+    }
+    return { row, count: originals.length, offset: 0 };
+  });
+  let frame = 0;
+  let previous = 0;
+  let hovered = false;
+  function stop() {
+    cancelAnimationFrame(frame);
+    frame = 0;
+    previous = 0;
+  }
+  function tick(now) {
+    const elapsed = previous ? Math.min(now - previous, 50) / 1000 : 0;
+    previous = now;
+    for (const track of tracks) {
+      const first = track.row.children[0];
+      const next = track.row.children[track.count];
+      const cycle = next && first ? next.offsetLeft - first.offsetLeft : 0;
+      if (cycle > 0) {
+        track.offset = (track.offset + elapsed * 28) % cycle;
+        track.row.style.transform = `translateX(${track.offset}px)`;
+      }
+    }
+    frame = requestAnimationFrame(tick);
+  }
+  function start() {
+    if (hovered && !document.hidden && !reducedMotion.matches && !frame) frame = requestAnimationFrame(tick);
+  }
+  panel.addEventListener('pointerenter', event => {
+    if (event.pointerType !== 'mouse') return;
+    hovered = true;
+    start();
+  });
+  panel.addEventListener('pointerleave', () => { hovered = false; stop(); });
+  document.addEventListener('visibilitychange', () => { stop(); start(); });
+  reducedMotion.addEventListener('change', () => { stop(); start(); });
+}
+
+// Catalog photo previews share the project gallery dialog.
+const catalogViewer = document.querySelector('.projects-page .case-lightbox, .catalog-page:not(.case-page) .case-lightbox');
+if (catalogViewer) {
+  let items = [], selected = 0, opener;
+  const rail = catalogViewer.querySelector('.gallery-popup-thumbs');
+  function renderCatalogPhoto(index) {
+    selected = (index + items.length) % items.length;
+    const source = items[selected].querySelector('img');
+    const image = catalogViewer.querySelector('.gallery-active-image');
+    image.src = items[selected].href; image.alt = source.alt;
+    catalogViewer.querySelector('.gallery-popup-caption').textContent = source.alt;
+    catalogViewer.querySelector('.gallery-popup-count').textContent = `${selected + 1} / ${items.length}`;
+    [...rail.children].forEach((button, i) => button.setAttribute('aria-pressed', String(i === selected)));
+  }
+  for (const group of document.querySelectorAll('.catalog-project-photos')) {
+    const photos = [...group.querySelectorAll('a')];
+    photos.forEach((photo, index) => photo.addEventListener('click', event => {
+      event.preventDefault(); items = photos; opener = photo; rail.replaceChildren();
+      photos.forEach((entry, i) => {
+        const button = document.createElement('button'); button.type = 'button'; button.setAttribute('aria-label', `Фото ${i + 1}`);
+        const span = document.createElement('span'); span.append(entry.querySelector('img').cloneNode()); button.append(span); rail.append(button);
+        button.addEventListener('click', () => renderCatalogPhoto(i));
+      });
+      renderCatalogPhoto(index); catalogViewer.showModal(); document.documentElement.classList.add('gallery-open');
+    }));
+  }
+  catalogViewer.querySelector('[data-gallery-prev]').addEventListener('click', () => renderCatalogPhoto(selected - 1));
+  catalogViewer.querySelector('[data-gallery-next]').addEventListener('click', () => renderCatalogPhoto(selected + 1));
+  catalogViewer.querySelector('[data-case-close]').addEventListener('click', () => catalogViewer.close());
+  catalogViewer.addEventListener('keydown', event => { if (['ArrowLeft','ArrowRight'].includes(event.key)) { event.preventDefault(); renderCatalogPhoto(selected + (event.key === 'ArrowRight' ? 1 : -1)); } });
+  catalogViewer.addEventListener('close', () => { document.documentElement.classList.remove('gallery-open'); opener?.focus({preventScroll:true}); });
+}
+
+
+// Russian telephone mask shared by popup and page forms.
+function phone_mask(input) {
+  input.classList.add('phone_mask');
+  input.inputMode = 'tel';
+  input.placeholder = '+7 (___) ___-__-__';
+  function format() {
+    let digits = input.value.replace(/\D/g, '');
+    if (digits.startsWith('7') || digits.startsWith('8')) digits = digits.slice(1);
+    digits = digits.slice(0, 10);
+    let value = digits ? '+7 (' + digits.slice(0, 3) : '';
+    if (digits.length >= 3) value += ') ';
+    if (digits.length > 3) value += digits.slice(3, 6);
+    if (digits.length > 6) value += '-' + digits.slice(6, 8);
+    if (digits.length > 8) value += '-' + digits.slice(8, 10);
+    input.value = value;
+    input.setCustomValidity(value && digits.length !== 10 ? 'Введите телефон полностью: +7 и 10 цифр.' : '');
+  }
+  input.addEventListener('input', event => {
+    // Remove a digit when backspace reaches a formatting separator.
+    if (event.inputType === 'deleteContentBackward' && /[) -]$/.test(input.value)) {
+      input.value = input.value.replace(/[) -]+$/, '').slice(0, -1);
+    }
+    format();
+  });
+  input.addEventListener('blur', format);
+  input.form?.addEventListener('reset', () => input.setCustomValidity(''));
+  if (input.value) format();
+}
+document.querySelectorAll('input[type="tel"], input.phone_mask').forEach(phone_mask);
+
+// Embedded request forms use the same protected endpoint as the popup.
+for (const form of document.querySelectorAll('form.request-form')) {
+  const status = document.createElement('p');
+  status.className = 'body request-form-status'; status.setAttribute('role', 'status'); status.hidden = true; form.append(status);
+  const file = form.querySelector('[type="file"]');
+  file?.addEventListener('change', () => {
+    const selected = file.files[0];
+    file.setCustomValidity(selected && selected.size > 20 * 1024 * 1024 ? 'Размер файла не должен превышать 20 МБ.' : selected && !/\.(pdf|docx?|xlsx?|zip)$/i.test(selected.name) ? 'Недопустимый формат файла.' : '');
+    file.reportValidity();
+  });
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    const submit = form.querySelector('[type="submit"]');
+    if (!submit || submit.disabled) return;
+    submit.disabled = true; status.hidden = false; status.textContent = 'Отправляем…';
+    try {
+      const token = await (await fetch('/includes/do_action.php', {credentials:'same-origin'})).json();
+      const data = new FormData(form); data.set('token', token.token); data.set('page_url', location.href); data.set('page_title', document.title);
+      const response = await fetch('/includes/do_action.php', {method:'POST', body:data, credentials:'same-origin'});
+      const result = await response.json(); status.textContent = result.message;
+      if (response.ok && result.ok) {
+        form.reset();
+        const success = document.createElement('section'); success.className = 'estimate-success'; success.setAttribute('role','status');
+        success.innerHTML = '<h2 class="heading section" tabindex="-1">Заявка отправлена</h2><p class="body large">Спасибо! Мы свяжемся с вами по указанным контактам.</p>';
+        form.after(success); form.hidden = true; success.querySelector('h2').focus({preventScroll:true});
+      }
+    } catch { status.textContent = 'Не удалось отправить заявку. Попробуйте позже или позвоните нам.'; }
+    finally { submit.disabled = false; }
+  });
 }

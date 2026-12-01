@@ -1,25 +1,14 @@
-
-  <footer class="site-footer wrap">
+<footer class="site-footer wrap">
     <div class="footer-top">
       <nav class="footer-nav grid label caps" aria-label="Навигация в подвале">
-        <ul class="footer-links flex flex-column">
-          <li class="flex"><span class="footer-index" aria-hidden="true">1.1</span><span>Склады</span></li>
-          <li class="flex"><span class="footer-index" aria-hidden="true">1.2</span><span>Заводы и цеха</span></li>
-          <li class="flex"><span class="footer-index" aria-hidden="true">1.3</span><span>Промышленные ангары</span></li>
-          <li class="flex"><span class="footer-index" aria-hidden="true">1.4</span><span>Торговые объекты</span></li>
-          <li class="flex"><span class="footer-index" aria-hidden="true">1.5</span><span>Фитнес-залы</span></li>
-          <li class="flex"><span class="footer-index" aria-hidden="true">1.6</span><span>Выставочные центры</span></li>
-          <li class="flex"><span class="footer-index" aria-hidden="true">1.7</span><span>Культурные пространства</span></li>
-        </ul>
-        <ul class="footer-links flex flex-column">
-[!DocLister? &parents=`3` &depth=`1` &orderBy=`c.menuindex ASC,c.id ASC` &showNoPublish=`0` &display=`0` &tvList=`card_image` &prepare=`MetaTrestCardData` &tpl=`@CODE:<li class="flex"><span class="footer-index" aria-hidden="true">2.[+iteration+]</span><a href="[~3~]#service-[+id+]">[+card_pagetitle+]</a></li>` !]
-</ul>
+        <ul class="footer-links flex flex-column">[!DocLister? &parents=`16` &depth=`1` &display=`0` &orderBy=`menuindex ASC,id ASC` &prepare=`MetaTrestListingData` &tpl=`@CODE:<li class="flex"><span class="footer-index">1.[+iteration+]</span><a href="[~[+id+]~]">[+safe_pagetitle+]</a></li>` !]</ul>
+        <ul class="footer-links flex flex-column">[!DocLister? &parents=`3` &depth=`1` &display=`0` &orderBy=`menuindex ASC,id ASC` &prepare=`MetaTrestListingData` &tpl=`@CODE:<li class="flex"><span class="footer-index">2.[+iteration+]</span><a href="[~[+id+]~]">[+safe_pagetitle+]</a></li>` !]</ul>
         <ul class="footer-links flex flex-column">
           <li class="flex"><span class="footer-index" aria-hidden="true">3.1</span><a href="[~1~]#about-title">О компании</a></li>
           <li class="flex"><span class="footer-index" aria-hidden="true">3.2</span><a href="[~2~]">Проекты</a></li>
-          <li class="flex"><span class="footer-index" aria-hidden="true">3.3</span><span>Тендеры</span></li>
-          <li class="flex"><span class="footer-index" aria-hidden="true">3.4</span><a href="#footer-contacts">Контакты</a></li>
-          <li class="flex"><span class="footer-index" aria-hidden="true">3.5</span><span>Запросить расчёт</span></li>
+          <li class="flex"><span class="footer-index" aria-hidden="true">3.3</span><a href="[~21~]">Тендеры</a></li>
+          <li class="flex"><span class="footer-index" aria-hidden="true">3.4</span><a href="[~20~]">Контакты</a></li>
+          <li class="flex"><span class="footer-index" aria-hidden="true">3.5</span><button type="button" data-estimate-open aria-haspopup="dialog" aria-controls="estimate-popup">Запросить расчёт</button></li>
         </ul>
         <ul class="footer-links flex flex-column">
           <li class="flex"><span class="footer-index" aria-hidden="true">4.1</span><span>Политика конфиденциальности</span></li>
@@ -56,4 +45,3 @@
     </div>
     <img class="footer-mark" src="/assets/svg/footer-mark.svg" alt="">
   </footer>
-  

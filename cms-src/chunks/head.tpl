@@ -1,0 +1,1 @@
+[!if? &is=`[*longtitle*]:isempty` &then=`[*pagetitle*]` &else=`[*longtitle*]` !]

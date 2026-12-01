@@ -1,36 +1,44 @@
 <!doctype html>
 <html lang="ru">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  [!DocLister? &documents=`[*id*]` &idType=`documents` &tvList=`meta_title,meta_description,meta_robots` &tpl=`@FILE:metatrest/seo-head` !]
-  <link rel="stylesheet" href="/assets/css/global.css">
-  <link rel="stylesheet" href="/assets/css/adaptives.css">
-  <link rel="stylesheet" href="/assets/css/mobile.css">
-  <script src="/assets/js/main.js" defer></script>
-</head>
-<body class="home-page frontend-page">
-  {{Header}}
+{{Header? &pageTitle=`МетаТрест — строительная компания` &bodyClass=`home-page frontend-page`}}
 
-  
-  <main>
-    <section class="hero-screen" aria-labelledby="hero-title">
-      <div class="hero-media wrap" aria-hidden="true">
-        <img class="cover" src="/assets/img/hero.png" alt="">
-      </div>
-      <div class="hero-panel flex flex-column">
-        <div class="hero-copy flex flex-column">
-          <h1 class="display hero" id="hero-title">[!DocLister? &documents=`[*id*]` &idType=`documents` &tvList=`meta_title,meta_description,meta_robots` &tpl=`@FILE:metatrest/seo-h1` !]</h1>
-          <p class="body large">Строительная компания с собственной производственной базой в Москве <br>и Санкт-Петербурге. Работаем на объектах СЗФО <br class="mobile-break">с 2020 года.</p>
-          <div class="hero-actions flex flex-wrap">
-            <a class="button button-primary label button-caption-lg" href="[~2~]#request-title">
+  <!-- shared:mobile-menu -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Основная навигация" hidden>
+    <nav class="mobile-menu-nav" aria-label="Мобильная навигация">[!DLMenu? &parents=`0` &maxDepth=`2` &showParent=`0` &outerTpl=`MobileMenuOuter` &innerTpl=`MobileMenuInner` &rowTpl=`MobileMenuRow` &parentRowTpl=`MobileMenuParent` &innerRowTpl=`MobileMenuChild` &orderBy=`menuindex ASC, id ASC` !]</nav>
+    <div class="mobile-menu-actions flex flex-column" data-menu-actions>
+            <button class="button button--primary label button-caption-lg" type="button" data-estimate-open aria-haspopup="dialog" aria-controls="estimate-popup">
   <span class="button-text">Запросить расчёт</span>
   <span class="button-icon"><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#arrow-link"></use></svg></span>
-</a>
-            <span class="button button-outline label button-caption-lg" role="link" aria-disabled="true">
+</button>
+            <button disabled aria-disabled="true" title="Документ пока не добавлен" class="button button--secondary label button-caption-lg" type="button">
   <span class="button-text">Скачать наши проекты <svg class="icon pdf-badge" aria-hidden="true"><use href="/assets/svg/sprite.svg#pdf-badge"></use></svg></span>
   <span class="button-icon"><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#arrow-download"></use></svg></span>
-</span>
+</button>
+          </div>
+    <div class="mobile-menu-contacts flex flex-column">
+      <div class="mobile-menu-contact-lines flex flex-column" data-menu-contacts></div>
+      <div data-menu-socials></div>
+    </div>
+  </div>
+  <!-- /shared:mobile-menu -->
+  <main>{{Breadcrumbs}}
+    <section class="hero-screen" aria-labelledby="hero-title">
+      <div class="hero-media wrap" aria-hidden="true">
+        <img class="cover" src="/assets/img/hero.webp" alt="">
+      </div>
+      <div class="hero-panel glass flex flex-column">
+        <div class="hero-copy flex flex-column">
+          <h1 class="display hero" id="hero-title">{{head}}</h1>
+          <p class="body large">Строительная компания с собственной производственной базой в Москве <br>и Санкт-Петербурге. Работаем на объектах СЗФО <br class="mobile-break">с 2020 года.</p>
+          <div class="hero-actions flex flex-wrap">
+            <button class="button button--primary label button-caption-lg" type="button" data-estimate-open aria-haspopup="dialog" aria-controls="estimate-popup">
+  <span class="button-text">Запросить расчёт</span>
+  <span class="button-icon"><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#arrow-link"></use></svg></span>
+</button>
+            <button disabled aria-disabled="true" title="Документ пока не добавлен" class="button button--secondary label button-caption-lg" type="button">
+  <span class="button-text">Скачать наши проекты <svg class="icon pdf-badge" aria-hidden="true"><use href="/assets/svg/sprite.svg#pdf-badge"></use></svg></span>
+  <span class="button-icon"><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#arrow-download"></use></svg></span>
+</button>
           </div>
         </div>
         <ul class="hero-stats flex justify-between nowrap">
@@ -49,111 +57,9 @@
         </ul>
       </div>
     </section>
-    <section class="build-section wrap" aria-labelledby="build-title">
-      <div class="section-heading flex align-end justify-between">
-        <h2 class="heading section" id="build-title">Строим под ключ</h2>
-        <a class="section-link label caps caps-link" href="#build-items"><span class="flex align-center"><b>Все объекты строительства</b><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#section-link"></use></svg></span></a>
-      </div>
-      <ul id="build-items" class="build-track flex" data-scroll-track tabindex="0" aria-label="Типы объектов">
-        <li class="build-card build-warehouse grid">
-          <div class="build-card-media">
-            <img src="/assets/img/build-warehouse.png" alt="">
-          </div>
-          <div class="build-card-content flex flex-column">
-            <div class="build-card-heading flex flex-column align-start flex-grow">
-              <h3 class="heading card">Склады и<br>логистические комплексы</h3>
-              <span class="build-tag label tag">Промышленные объекты</span>
-            </div>
-            <div class="build-card-footer flex align-center justify-between label button-caption">
-              <span>Подробнее об объектах</span>
-              <span class="build-card-arrow flex align-center justify-center"><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#arrow-link"></use></svg></span>
-            </div>
-          </div>
-        </li>
-        <li class="build-card build-retail grid">
-          <div class="build-card-media">
-            <img src="/assets/img/build-retail.png" alt="">
-          </div>
-          <div class="build-card-content flex flex-column">
-            <div class="build-card-heading flex flex-column align-start flex-grow">
-              <h3 class="heading card">Торговые<br>и коммерческие объекты</h3>
-              <span class="build-tag label tag">Коммерческие объекты</span>
-            </div>
-            <div class="build-card-footer flex align-center justify-between label button-caption">
-              <span>Подробнее об объектах</span>
-              <span class="build-card-arrow flex align-center justify-center"><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#arrow-link"></use></svg></span>
-            </div>
-          </div>
-        </li>
-        <li class="build-card build-sports grid">
-          <div class="build-card-media">
-            <img src="/assets/img/build-sports.png" alt="">
-          </div>
-          <div class="build-card-content flex flex-column">
-            <div class="build-card-heading flex flex-column align-start flex-grow">
-              <h3 class="heading card">Фитнес-залы и<br>спортивные объекты</h3>
-              <span class="build-tag label tag">Коммерческие объекты</span>
-            </div>
-            <div class="build-card-footer flex align-center justify-between label button-caption">
-              <span>Подробнее об объектах</span>
-              <span class="build-card-arrow flex align-center justify-center"><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#arrow-link"></use></svg></span>
-            </div>
-          </div>
-        </li>
-        <li class="build-card build-industrial grid">
-          <div class="build-card-media">
-            <img src="/assets/img/build-industrial.png" alt="">
-          </div>
-          <div class="build-card-content flex flex-column">
-            <div class="build-card-heading flex flex-column align-start flex-grow">
-              <h3 class="heading card">Культурные<br>пространства</h3>
-              <span class="build-tag label tag">Коммерческие объекты</span>
-            </div>
-            <div class="build-card-footer flex align-center justify-between label button-caption">
-              <span>Подробнее об объектах</span>
-              <span class="build-card-arrow flex align-center justify-center"><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#arrow-link"></use></svg></span>
-            </div>
-          </div>
-        </li>
-        <li class="build-card build-public grid">
-          <div class="build-card-media">
-            <img src="/assets/img/build-public.png" alt="">
-          </div>
-          <div class="build-card-content flex flex-column">
-            <div class="build-card-heading flex flex-column align-start flex-grow">
-              <h3 class="heading card">Выставочные<br>центры</h3>
-              <span class="build-tag label tag">Коммерческие объекты</span>
-            </div>
-            <div class="build-card-footer flex align-center justify-between label button-caption">
-              <span>Подробнее об объектах</span>
-              <span class="build-card-arrow flex align-center justify-center"><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#arrow-link"></use></svg></span>
-            </div>
-          </div>
-        </li>
-      </ul>
-      <div class="build-scroll" hidden><input type="range" min="0" max="1000" value="0" aria-label="Прокрутка типов объектов"></div>
-    </section>
-    <section class="services-section wrap" aria-labelledby="services-title">
-      <div class="section-heading flex align-end justify-between">
-        <h2 class="heading section" id="services-title">Наши услуги</h2>
-        <a class="section-link label caps caps-link" href="[~3~]"><span class="flex align-center"><b>Все услуги</b><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#section-link"></use></svg></span></a>
-      </div>
-      <div class="services-grid grid" data-services>
-        <ol id="services-items" class="services-list grid">
-[!DocLister? &parents=`3` &depth=`1` &orderBy=`c.menuindex ASC,c.id ASC` &showNoPublish=`0` &display=`7` &tvList=`card_image` &prepare=`MetaTrestCardData` &tpl=`ServiceHomeItem` !]
-</ol>
-        [!DocLister? &parents=`3` &depth=`1` &orderBy=`c.menuindex ASC,c.id ASC` &showNoPublish=`0` &display=`1` &tvList=`card_image` &prepare=`MetaTrestCardData` &tpl=`ServiceHomePreview` !]
-      </div>
-    </section>
-    <section class="projects-section wrap" aria-labelledby="projects-title">
-      <div class="section-heading flex align-end justify-between">
-        <h2 class="heading section" id="projects-title">Другие наши проекты</h2>
-        <a class="section-link label caps caps-link" href="[~2~]"><span class="flex align-center"><b>Все проекты</b><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#section-link"></use></svg></span></a>
-      </div>
-      <div id="projects-items" class="projects-grid grid" data-scroll-track tabindex="0" role="group" aria-label="Проекты">
-[!DocLister? &parents=`2` &depth=`1` &orderBy=`c.menuindex ASC,c.id ASC` &showNoPublish=`0` &display=`3` &tvList=`card_image,project_gallery,project_location,project_customer,project_period,project_tags` &prepare=`MetaTrestCardData` &tpl=`ProjectHomeCard` !]
-</div>
-    </section>
+[!DocLister? &parents=`16` &depth=`1` &display=`0` &orderBy=`menuindex ASC, id ASC` &tvList=`object_image,object_type` &prepare=`MetaTrestBuildData` &tpl=`BuildBody` &ownerTPL=`BuildBlock` !]
+[!DocLister? &parents=`3` &depth=`1` &display=`0` &orderBy=`menuindex ASC, id ASC` &tvList=`object_image` &prepare=`MetaTrestServicesData` &tpl=`ServicesBody` &ownerTPL=`ServicesBlock` !]
+[!DocLister? &parents=`35` &depth=`1` &display=`3` &orderBy=`menuindex ASC, id ASC` &tvList=`object_image,project_start_date,project_end_date` &prepare=`MetaTrestProjectsData` &tpl=`ProjectsBody` &ownerTPL=`ProjectsBlock` !]
     <section class="partners-section wrap" aria-labelledby="partners-title">
       <div class="section-heading flex align-end">
         <h2 class="heading section" id="partners-title">Партнёры и клиенты</h2>
@@ -213,6 +119,27 @@
       </div>
     </section>
   </main>
+  <!-- shared:footer -->
   {{Footer}}
+  <!-- /shared:footer -->
+<!-- shared:estimate-popup -->
+<dialog class="estimate-popup" id="estimate-popup" aria-labelledby="estimate-title" aria-describedby="estimate-description">
+  <header class="estimate-popup-header grid"><div class="estimate-popup-intro"><h2 class="heading estimate-title" id="estimate-title" tabindex="-1">Запрос расчёта</h2><p class="body estimate-description" id="estimate-description">Прикрепите ТЗ, проект или ведомость объёмов — это поможет определить состав работ</p></div><div class="estimate-close-column"><button class="estimate-close" type="button" data-estimate-close aria-label="Закрыть запрос расчёта"><picture><source media="(max-width:1024px)" srcset="/assets/svg/estimate/close-mobile.svg"><source media="(max-width:1439px)" srcset="/assets/svg/estimate/close-compact.svg"><img src="/assets/svg/estimate/close.svg" alt=""></picture></button></div></header>
+  <form class="estimate-form flex flex-column" aria-label="Запрос расчёта" enctype="multipart/form-data" action="/includes/do_action.php" method="post"><label class="form-honeypot" aria-hidden="true">Сайт<input name="website" autocomplete="off" tabindex="-1"></label>
+    <div class="request-fields grid">
+      <label class="request-field flex flex-column"><span class="label field">Компания <span class="required">*</span></span><input class="body field" name="organization" autocomplete="organization" placeholder="Название организации" required></label>
+      <label class="request-field flex flex-column"><span class="label field"><span class="estimate-desktop">ФИО</span><span class="estimate-mobile">Имя</span> <span class="required">*</span></span><input class="body field" name="name" autocomplete="name" placeholder="Фамилия, имя" data-estimate-name required></label>
+      <label class="request-field flex flex-column"><span class="label field">Телефон <span class="required">*</span></span><input class="body field" type="tel" name="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></label>
+      <label class="request-field estimate-desktop flex flex-column"><span class="label field">Email <span class="required">*</span></span><input class="body field" type="email" name="email" autocomplete="email" placeholder="name@company.ru" data-estimate-desktop required></label>
+      <label class="request-field estimate-desktop flex flex-column"><span class="label field">Объект / адрес</span><input class="body field" name="object" placeholder="Наименование, город" data-estimate-desktop></label>
+      <label class="request-field estimate-mobile flex flex-column"><span class="label field">Тип объекта</span><span class="request-select-value flex align-center"><select class="body field" name="object" data-estimate-mobile disabled><option value="">Выберите</option></select><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#chevron"></use></svg></span></label>
+      <label class="request-field flex flex-column"><span class="label field">Вид работ</span><span class="request-select-value flex align-center"><select class="body field" name="work"><option value="">Склады и логистические комплексы</option><option>Металлоконструкции</option><option>Шпунтовые работы</option><option>Монолитные работы</option><option>Кровельные работы</option><option>Разработка КМД</option><option>Проектирование</option><option>Авторский контроль</option></select><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#chevron"></use></svg></span></label>
+      <label class="request-field request-field-wide flex flex-column"><span class="label field">Комментарий</span><input class="body field" name="comment" placeholder="Необязательно"></label>
+    </div>
+    <label class="request-upload flex flex-column align-center justify-center"><span class="body estimate-upload-title"><span class="estimate-desktop">Прикрепить файл</span><span class="estimate-mobile">Прикрепить ТЗ или проект</span></span><span class="body file-hint"><span class="estimate-desktop">ТЗ, проект, ведомость объёмов · </span>PDF, DOC, DOCX, XLS, XLSX, ZIP · до 20 МБ</span><input type="file" name="attachment" accept=".pdf,.doc,.docx,.xls,.xlsx,.zip" aria-label="Прикрепить документацию"><span class="body file-hint estimate-file-name" aria-live="polite" hidden></span></label>
+    <div class="request-submit flex flex-column"><label class="request-consent flex"><input type="checkbox" name="consent" required><span class="body consent">Даю <span class="request-policy">согласие на обработку персональных данных</span> в соответствии с <span class="request-policy">Политикой конфиденциальности</span></span></label><button class="button button--primary label button-caption-lg" type="submit"><span class="button-text">Запросить расчёт</span><span class="button-icon"><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#arrow-link"></use></svg></span></button><p class="body estimate-form-status" role="status" hidden></p></div>
+  </form>
+</dialog>
+<!-- /shared:estimate-popup -->
 </body>
 </html>

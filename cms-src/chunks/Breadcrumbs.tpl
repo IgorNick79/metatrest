@@ -1,0 +1,1 @@
+[!DLCrumbs? &showCurrent=`1` &hideMain=`0` &minDocs=`1` &ignoreEmpty=`1` &tpl=`CrumbLink` &tplCurrent=`CrumbCurrent` &ownerTpl=`CrumbOuter` &prepare=`MetaTrestCrumb` !]

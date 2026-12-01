@@ -13,6 +13,13 @@ AddDefaultCharset utf-8
 #Options +FollowSymlinks
 RewriteEngine On
 RewriteBase /
+# Resources in the Basket: redirect before CMS routing
+RewriteCond %{QUERY_STRING} ^(?:.*&)?id=(?:5|6|17|18|19|33)(?:&|$) [NC]
+RewriteRule ^(?:index\.php)?$ /? [R=301,L]
+RewriteCond %{QUERY_STRING} ^(?:.*&)?q=(?:basket(?:%2F|/|&|$)|reconstruction|road\-signs|warehouse|project|service)(?:%2F|/|&|$) [NC]
+RewriteRule ^(?:index\.php)?$ /? [R=301,L]
+RewriteRule ^(?:basket(?:/.*)?|reconstruction/?|road\-signs/?|warehouse/?|project/?|service/?)$ / [R=301,L]
+
 
 # Fix Apache internal dummy connections from breaking [(site_url)] cache
 RewriteCond %{HTTP_USER_AGENT} ^.*internal\ dummy\ connection.*$ [NC]

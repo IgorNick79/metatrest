@@ -1,0 +1,1 @@
+<li class="service-stage flex"><div class="service-stage-copy flex flex-column"><span class="data service-step">[+number+].</span><div><h3 class="heading service-item">[+title+]</h3><p class="body service-copy">[+text+]</p></div></div><div class="service-stage-art service-stage-art-[+index+]" aria-hidden="true">[+image+]</div></li>

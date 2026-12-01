@@ -1,0 +1,1 @@
+<a class="case-photo" href="/[+sg_image+]" data-case-photo><img class="cover" src="/[+sg_image+]" alt="[+e.sg_title+]" loading="lazy"><span class="body case-caption">[+e.sg_title+]</span></a>
