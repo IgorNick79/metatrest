@@ -42,7 +42,12 @@ if($mode==='import'){
   file_put_contents($backup.'/elements.json',json_encode(array_map(static fn($v)=>['table'=>$v['table'],'before'=>$v['before']],$pending),JSON_UNESCAPED_UNICODE|JSON_PRETTY_PRINT|JSON_THROW_ON_ERROR));
   foreach($pending as $item){$table=$item['table'];$field=$item['field'];if($item['id']){$q=$db->prepare("UPDATE `$table_prefix$table` SET `$field`=? WHERE id=?");$q->bind_param('si',$item['content'],$item['id']);}else{$nf=$item['nameField'];$q=$db->prepare("INSERT INTO `$table_prefix$table` (`$nf`,`$field`) VALUES (?,?)");$q->bind_param('ss',$item['name'],$item['content']);}$q->execute();}
   // Rebuild CMS caches through the supported API.
-  unset($db);require MODX_BASE_PATH.'index.php';$modx->clearCache('full');
+  // Bootstrap the CMS in a fresh process: config.inc.php was already loaded here.
+  $bootstrap='define("MODX_API_MODE",true);define("MODX_BASE_PATH",'.var_export(MODX_BASE_PATH,true).');define("MODX_BASE_URL","/");define("MODX_SITE_URL",'.var_export(MODX_SITE_URL,true).');require MODX_BASE_PATH."index.php";$modx->clearCache("full");';
+  $process=proc_open([PHP_BINARY,'-r',$bootstrap],[0=>['pipe','r'],1=>['pipe','w'],2=>['pipe','w']],$pipes);
+  if(!is_resource($process))throw new RuntimeException('Imported, but could not start cache refresh. Clear cache in manager.');
+  fclose($pipes[0]);$output=stream_get_contents($pipes[1]);fclose($pipes[1]);$errors=stream_get_contents($pipes[2]);fclose($pipes[2]);$status=proc_close($process);
+  if($status!==0)throw new RuntimeException('Imported, but cache refresh failed. Clear cache in manager. '.$errors);
  }
  echo count($pending)." elements imported. Run export to refresh file snapshots and manifest.\n";exit;
 }
