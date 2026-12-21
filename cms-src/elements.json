@@ -49,7 +49,7 @@
             "id": 9,
             "name": "Проект",
             "file": "templates/project.tpl",
-            "sha256": "98149e0cd38ec5062a3229042d68c7b6d7e1e40d911ce8ffc918ca218d38dec0"
+            "sha256": "410dcecc66b9979ebc7b207e9d77d35e8820d46db25de0d29f8e0508bde3ba9b"
         },
         {
             "kind": "templates",
