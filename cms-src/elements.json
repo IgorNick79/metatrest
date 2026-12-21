@@ -98,7 +98,7 @@
             "id": 3,
             "name": "Footer",
             "file": "chunks/Footer.tpl",
-            "sha256": "8bcb90b216905e36ca001c6f635b2e0fa99f4f5bd017db03c85545c2a95ed017"
+            "sha256": "3ec69ea4a992e72603cb772d21aa3f50762627b351c306ab6f57c4eb9eeb585e"
         },
         {
             "kind": "chunks",

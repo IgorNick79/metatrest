@@ -39,7 +39,7 @@
         </address>
         <div class="footer-legal flex flex-column label caps">
           <p class="footer-copyright"><span class="footer-copyright-sign">©</span> <span class="footer-legal-copy">2027 ООО «МетаТрест». Все права защищены.<span class="footer-registration"><span class="footer-legal-separator"> &nbsp;·&nbsp; </span>ИНН 7811813176</span><span class="footer-registration"><span class="footer-legal-separator"> &nbsp;·&nbsp; </span>ОГРН 1257800117190</span></span></p>
-          <span class="footer-credit flex align-center">Разработка и дизайн сайта <svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#link-outline"></use></svg></span>
+          <a class="footer-credit flex align-center" href="https://100pixel.ru/" target="_blank" rel="noopener noreferrer">Разработка и дизайн сайта <svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#link-outline"></use></svg></a>
         </div>
       </div>
     </div>

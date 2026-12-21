@@ -649,3 +649,9 @@
   .frontend-page .project-bottom { height: auto; min-height: var(--project-footer, 64px); }
   .frontend-page .project-bottom .project-caption-text { white-space: normal; }
 }
+
+@media (max-width: 1024px) {
+  .frontend-page .footer-socials li,
+  .frontend-page .footer-socials li > a { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+  .frontend-page .footer-socials .icon { flex: 0 0 auto; }
+}

@@ -1472,3 +1472,7 @@ main > .cms-breadcrumbs:first-child { padding-top: calc(var(--header-height) + 1
 .estimate-sent .estimate-popup-intro { visibility: hidden; }
 @media (max-width: 1024px) { .estimate-success { padding: 32px 16px; } }
 .request-form[hidden] { display: none; }
+
+.footer-credit { transition: color .25s ease; }
+.footer-credit:hover, .footer-credit:focus-visible { color: #fff; }
+@media (prefers-reduced-motion: reduce) { .footer-credit { transition: none; } }
