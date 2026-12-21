@@ -631,3 +631,31 @@ for (const form of document.querySelectorAll('form.request-form')) {
     finally { submit.disabled = false; }
   });
 }
+
+// Styled desktop selects; retain native selects for touch devices and form values.
+if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+  document.querySelectorAll('.request-select-value select').forEach(select => {
+    const host = select.closest('.request-select-value');
+    host.classList.add('custom-select-host');
+    const toggle = document.createElement('button'); toggle.type = 'button'; toggle.className = 'custom-select-toggle body field';
+    toggle.setAttribute('aria-haspopup', 'listbox'); toggle.setAttribute('aria-expanded', 'false');
+    const list = document.createElement('div'); list.className = 'custom-select-list'; list.hidden = true; list.setAttribute('role','listbox');
+    const sync = () => { toggle.textContent = select.selectedOptions[0]?.textContent || ''; toggle.disabled = select.disabled; [...list.children].forEach((item,i) => item.setAttribute('aria-selected', String(i === select.selectedIndex))); };
+    function close() { list.hidden = true; toggle.setAttribute('aria-expanded','false'); }
+    [...select.options].forEach((option,index) => {
+      const item = document.createElement('button'); item.type = 'button'; item.className = 'custom-select-option body field'; item.textContent = option.textContent; item.disabled = option.disabled; item.setAttribute('role','option');
+      item.addEventListener('click', () => { select.selectedIndex = index; select.dispatchEvent(new Event('change',{bubbles:true})); sync(); close(); toggle.focus(); });
+      list.append(item);
+    });
+    toggle.addEventListener('click', () => { const open = list.hidden; list.hidden = !open; toggle.setAttribute('aria-expanded',String(open)); if(open) (list.children[select.selectedIndex] || list.firstElementChild)?.focus(); });
+    host.addEventListener('keydown', event => {
+      if(event.key==='Escape'){event.preventDefault();event.stopPropagation();close();toggle.focus();}
+      if(event.key==='ArrowDown'||event.key==='ArrowUp'){event.preventDefault();const items=[...list.children].filter(x=>!x.disabled);if(list.hidden){list.hidden=false;toggle.setAttribute('aria-expanded','true');}const i=items.indexOf(document.activeElement);items[(i+(event.key==='ArrowDown'?1:-1)+items.length)%items.length]?.focus();}
+    });
+    host.addEventListener('focusout', () => setTimeout(() => { if(!host.contains(document.activeElement))close(); },0));
+    document.addEventListener('pointerdown', event => { if(!host.contains(event.target))close(); });
+    select.addEventListener('change',sync); select.form?.addEventListener('reset',()=>setTimeout(sync,0));
+    new MutationObserver(sync).observe(select,{attributes:true,attributeFilter:['disabled']});
+    select.tabIndex=-1;select.classList.add('custom-select-native'); host.append(toggle,list);sync();
+  });
+}

@@ -1476,3 +1476,15 @@ main > .cms-breadcrumbs:first-child { padding-top: calc(var(--header-height) + 1
 .footer-credit { transition: color .25s ease; }
 .footer-credit:hover, .footer-credit:focus-visible { color: #fff; }
 @media (prefers-reduced-motion: reduce) { .footer-credit { transition: none; } }
+
+.custom-select-host { position: relative; }
+.custom-select-native { position: absolute !important; width: 1px !important; height: 1px !important; opacity: 0; pointer-events: none; }
+.custom-select-toggle { width: 100%; text-align: left; background: transparent; color: inherit; border: 0; padding: 0; cursor: pointer; }
+.custom-select-list { position: absolute; z-index: 20; top: calc(100% + 8px); left: 0; right: 0; max-height: 280px; overflow-y: auto; padding: 4px 0; background: #10152f; border: 1px solid #41445a; box-shadow: 0 8px 24px #0005; }
+.custom-select-list[hidden] { display: none; }
+.custom-select-option { display: block; width: 100%; border: 0; border-radius: 0; padding: 10px 12px; text-align: left; color: #fff; background: transparent; }
+.custom-select-option:hover, .custom-select-option:focus-visible { background: #ffffff14; outline: none; }
+.custom-select-option[aria-selected="true"] { color: #e1541b; }
+
+/* Keep page width stable when dialogs lock document scrolling. */
+html { scrollbar-gutter: stable; }
