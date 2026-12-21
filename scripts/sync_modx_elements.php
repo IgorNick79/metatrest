@@ -13,8 +13,12 @@ if($mode==='import'){
  $manifest=json_decode(file_get_contents($manifestPath),true,512,JSON_THROW_ON_ERROR);
  $specs=['templates'=>['site_templates','templatename','content'],'chunks'=>['site_htmlsnippets','name','snippet'],'snippets'=>['site_snippets','name','snippet']];
  $deploy=in_array('--deploy',$argv,true);
+ $only=null;foreach($argv as $arg)if(str_starts_with($arg,'--only='))$only=substr($arg,7);
+ $matched=false;
  $pending=[];$conflicts=[];
  foreach($manifest['elements'] as $entry){
+  if($only!==null&&$entry['file']!==$only)continue;
+  $matched=true;
   $kind=$entry['kind'];if(!isset($specs[$kind]))throw new RuntimeException('Invalid element kind');
   [$table,$nameField,$field]=$specs[$kind];$id=(int)$entry['id'];
   $base=realpath($root.'/cms-src');$file=realpath($base.'/'.$entry['file']);
@@ -36,6 +40,7 @@ if($mode==='import'){
   if(!$deploy&&$dbHash!==$entry['sha256']){$conflicts[]=$entry['file'];continue;}
   $pending[]=['table'=>$table,'field'=>$field,'id'=>$id,'content'=>$content,'before'=>$row];
  }
+ if($only!==null&&!$matched)throw new RuntimeException('Element not found in manifest: '.$only);
  if($conflicts){fwrite(STDERR,"Conflicting changes in DB and files:\n".implode("\n",$conflicts)."\nNothing imported.\n");exit(1);}
  if($pending){
   $backup=$root.'/backups/elements-import-'.date('Ymd-His');mkdir($backup,0777,true);
