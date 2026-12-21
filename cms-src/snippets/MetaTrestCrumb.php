@@ -1,0 +1,1 @@
+if(in_array((int)$data["id"],[33,34,35],true))return false;if((int)$data["id"]===1){$data["title"]="Главная";$data["e.title"]="Главная";}return $data;

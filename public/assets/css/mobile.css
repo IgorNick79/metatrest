@@ -644,3 +644,8 @@
   .gallery-popup-thumbs button { flex: 0 0 72px; height: 72px; padding: 0; border: 1px solid #dbdbd6; border-left: 0; }
   .gallery-popup-thumbs button[aria-pressed="true"] { background-image: url('../svg/gallery/active-mobile.svg'); }
 }
+@media (max-width: 1024px) {
+  .frontend-page .project-caption-text { display: block; -webkit-line-clamp: unset; overflow: visible; }
+  .frontend-page .project-bottom { height: auto; min-height: var(--project-footer, 64px); }
+  .frontend-page .project-bottom .project-caption-text { white-space: normal; }
+}

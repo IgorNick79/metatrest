@@ -31,3 +31,7 @@ mm_moveFieldsToTab('faq_items', 'faq', '', '');
 mm_createTab('Этапы', 'stages', '', '8,10', '', '');
 mm_ddMultipleFields('page_stages', '', '8,10', 'field,textarea,image', 'Название,Описание,Картинка', '250,450,200', '||', '::');
 mm_moveFieldsToTab('page_stages', 'stages', '', '8,10');
+
+mm_createTab('Партнёры', 'partners', '', '4', '', '');
+mm_ddMultipleFields('partners_items', '', '4', 'image,field,field', 'Логотип,Ссылка,Название', '250,350,250', '||', '::');
+mm_moveFieldsToTab('partners_items', 'partners', '', '4');

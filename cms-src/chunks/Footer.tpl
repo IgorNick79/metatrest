@@ -28,9 +28,9 @@
     </div>
     <div class="footer-bottom grid">
       <ul class="footer-socials flex flex-column label caps" aria-label="Социальные сети">
-        <li>ВКонтакте <span class="footer-social-desktop-arrow" aria-hidden="true">↗</span><svg class="icon mobile-only" aria-hidden="true"><use href="/assets/svg/sprite.svg#link-outline"></use></svg></li>
+        
         <li>Макс <span class="footer-social-desktop-arrow" aria-hidden="true">↗</span><svg class="icon mobile-only" aria-hidden="true"><use href="/assets/svg/sprite.svg#link-outline"></use></svg></li>
-        <li>Телеграм <span class="footer-social-desktop-arrow" aria-hidden="true">↗</span><svg class="icon mobile-only" aria-hidden="true"><use href="/assets/svg/sprite.svg#link-outline"></use></svg></li>
+        <li><a href="https://t.me/RS_89K" target="_blank" rel="noopener noreferrer">Телеграм <span class="footer-social-desktop-arrow" aria-hidden="true">↗</span><svg class="icon mobile-only" aria-hidden="true"><use href="/assets/svg/sprite.svg#link-outline"></use></svg></a></li>
       </ul>
       <div class="footer-contacts" id="footer-contacts">
         <address class="footer-address flex flex-column">
@@ -38,7 +38,7 @@
           <p class="body small footer-contact-details"><span class="footer-contact-line"><svg class="icon mobile-only" aria-hidden="true"><use href="/assets/svg/sprite.svg#meta-mail"></use></svg><a href="mailto:MetaTrest@mail.ru">MetaTrest@mail.ru</a></span> <span class="footer-contact-separator" aria-hidden="true">·</span> <span class="footer-contact-line"><svg class="icon mobile-only" aria-hidden="true"><use href="/assets/svg/sprite.svg#meta-pin"></use></svg>пр. Елизарова, д. 34</span></p>
         </address>
         <div class="footer-legal flex flex-column label caps">
-          <p class="footer-copyright"><span class="footer-copyright-sign">©</span> <span class="footer-legal-copy">2026 ООО «МетаТрест». Все права защищены.<span class="footer-registration"><span class="footer-legal-separator"> &nbsp;·&nbsp; </span>ИНН 7800000000</span><span class="footer-registration"><span class="footer-legal-separator"> &nbsp;·&nbsp; </span>ОГРН 0000000000000</span></span></p>
+          <p class="footer-copyright"><span class="footer-copyright-sign">©</span> <span class="footer-legal-copy">2027 ООО «МетаТрест». Все права защищены.<span class="footer-registration"><span class="footer-legal-separator"> &nbsp;·&nbsp; </span>ИНН 7811813176</span><span class="footer-registration"><span class="footer-legal-separator"> &nbsp;·&nbsp; </span>ОГРН 1257800117190</span></span></p>
           <span class="footer-credit flex align-center">Разработка и дизайн сайта <svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#link-outline"></use></svg></span>
         </div>
       </div>

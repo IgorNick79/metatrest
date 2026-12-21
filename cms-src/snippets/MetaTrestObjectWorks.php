@@ -1,0 +1,3 @@
+
+$rid=(int)$modx->documentIdentifier; $raw=$modx->db->getValue($modx->db->query("SELECT v.value FROM ".$modx->getFullTableName("site_tmplvar_contentvalues")." v JOIN ".$modx->getFullTableName("site_tmplvars")." t ON t.id=v.tmplvarid WHERE t.name='object_works' AND v.contentid=".$rid)); $v=['object_works'=>$raw];$ids=array_values(array_filter(array_map('intval',explode('||',$v['object_works']??''))));if(!$ids)return '';
+return $modx->runSnippet('DocLister',['documents'=>implode(',',$ids),'idType'=>'documents','display'=>0,'orderBy'=>'menuindex ASC,id ASC','tvList'=>'object_image','prepare'=>'MetaTrestServicesData','tpl'=>'ObjectWorkBody']);

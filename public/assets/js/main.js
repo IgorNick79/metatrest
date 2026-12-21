@@ -473,12 +473,29 @@ if (warehouseWorks) {
 // Partners move only while hovered; keep the current position when paused.
 for (const panel of document.querySelectorAll('.partners-panel')) {
   const rows = [...panel.querySelectorAll('.partners-row')];
+  for (const row of rows) {
+    const originals = [...row.children];
+    const appendRandom = () => {
+      const clone = originals[Math.floor(Math.random() * originals.length)].cloneNode(true);
+      clone.setAttribute('aria-hidden', 'true');
+      if (clone.matches('a, button, [tabindex]')) clone.setAttribute('tabindex', '-1');
+      clone.querySelectorAll('a, button, [tabindex]').forEach(el => el.setAttribute('tabindex', '-1'));
+      row.append(clone);
+    };
+    if (originals.length) {
+      const gap = parseFloat(getComputedStyle(row).columnGap) || 0;
+      const tileWidth = originals[0].getBoundingClientRect().width || 160;
+      const count = Math.ceil(Math.max(panel.clientWidth, 1920) / (tileWidth + gap)) + 2;
+      while (row.children.length < count) appendRandom();
+    }
+  }
   const tracks = rows.map(row => {
     const originals = [...row.children];
     for (let copy = 0; copy < 2; copy++) {
       for (const tile of originals) {
         const clone = tile.cloneNode(true);
         clone.setAttribute('aria-hidden', 'true');
+        if (clone.matches('a, button, [tabindex]')) clone.setAttribute('tabindex', '-1');
         clone.querySelectorAll('a, button, [tabindex]').forEach(el => el.setAttribute('tabindex', '-1'));
         row.append(clone);
       }

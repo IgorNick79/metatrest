@@ -1,0 +1,1 @@
+return include MODX_BASE_PATH . 'assets/snippets/metatrest/prepare-card.php';

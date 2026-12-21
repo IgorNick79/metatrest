@@ -1,0 +1,531 @@
+{
+    "format": 1,
+    "source": "Evolution CMS element content",
+    "elements": [
+        {
+            "kind": "templates",
+            "id": 3,
+            "name": "Minimal Template",
+            "file": "templates/Minimal_Template.tpl",
+            "sha256": "9dabfbfeb045f4f9b60abe922fffb473ea0b710e04dc1032994881b1ea52a234"
+        },
+        {
+            "kind": "templates",
+            "id": 4,
+            "name": "Главная",
+            "file": "templates/home.tpl",
+            "sha256": "05d0b405a4f5e967fcc0835ce91216706e85390738560daf189728cbd5c28509"
+        },
+        {
+            "kind": "templates",
+            "id": 5,
+            "name": "Проекты",
+            "file": "templates/projects.tpl",
+            "sha256": "fea6053eb2e45419fa3f196d548a442cb7552de61623d8132601370747e9ee2a"
+        },
+        {
+            "kind": "templates",
+            "id": 6,
+            "name": "Услуги",
+            "file": "templates/services.tpl",
+            "sha256": "7c2237f60438134d53671479ca6e2bc7b1efc3513c5cb7ce8118c4b3907f7548"
+        },
+        {
+            "kind": "templates",
+            "id": 7,
+            "name": "Строительство",
+            "file": "templates/construction.tpl",
+            "sha256": "2c0f96c8bf282fe0cd8c91c834653d9e4f8cb3830fa6404ffec49955081bfd12"
+        },
+        {
+            "kind": "templates",
+            "id": 8,
+            "name": "Склад",
+            "file": "templates/warehouse.tpl",
+            "sha256": "6fc48d01d9d7c85c70b85404b9bf083479d17a98ba39f1f1b7a53308edd6be39"
+        },
+        {
+            "kind": "templates",
+            "id": 9,
+            "name": "Проект",
+            "file": "templates/project.tpl",
+            "sha256": "98149e0cd38ec5062a3229042d68c7b6d7e1e40d911ce8ffc918ca218d38dec0"
+        },
+        {
+            "kind": "templates",
+            "id": 10,
+            "name": "Услуга",
+            "file": "templates/service.tpl",
+            "sha256": "a007bfc6c9b44442e52ba16f1cdcd6609d8404e7d06259e820d21e215268acd2"
+        },
+        {
+            "kind": "templates",
+            "id": 11,
+            "name": "Контакты",
+            "file": "templates/contacts.tpl",
+            "sha256": "340d4fcef6d995dedb20729ceffdb28621e3d7c5dd4afdc92e4a77ef81f23c72"
+        },
+        {
+            "kind": "templates",
+            "id": 12,
+            "name": "Тендеры",
+            "file": "templates/tenders.tpl",
+            "sha256": "77e961c6762f2646554ce2d39e07991001ed3b6dc3689c8d4b94d1ec477e202a"
+        },
+        {
+            "kind": "templates",
+            "id": 13,
+            "name": "Ошибка 404",
+            "file": "templates/error.tpl",
+            "sha256": "4b437010f76d85bebae38f2c67e0b69eada8c123be70fb90cab9bc336d569414"
+        },
+        {
+            "kind": "chunks",
+            "id": 1,
+            "name": "Header",
+            "file": "chunks/Header.tpl",
+            "sha256": "866f2168c7f13228a03ade7999834dfc74cde2ac2a9d408ebe710cb59a4a8762"
+        },
+        {
+            "kind": "chunks",
+            "id": 2,
+            "name": "mm_rules",
+            "file": "chunks/mm_rules.tpl",
+            "sha256": "784db7103dcba5c3905943849e942102a6564d29cab53de8f273f79be62d87ad"
+        },
+        {
+            "kind": "chunks",
+            "id": 3,
+            "name": "Footer",
+            "file": "chunks/Footer.tpl",
+            "sha256": "8bcb90b216905e36ca001c6f635b2e0fa99f4f5bd017db03c85545c2a95ed017"
+        },
+        {
+            "kind": "chunks",
+            "id": 4,
+            "name": "ProjectCatalogCard",
+            "file": "chunks/ProjectCatalogCard.tpl",
+            "sha256": "a8688c1355dfc5c6e6cfd8619ac10ffbb4cbe620f36404635219fea10d2731b0"
+        },
+        {
+            "kind": "chunks",
+            "id": 5,
+            "name": "ProjectHomeCard",
+            "file": "chunks/ProjectHomeCard.tpl",
+            "sha256": "2ed66d16562969cc9ba2dbab9176ebee3eff385b7e681d4684bc9a15491dd68e"
+        },
+        {
+            "kind": "chunks",
+            "id": 6,
+            "name": "ServiceCatalogCard",
+            "file": "chunks/ServiceCatalogCard.tpl",
+            "sha256": "7cecbdfb3460d3fb5bb6fd88dabfd0bc7901c3e454d86164d4bd54a9a72bf8bd"
+        },
+        {
+            "kind": "chunks",
+            "id": 7,
+            "name": "ServiceHomeItem",
+            "file": "chunks/ServiceHomeItem.tpl",
+            "sha256": "d075421c94b69083432fa1f6d4aca22270999dacc2915fe107a11486b2fdbe29"
+        },
+        {
+            "kind": "chunks",
+            "id": 8,
+            "name": "ServiceHomePreview",
+            "file": "chunks/ServiceHomePreview.tpl",
+            "sha256": "7dff03dc857fa65888d5634492909e7a2181ad7a59b06be88283d56926c6f28d"
+        },
+        {
+            "kind": "chunks",
+            "id": 9,
+            "name": "BuildBody",
+            "file": "chunks/BuildBody.tpl",
+            "sha256": "d7000ff5ea1ef9e9e214e8e1cfdca95bc32e6799aa8fee6b1ea0f2754c43738b"
+        },
+        {
+            "kind": "chunks",
+            "id": 10,
+            "name": "BuildBlock",
+            "file": "chunks/BuildBlock.tpl",
+            "sha256": "96ebb85ce8d3ec9038c7465f7b718362ec0ce6be44c38890b4d7f7432db8b89a"
+        },
+        {
+            "kind": "chunks",
+            "id": 11,
+            "name": "ServicesBlock",
+            "file": "chunks/ServicesBlock.tpl",
+            "sha256": "819833f827d1e14ffb4be806e102e618fa359415401056b7fdc8479019184d15"
+        },
+        {
+            "kind": "chunks",
+            "id": 12,
+            "name": "ServicesBody",
+            "file": "chunks/ServicesBody.tpl",
+            "sha256": "014d48407806c3d5c77304fa4b1a291cf81a3029a7dd11ea4c4ac23d245fc494"
+        },
+        {
+            "kind": "chunks",
+            "id": 13,
+            "name": "ProjectsBlock",
+            "file": "chunks/ProjectsBlock.tpl",
+            "sha256": "14b6d53025ccfa1683ce0e138b062782679af111a29ff44688154e375f36ca01"
+        },
+        {
+            "kind": "chunks",
+            "id": 14,
+            "name": "ProjectsBody",
+            "file": "chunks/ProjectsBody.tpl",
+            "sha256": "45c909a456a03e89ef952485b111644342d762bece76d4a427957a6e3dc69ac6"
+        },
+        {
+            "kind": "chunks",
+            "id": 15,
+            "name": "HeaderMenuOuter",
+            "file": "chunks/HeaderMenuOuter.tpl",
+            "sha256": "199c13ddc75e12ee8dffdd7f5436e2d98bf2fec380e557d02df6a7eac2a14b45"
+        },
+        {
+            "kind": "chunks",
+            "id": 16,
+            "name": "HeaderMenuInner",
+            "file": "chunks/HeaderMenuInner.tpl",
+            "sha256": "a96033ab8a2d16c99fecb6203497a00d5d3e5251df1dde0357904d113f910657"
+        },
+        {
+            "kind": "chunks",
+            "id": 17,
+            "name": "HeaderMenuRow",
+            "file": "chunks/HeaderMenuRow.tpl",
+            "sha256": "2dbcf4e197d532e0574f89be621c124fcb31847c3358cee9ba7e131bcc4eb343"
+        },
+        {
+            "kind": "chunks",
+            "id": 18,
+            "name": "HeaderMenuParent",
+            "file": "chunks/HeaderMenuParent.tpl",
+            "sha256": "76a4e96fa72dd57482299e83e075bd23401f2cd32dbdc8fbab41851f26b2d844"
+        },
+        {
+            "kind": "chunks",
+            "id": 19,
+            "name": "MobileMenuOuter",
+            "file": "chunks/MobileMenuOuter.tpl",
+            "sha256": "462fdc12f6b60ac69d4acded8727289ff1a37eacc1c9129f9dabc3bbfa7de9b3"
+        },
+        {
+            "kind": "chunks",
+            "id": 20,
+            "name": "MobileMenuInner",
+            "file": "chunks/MobileMenuInner.tpl",
+            "sha256": "ded8a95e2eb4aacaf418f622fdf85f49f26f4e233e032fb81c182ad0c452e592"
+        },
+        {
+            "kind": "chunks",
+            "id": 21,
+            "name": "MobileMenuRow",
+            "file": "chunks/MobileMenuRow.tpl",
+            "sha256": "575bfa6e8b8f1d6a0cd9af3e0bd9c1cf1ee1af163d8abcd5434a8fef7bd1c943"
+        },
+        {
+            "kind": "chunks",
+            "id": 22,
+            "name": "MobileMenuChild",
+            "file": "chunks/MobileMenuChild.tpl",
+            "sha256": "2dbcf4e197d532e0574f89be621c124fcb31847c3358cee9ba7e131bcc4eb343"
+        },
+        {
+            "kind": "chunks",
+            "id": 23,
+            "name": "MobileMenuParent",
+            "file": "chunks/MobileMenuParent.tpl",
+            "sha256": "8b423b40c1859c032a487c9900379091ce0fed4ac436ee9f96f99267f1bd6b71"
+        },
+        {
+            "kind": "chunks",
+            "id": 24,
+            "name": "ProjectGalleryPhoto",
+            "file": "chunks/ProjectGalleryPhoto.tpl",
+            "sha256": "987d39b4820507e95ea5ad2d4c9cf842f55d70b924fa408e6f8ecdeb121d056f"
+        },
+        {
+            "kind": "chunks",
+            "id": 25,
+            "name": "head",
+            "file": "chunks/head.tpl",
+            "sha256": "55d09ea2fe4a13d6394c55021d0cb906f229a161c589ddccd65a6bbb2a0319d0"
+        },
+        {
+            "kind": "chunks",
+            "id": 26,
+            "name": "FaqBody8",
+            "file": "chunks/FaqBody8.tpl",
+            "sha256": "2ca5ef0358aba14d9d802f010e37576f10f9a59a64f7482696cee3964d817560"
+        },
+        {
+            "kind": "chunks",
+            "id": 27,
+            "name": "ObjectWorkBody",
+            "file": "chunks/ObjectWorkBody.tpl",
+            "sha256": "3b89778d0da71517501ced0c8ea1dba34beaed939dc6397d12a109e3301e263c"
+        },
+        {
+            "kind": "chunks",
+            "id": 28,
+            "name": "Breadcrumbs",
+            "file": "chunks/Breadcrumbs.tpl",
+            "sha256": "0b18720cca67565d791b29d356e8f759f8eb4351539a19ba60e44e3856404b72"
+        },
+        {
+            "kind": "chunks",
+            "id": 29,
+            "name": "CrumbLink",
+            "file": "chunks/CrumbLink.tpl",
+            "sha256": "2dbcf4e197d532e0574f89be621c124fcb31847c3358cee9ba7e131bcc4eb343"
+        },
+        {
+            "kind": "chunks",
+            "id": 30,
+            "name": "CrumbCurrent",
+            "file": "chunks/CrumbCurrent.tpl",
+            "sha256": "7d8a092c6513fa9a26495080b793c5169567839bd83b65376221f3c4ff89d013"
+        },
+        {
+            "kind": "chunks",
+            "id": 31,
+            "name": "CrumbOuter",
+            "file": "chunks/CrumbOuter.tpl",
+            "sha256": "bc3ae4fb621bcde743660fc524b4bf0353f5a2974af17fa119af98937d346380"
+        },
+        {
+            "kind": "chunks",
+            "id": 32,
+            "name": "ConstructionCatalogBody",
+            "file": "chunks/ConstructionCatalogBody.tpl",
+            "sha256": "06d3fc6b7aaf686d0f824053e07e58aeb27524c42902219c068f95bfe76a76f0"
+        },
+        {
+            "kind": "chunks",
+            "id": 33,
+            "name": "ServicesCatalogBody",
+            "file": "chunks/ServicesCatalogBody.tpl",
+            "sha256": "4351d4699bab78d6252604c4af52a5fb040a062dd815b8d1b0a3f66999251681"
+        },
+        {
+            "kind": "chunks",
+            "id": 34,
+            "name": "PageStage8",
+            "file": "chunks/PageStage8.tpl",
+            "sha256": "212ed02c838efb754d86e8f640279487efa3ce0f07a80de91fcb6bbd090d7125"
+        },
+        {
+            "kind": "chunks",
+            "id": 35,
+            "name": "PageStage10",
+            "file": "chunks/PageStage10.tpl",
+            "sha256": "fe5a524f9a2961acfd3afa506fee2de097c07a77deb28bf2206f27576e0ada17"
+        },
+        {
+            "kind": "chunks",
+            "id": 36,
+            "name": "MobileMenu",
+            "file": "chunks/MobileMenu.tpl",
+            "sha256": "ca71f083b818a0e208fc4a80e46f31601a24438afe455a2810d63a58997572bf"
+        },
+        {
+            "kind": "chunks",
+            "id": 37,
+            "name": "EstimatePopup",
+            "file": "chunks/EstimatePopup.tpl",
+            "sha256": "68c1cabcd1463fac89c0d1f938df97deb9a7b7542261fa4b612301ac553e9728"
+        },
+        {
+            "kind": "snippets",
+            "id": 1,
+            "name": "DLCrumbs",
+            "file": "snippets/DLCrumbs.php",
+            "sha256": "aaf853278be74694eda8ad084b91553aec49454e2bbef32b5d7200fcc03f8114"
+        },
+        {
+            "kind": "snippets",
+            "id": 2,
+            "name": "DLMenu",
+            "file": "snippets/DLMenu.php",
+            "sha256": "a8b6b3a9119ce749c27cd9011e4f7908f0b61a32e60d4f530786dba4fd70801c"
+        },
+        {
+            "kind": "snippets",
+            "id": 3,
+            "name": "DLSitemap",
+            "file": "snippets/DLSitemap.php",
+            "sha256": "e84519fcfdcbcabaf070be5b45cf7a518544e57e9df8a537251e66b3d6897715"
+        },
+        {
+            "kind": "snippets",
+            "id": 4,
+            "name": "DocInfo",
+            "file": "snippets/DocInfo.php",
+            "sha256": "7291e6637706127425ff4da877b4ef844281a1678147b9c1bac6652458e75d54"
+        },
+        {
+            "kind": "snippets",
+            "id": 5,
+            "name": "DocLister",
+            "file": "snippets/DocLister.php",
+            "sha256": "e1d956199fd4f5608490ffa4353f8b8593ed48f8d51ce7cd4b2a7d50ed32b19c"
+        },
+        {
+            "kind": "snippets",
+            "id": 6,
+            "name": "FormLister",
+            "file": "snippets/FormLister.php",
+            "sha256": "0666295a9dbeea94c661cf20961ca814033f962fa0992206bf0b3f75f55ea06c"
+        },
+        {
+            "kind": "snippets",
+            "id": 7,
+            "name": "if",
+            "file": "snippets/if.php",
+            "sha256": "5d18e72ba92f5f0e1771c2657f6ff9df6a1c4cd76692bd7b32ea75db2e94ff74"
+        },
+        {
+            "kind": "snippets",
+            "id": 8,
+            "name": "phpthumb",
+            "file": "snippets/phpthumb.php",
+            "sha256": "514aee3afa0aa0d19c1ab9c82530cffd0fd3d152c3aa8b92337add7ea64aab8a"
+        },
+        {
+            "kind": "snippets",
+            "id": 9,
+            "name": "summary",
+            "file": "snippets/summary.php",
+            "sha256": "4112b8205210f00acb2ed5ff4fd97af626ca3184172bab4cc69c42116c2a9543"
+        },
+        {
+            "kind": "snippets",
+            "id": 10,
+            "name": "MetaTrestCardData",
+            "file": "snippets/MetaTrestCardData.php",
+            "sha256": "fa412278e8da368cf2eee6507947e259525cf1da87e5f19a9effb603d2c51f73"
+        },
+        {
+            "kind": "snippets",
+            "id": 11,
+            "name": "MetaTrestBuildData",
+            "file": "snippets/MetaTrestBuildData.php",
+            "sha256": "f6f28fd0b9c0d7e915bab43fe041a6cfeef2ba2c45a7d160bd3e97f93dd62be2"
+        },
+        {
+            "kind": "snippets",
+            "id": 12,
+            "name": "MetaTrestServicesData",
+            "file": "snippets/MetaTrestServicesData.php",
+            "sha256": "c4538a996f9d5ed56cf9195cbfe6c44cbdffdd26cd165596243ca6fbd351221e"
+        },
+        {
+            "kind": "snippets",
+            "id": 13,
+            "name": "MetaTrestProjectsData",
+            "file": "snippets/MetaTrestProjectsData.php",
+            "sha256": "bfdc8ed982329207ab8c8e1e63ab2e3e019345c82ff64fbd957f61b6d416f09a"
+        },
+        {
+            "kind": "snippets",
+            "id": 14,
+            "name": "sgController",
+            "file": "snippets/sgController.php",
+            "sha256": "5ec2e2d81e4310df7fac43d9c6dd830923c5e3f3ff1209b4ea444e53024291c9"
+        },
+        {
+            "kind": "snippets",
+            "id": 15,
+            "name": "sgLister",
+            "file": "snippets/sgLister.php",
+            "sha256": "d0f682aa59b7b7b95db4ee96ac70a31c0407591285c34adc755fba9f6ab769f8"
+        },
+        {
+            "kind": "snippets",
+            "id": 16,
+            "name": "sgThumb",
+            "file": "snippets/sgThumb.php",
+            "sha256": "ed47b13ad3fc95e367a268013b1bd76b9878ff3a8993f021d7b4019a26b5b6b6"
+        },
+        {
+            "kind": "snippets",
+            "id": 17,
+            "name": "MetaTrestCatalogData",
+            "file": "snippets/MetaTrestCatalogData.php",
+            "sha256": "469a6c2284daf43732261a35c38cbe91626a6746e84967af4377dd2dadb138ec"
+        },
+        {
+            "kind": "snippets",
+            "id": 18,
+            "name": "MetaTrestFaq",
+            "file": "snippets/MetaTrestFaq.php",
+            "sha256": "e10493cacb761e5bd26151c19147f357f8f983ab8b07156546f5d02fbeb9251e"
+        },
+        {
+            "kind": "snippets",
+            "id": 19,
+            "name": "MetaTrestObjectData",
+            "file": "snippets/MetaTrestObjectData.php",
+            "sha256": "9d7ff61a6e9a3edee83bbafea95c6c8705c0224c6bd2f3d02f60432706f5a8d5"
+        },
+        {
+            "kind": "snippets",
+            "id": 20,
+            "name": "MetaTrestObjectWorks",
+            "file": "snippets/MetaTrestObjectWorks.php",
+            "sha256": "78af245ba1fffec751fdde1f3a858e7ff03dbba045cf0b7ce744667df6f77fc1"
+        },
+        {
+            "kind": "snippets",
+            "id": 21,
+            "name": "MetaTrestCrumb",
+            "file": "snippets/MetaTrestCrumb.php",
+            "sha256": "73b7197cc6ba5fabc2b0ce27f0ceb9bdf59dec1c10f6c7f832b6eb712fc1f360"
+        },
+        {
+            "kind": "snippets",
+            "id": 22,
+            "name": "MetaTrestListingData",
+            "file": "snippets/MetaTrestListingData.php",
+            "sha256": "c446d3f6c73b654f4e01442922a00ba683d1c3f91fadbfb8fed7a202b1cede78"
+        },
+        {
+            "kind": "snippets",
+            "id": 23,
+            "name": "MetaTrestConstructionGroups",
+            "file": "snippets/MetaTrestConstructionGroups.php",
+            "sha256": "3fe936e3e7147527d03e518086ef15b07150058895ae01fb0317ba06877da7b0"
+        },
+        {
+            "kind": "snippets",
+            "id": 24,
+            "name": "MetaTrestProjectPage",
+            "file": "snippets/MetaTrestProjectPage.php",
+            "sha256": "d7fea3f335ede8a67f8e5c49cd3358256e0d454e76613b58c50e5a768c2de821"
+        },
+        {
+            "kind": "snippets",
+            "id": 25,
+            "name": "MetaTrestStages",
+            "file": "snippets/MetaTrestStages.php",
+            "sha256": "9c9df1453dce3381989a6587ba999c5fcfd2a8904654fb541b0367b1b568ec25"
+        },
+        {
+            "kind": "snippets",
+            "id": 26,
+            "name": "MetaTrestPartners",
+            "file": "snippets/MetaTrestPartners.php",
+            "sha256": "0703fd5c8fbfda01db16e8873424e30c82b0ca3e846f1bad17bee91c2b44791a"
+        },
+        {
+            "kind": "snippets",
+            "id": 27,
+            "name": "MetaTrestDownload",
+            "file": "snippets/MetaTrestDownload.php",
+            "sha256": "40749292d81a8c503cacbad90326c772d4a8cde82b24324f4c1cd072583b2c45"
+        }
+    ]
+}
