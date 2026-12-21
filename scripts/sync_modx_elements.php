@@ -12,6 +12,7 @@ if($mode==='import'){
  if(!is_file($manifestPath))throw new RuntimeException('Run export first to generate elements.json');
  $manifest=json_decode(file_get_contents($manifestPath),true,512,JSON_THROW_ON_ERROR);
  $specs=['templates'=>['site_templates','templatename','content'],'chunks'=>['site_htmlsnippets','name','snippet'],'snippets'=>['site_snippets','name','snippet']];
+ $deploy=in_array('--deploy',$argv,true);
  $pending=[];$conflicts=[];
  foreach($manifest['elements'] as $entry){
   $kind=$entry['kind'];if(!isset($specs[$kind]))throw new RuntimeException('Invalid element kind');
@@ -20,17 +21,26 @@ if($mode==='import'){
   if(!$file||!str_starts_with(strtolower($file),strtolower($base.DIRECTORY_SEPARATOR)))throw new RuntimeException('Missing or invalid file: '.$entry['file']);
   $content=file_get_contents($file);$fileHash=hash('sha256',$content);
   $row=$db->query("SELECT * FROM `$table_prefix$table` WHERE id=$id")->fetch_assoc();
-  if(!$row||$row[$nameField]!==$entry['name'])throw new RuntimeException('Element identity changed: '.$entry['file']);
+  if(!$row||$row[$nameField]!==$entry['name']){
+   $q=$db->prepare("SELECT * FROM `$table_prefix$table` WHERE `$nameField`=?");$q->bind_param('s',$entry['name']);$q->execute();$matches=$q->get_result()->fetch_all(MYSQLI_ASSOC);
+   if(count($matches)>1)throw new RuntimeException('Duplicate element name: '.$entry['name']);
+   $row=$matches[0]??null;
+   if(!$row){
+    if(!$deploy||$kind==='templates')throw new RuntimeException('Missing element: '.$entry['file'].' (deployment can create chunks/snippets with --deploy)');
+    $pending[]=['table'=>$table,'field'=>$field,'nameField'=>$nameField,'name'=>$entry['name'],'id'=>0,'content'=>$content,'before'=>null];continue;
+   }
+   $id=(int)$row['id'];
+  }
   $dbHash=hash('sha256',$row[$field]);
-  if($fileHash===$dbHash||$fileHash===$entry['sha256'])continue;
-  if($dbHash!==$entry['sha256']){$conflicts[]=$entry['file'];continue;}
+  if($fileHash===$dbHash||(!$deploy&&$fileHash===$entry['sha256']))continue;
+  if(!$deploy&&$dbHash!==$entry['sha256']){$conflicts[]=$entry['file'];continue;}
   $pending[]=['table'=>$table,'field'=>$field,'id'=>$id,'content'=>$content,'before'=>$row];
  }
  if($conflicts){fwrite(STDERR,"Conflicting changes in DB and files:\n".implode("\n",$conflicts)."\nNothing imported.\n");exit(1);}
  if($pending){
   $backup=$root.'/backups/elements-import-'.date('Ymd-His');mkdir($backup,0777,true);
   file_put_contents($backup.'/elements.json',json_encode(array_map(static fn($v)=>['table'=>$v['table'],'before'=>$v['before']],$pending),JSON_UNESCAPED_UNICODE|JSON_PRETTY_PRINT|JSON_THROW_ON_ERROR));
-  foreach($pending as $item){$table=$item['table'];$field=$item['field'];$q=$db->prepare("UPDATE `$table_prefix$table` SET `$field`=? WHERE id=?");$q->bind_param('si',$item['content'],$item['id']);$q->execute();}
+  foreach($pending as $item){$table=$item['table'];$field=$item['field'];if($item['id']){$q=$db->prepare("UPDATE `$table_prefix$table` SET `$field`=? WHERE id=?");$q->bind_param('si',$item['content'],$item['id']);}else{$nf=$item['nameField'];$q=$db->prepare("INSERT INTO `$table_prefix$table` (`$nf`,`$field`) VALUES (?,?)");$q->bind_param('ss',$item['name'],$item['content']);}$q->execute();}
   // Rebuild CMS caches through the supported API.
   unset($db);require MODX_BASE_PATH.'index.php';$modx->clearCache('full');
  }
