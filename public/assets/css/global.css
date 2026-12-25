@@ -1572,3 +1572,6 @@ html { scrollbar-gutter: stable; }
 .footer-policy-links { gap: 12px 24px; margin-bottom: 16px; }
 .footer-contact-line { display: inline-flex; align-items: center; gap: 8px; }
 .footer-contact-line > .icon { flex: none; width: 16px; height: 16px; }
+@media (hover: hover) {
+  .footer-policy-links a:hover { color: #fff; }
+}
