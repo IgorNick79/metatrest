@@ -1627,3 +1627,8 @@ html { scrollbar-gutter: stable; }
 @media (1024px < width < 1440px) {
   .home-page .hero-screen { --hero-viewport-clearance: 16px; }
 }
+/* Text-only service descriptions and native project accordions. */
+.service-product.service-product-text { grid-template-columns: minmax(0,1fr); }
+.case-detail summary svg { width: 32px; height: 32px; flex: none; }
+
+.case-answer .body { font-size: var(--case-answer-size); line-height: 1.4; }

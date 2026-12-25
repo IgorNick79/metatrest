@@ -1,0 +1,74 @@
+[
+  {
+    "key": "hyundai-via-rus",
+    "cover": "/assets/images/projects/hyundai-via-rus/cover.webp",
+    "gallery": [
+      "/assets/images/projects/hyundai-via-rus/gallery-01.webp",
+      "/assets/images/projects/hyundai-via-rus/gallery-02.webp",
+      "/assets/images/projects/hyundai-via-rus/gallery-03.webp",
+      "/assets/images/projects/hyundai-via-rus/gallery-04.webp",
+      "/assets/images/projects/hyundai-via-rus/gallery-05.webp",
+      "/assets/images/projects/hyundai-via-rus/gallery-06.webp"
+    ]
+  },
+  {
+    "key": "new-holland",
+    "cover": "/assets/images/projects/new-holland/cover.webp",
+    "gallery": [
+      "/assets/images/projects/new-holland/gallery-01.webp",
+      "/assets/images/projects/new-holland/gallery-02.webp",
+      "/assets/images/projects/new-holland/gallery-03.webp",
+      "/assets/images/projects/new-holland/gallery-04.webp",
+      "/assets/images/projects/new-holland/gallery-05.webp",
+      "/assets/images/projects/new-holland/gallery-06.webp",
+      "/assets/images/projects/new-holland/gallery-07.webp",
+      "/assets/images/projects/new-holland/gallery-08.webp",
+      "/assets/images/projects/new-holland/gallery-09.webp",
+      "/assets/images/projects/new-holland/gallery-10.webp",
+      "/assets/images/projects/new-holland/gallery-11.webp",
+      "/assets/images/projects/new-holland/gallery-12.webp"
+    ]
+  },
+  {
+    "key": "marine-structures",
+    "cover": "/assets/images/projects/marine-structures/cover.webp",
+    "gallery": [
+      "/assets/images/projects/marine-structures/gallery-01.webp",
+      "/assets/images/projects/marine-structures/gallery-02.webp",
+      "/assets/images/projects/marine-structures/gallery-03.webp",
+      "/assets/images/projects/marine-structures/gallery-04.webp",
+      "/assets/images/projects/marine-structures/gallery-05.webp",
+      "/assets/images/projects/marine-structures/gallery-06.webp"
+    ]
+  },
+  {
+    "key": "ldm-etalon",
+    "cover": "/assets/images/projects/ldm-etalon/gallery-01.webp",
+    "gallery": [
+      "/assets/images/projects/ldm-etalon/gallery-01.webp",
+      "/assets/images/projects/ldm-etalon/gallery-02.webp",
+      "/assets/images/projects/ldm-etalon/gallery-03.webp",
+      "/assets/images/projects/ldm-etalon/gallery-04.webp"
+    ]
+  },
+  {
+    "key": "road-signs",
+    "cover": "/assets/images/projects/road-signs/gallery-01.webp",
+    "gallery": [
+      "/assets/images/projects/road-signs/gallery-01.webp",
+      "/assets/images/projects/road-signs/gallery-02.webp",
+      "/assets/images/projects/road-signs/gallery-03.webp",
+      "/assets/images/projects/road-signs/gallery-04.webp"
+    ]
+  },
+  {
+    "key": "reconstruction",
+    "cover": "/assets/images/projects/reconstruction/gallery-01.webp",
+    "gallery": [
+      "/assets/images/projects/reconstruction/gallery-01.webp",
+      "/assets/images/projects/reconstruction/gallery-02.webp",
+      "/assets/images/projects/reconstruction/gallery-03.webp",
+      "/assets/images/projects/reconstruction/gallery-04.webp"
+    ]
+  }
+]

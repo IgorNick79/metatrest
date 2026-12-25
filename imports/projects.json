@@ -5,24 +5,24 @@
     {
       "key": "hyundai-via-rus",
       "match_alias": "hyundai-via-rus",
-      "title": "Завод «Хендэ Виа Рус»",
+      "title": "Р—Р°РІРѕРґ В«РҐРµРЅРґСЌ Р’РёР° Р СѓСЃВ»",
       "menuindex": 10,
       "source_pages": [
         5
       ],
       "start_month": "2021-04",
       "end_month": "2022-09",
-      "period": "апрель 2021 — сентябрь 2022",
-      "location": "г. Сестрорецк, Левашовское шоссе",
-      "description": "Монтаж металлоконструкций и кровельного профлиста, строительство склада промышленных отходов и облицовка стен с устройством отливов, парапета и доборных элементов",
-      "cover": "/assets/images/projects/hyundai-via-rus/page-05-01.jpeg",
+      "period": "Р°РїСЂРµР»СЊ 2021 вЂ” СЃРµРЅС‚СЏР±СЂСЊ 2022",
+      "location": "Рі. РЎРµСЃС‚СЂРѕСЂРµС†Рє, Р›РµРІР°С€РѕРІСЃРєРѕРµ С€РѕСЃСЃРµ",
+      "description": "РњРѕРЅС‚Р°Р¶ РјРµС‚Р°Р»Р»РѕРєРѕРЅСЃС‚СЂСѓРєС†РёР№ Рё РєСЂРѕРІРµР»СЊРЅРѕРіРѕ РїСЂРѕС„Р»РёСЃС‚Р°, СЃС‚СЂРѕРёС‚РµР»СЊСЃС‚РІРѕ СЃРєР»Р°РґР° РїСЂРѕРјС‹С€Р»РµРЅРЅС‹С… РѕС‚С…РѕРґРѕРІ Рё РѕР±Р»РёС†РѕРІРєР° СЃС‚РµРЅ СЃ СѓСЃС‚СЂРѕР№СЃС‚РІРѕРј РѕС‚Р»РёРІРѕРІ, РїР°СЂР°РїРµС‚Р° Рё РґРѕР±РѕСЂРЅС‹С… СЌР»РµРјРµРЅС‚РѕРІ",
+      "cover": "/assets/images/projects/hyundai-via-rus/cover.webp",
       "gallery": [
-        "/assets/images/projects/hyundai-via-rus/page-05-01.jpeg",
-        "/assets/images/projects/hyundai-via-rus/page-05-02.jpeg",
-        "/assets/images/projects/hyundai-via-rus/page-05-03.jpeg",
-        "/assets/images/projects/hyundai-via-rus/page-05-04.jpeg",
-        "/assets/images/projects/hyundai-via-rus/page-05-05.jpeg",
-        "/assets/images/projects/hyundai-via-rus/page-05-06.jpeg"
+        "/assets/images/projects/hyundai-via-rus/gallery-01.webp",
+        "/assets/images/projects/hyundai-via-rus/gallery-02.webp",
+        "/assets/images/projects/hyundai-via-rus/gallery-03.webp",
+        "/assets/images/projects/hyundai-via-rus/gallery-04.webp",
+        "/assets/images/projects/hyundai-via-rus/gallery-05.webp",
+        "/assets/images/projects/hyundai-via-rus/gallery-06.webp"
       ],
       "existing_update_fields": [
         "menuindex",
@@ -38,7 +38,7 @@
     {
       "key": "new-holland",
       "match_alias": "new-holland",
-      "title": "Новая Голландия",
+      "title": "РќРѕРІР°СЏ Р“РѕР»Р»Р°РЅРґРёСЏ",
       "menuindex": 20,
       "source_pages": [
         2,
@@ -47,23 +47,23 @@
       ],
       "start_month": "2025-12",
       "end_month": "2026-06",
-      "period": "декабрь 2025 — июнь 2026",
-      "location": "СПб, наб. Адмиралтейского канала, 2",
-      "description": "Устройство стропильной системы кровли с разработкой КМД, изготовление и поставка металлоконструкций, демонтаж временной кровли. Подшивка и утепление кровли, изготовление и монтаж металлической лестницы, монтаж переходной антресоли. Строительство подземного мусоросборника.",
-      "cover": "/assets/images/projects/new-holland/page-02-01.jpeg",
+      "period": "РґРµРєР°Р±СЂСЊ 2025 вЂ” РёСЋРЅСЊ 2026",
+      "location": "РЎРџР±, РЅР°Р±. РђРґРјРёСЂР°Р»С‚РµР№СЃРєРѕРіРѕ РєР°РЅР°Р»Р°, 2",
+      "description": "РЈСЃС‚СЂРѕР№СЃС‚РІРѕ СЃС‚СЂРѕРїРёР»СЊРЅРѕР№ СЃРёСЃС‚РµРјС‹ РєСЂРѕРІР»Рё СЃ СЂР°Р·СЂР°Р±РѕС‚РєРѕР№ РљРњР”, РёР·РіРѕС‚РѕРІР»РµРЅРёРµ Рё РїРѕСЃС‚Р°РІРєР° РјРµС‚Р°Р»Р»РѕРєРѕРЅСЃС‚СЂСѓРєС†РёР№, РґРµРјРѕРЅС‚Р°Р¶ РІСЂРµРјРµРЅРЅРѕР№ РєСЂРѕРІР»Рё. РџРѕРґС€РёРІРєР° Рё СѓС‚РµРїР»РµРЅРёРµ РєСЂРѕРІР»Рё, РёР·РіРѕС‚РѕРІР»РµРЅРёРµ Рё РјРѕРЅС‚Р°Р¶ РјРµС‚Р°Р»Р»РёС‡РµСЃРєРѕР№ Р»РµСЃС‚РЅРёС†С‹, РјРѕРЅС‚Р°Р¶ РїРµСЂРµС…РѕРґРЅРѕР№ Р°РЅС‚СЂРµСЃРѕР»Рё. РЎС‚СЂРѕРёС‚РµР»СЊСЃС‚РІРѕ РїРѕРґР·РµРјРЅРѕРіРѕ РјСѓСЃРѕСЂРѕСЃР±РѕСЂРЅРёРєР°.",
+      "cover": "/assets/images/projects/new-holland/cover.webp",
       "gallery": [
-        "/assets/images/projects/new-holland/page-02-01.jpeg",
-        "/assets/images/projects/new-holland/page-02-02.jpeg",
-        "/assets/images/projects/new-holland/page-02-03.jpeg",
-        "/assets/images/projects/new-holland/page-02-04.jpeg",
-        "/assets/images/projects/new-holland/page-03-05.jpeg",
-        "/assets/images/projects/new-holland/page-03-06.jpeg",
-        "/assets/images/projects/new-holland/page-03-07.jpeg",
-        "/assets/images/projects/new-holland/page-03-08.jpeg",
-        "/assets/images/projects/new-holland/page-04-09.jpeg",
-        "/assets/images/projects/new-holland/page-04-10.jpeg",
-        "/assets/images/projects/new-holland/page-04-11.jpeg",
-        "/assets/images/projects/new-holland/page-04-12.jpeg"
+        "/assets/images/projects/new-holland/gallery-01.webp",
+        "/assets/images/projects/new-holland/gallery-02.webp",
+        "/assets/images/projects/new-holland/gallery-03.webp",
+        "/assets/images/projects/new-holland/gallery-04.webp",
+        "/assets/images/projects/new-holland/gallery-05.webp",
+        "/assets/images/projects/new-holland/gallery-06.webp",
+        "/assets/images/projects/new-holland/gallery-07.webp",
+        "/assets/images/projects/new-holland/gallery-08.webp",
+        "/assets/images/projects/new-holland/gallery-09.webp",
+        "/assets/images/projects/new-holland/gallery-10.webp",
+        "/assets/images/projects/new-holland/gallery-11.webp",
+        "/assets/images/projects/new-holland/gallery-12.webp"
       ],
       "existing_update_fields": [
         "menuindex",
@@ -79,24 +79,24 @@
     {
       "key": "marine-structures",
       "match_alias": "marine-structures",
-      "title": "Центр строительства крупнотоннажных морских сооружений",
+      "title": "Р¦РµРЅС‚СЂ СЃС‚СЂРѕРёС‚РµР»СЊСЃС‚РІР° РєСЂСѓРїРЅРѕС‚РѕРЅРЅР°Р¶РЅС‹С… РјРѕСЂСЃРєРёС… СЃРѕРѕСЂСѓР¶РµРЅРёР№",
       "menuindex": 30,
       "source_pages": [
         6
       ],
       "start_month": "2022-11",
       "end_month": "2023-06",
-      "period": "ноябрь 2022 — июнь 2023",
-      "location": "Мурманская обл., село Белокаменка",
-      "description": "Комплекс работ по погружению шпунтовых свай длиной 19 м и 21 м, монтажу распределительного пояса и установке анкерных тяг",
-      "cover": "/assets/images/projects/marine-structures/page-06-01.jpeg",
+      "period": "РЅРѕСЏР±СЂСЊ 2022 вЂ” РёСЋРЅСЊ 2023",
+      "location": "РњСѓСЂРјР°РЅСЃРєР°СЏ РѕР±Р»., СЃРµР»Рѕ Р‘РµР»РѕРєР°РјРµРЅРєР°",
+      "description": "РљРѕРјРїР»РµРєСЃ СЂР°Р±РѕС‚ РїРѕ РїРѕРіСЂСѓР¶РµРЅРёСЋ С€РїСѓРЅС‚РѕРІС‹С… СЃРІР°Р№ РґР»РёРЅРѕР№ 19 Рј Рё 21 Рј, РјРѕРЅС‚Р°Р¶Сѓ СЂР°СЃРїСЂРµРґРµР»РёС‚РµР»СЊРЅРѕРіРѕ РїРѕСЏСЃР° Рё СѓСЃС‚Р°РЅРѕРІРєРµ Р°РЅРєРµСЂРЅС‹С… С‚СЏРі",
+      "cover": "/assets/images/projects/marine-structures/cover.webp",
       "gallery": [
-        "/assets/images/projects/marine-structures/page-06-01.jpeg",
-        "/assets/images/projects/marine-structures/page-06-02.jpeg",
-        "/assets/images/projects/marine-structures/page-06-03.jpeg",
-        "/assets/images/projects/marine-structures/page-06-04.jpeg",
-        "/assets/images/projects/marine-structures/page-06-05.jpeg",
-        "/assets/images/projects/marine-structures/page-06-06.jpeg"
+        "/assets/images/projects/marine-structures/gallery-01.webp",
+        "/assets/images/projects/marine-structures/gallery-02.webp",
+        "/assets/images/projects/marine-structures/gallery-03.webp",
+        "/assets/images/projects/marine-structures/gallery-04.webp",
+        "/assets/images/projects/marine-structures/gallery-05.webp",
+        "/assets/images/projects/marine-structures/gallery-06.webp"
       ],
       "existing_update_fields": [
         "menuindex",
@@ -112,22 +112,22 @@
     {
       "key": "ldm-etalon",
       "match_alias": "ldm-etalon",
-      "title": "Жилой комплекс «ЛДМ», группа Эталон",
+      "title": "Р–РёР»РѕР№ РєРѕРјРїР»РµРєСЃ В«Р›Р”РњВ», РіСЂСѓРїРїР° Р­С‚Р°Р»РѕРЅ",
       "menuindex": 40,
       "source_pages": [
         7
       ],
       "start_month": "2024-06",
       "end_month": "2025-08",
-      "period": "июнь 2024 — август 2025",
-      "location": "СПб, ул. Профессора Попова, д. 47",
-      "description": "Монтаж распределительного пояса",
-      "cover": "/assets/images/projects/ldm-etalon/page-07-01.jpeg",
+      "period": "РёСЋРЅСЊ 2024 вЂ” Р°РІРіСѓСЃС‚ 2025",
+      "location": "РЎРџР±, СѓР». РџСЂРѕС„РµСЃСЃРѕСЂР° РџРѕРїРѕРІР°, Рґ. 47",
+      "description": "РњРѕРЅС‚Р°Р¶ СЂР°СЃРїСЂРµРґРµР»РёС‚РµР»СЊРЅРѕРіРѕ РїРѕСЏСЃР°",
+      "cover": "/assets/images/projects/ldm-etalon/gallery-01.webp",
       "gallery": [
-        "/assets/images/projects/ldm-etalon/page-07-01.jpeg",
-        "/assets/images/projects/ldm-etalon/page-07-02.jpeg",
-        "/assets/images/projects/ldm-etalon/page-07-03.jpeg",
-        "/assets/images/projects/ldm-etalon/page-07-04.jpeg"
+        "/assets/images/projects/ldm-etalon/gallery-01.webp",
+        "/assets/images/projects/ldm-etalon/gallery-02.webp",
+        "/assets/images/projects/ldm-etalon/gallery-03.webp",
+        "/assets/images/projects/ldm-etalon/gallery-04.webp"
       ],
       "existing_update_fields": [
         "menuindex",
@@ -143,22 +143,22 @@
     {
       "key": "road-signs",
       "match_alias": "road-signs",
-      "title": "Монтаж опор для дорожных знаков",
+      "title": "РњРѕРЅС‚Р°Р¶ РѕРїРѕСЂ РґР»СЏ РґРѕСЂРѕР¶РЅС‹С… Р·РЅР°РєРѕРІ",
       "menuindex": 50,
       "source_pages": [
         8
       ],
       "start_month": "2026-03",
       "end_month": null,
-      "period": "март 2026",
-      "location": "КАД СПб, км 15+060",
-      "description": "Комплекс работ по монтажу опор с устройством фундаментов",
-      "cover": "/assets/images/projects/road-signs/page-08-01.jpeg",
+      "period": "РјР°СЂС‚ 2026",
+      "location": "РљРђР” РЎРџР±, РєРј 15+060",
+      "description": "РљРѕРјРїР»РµРєСЃ СЂР°Р±РѕС‚ РїРѕ РјРѕРЅС‚Р°Р¶Сѓ РѕРїРѕСЂ СЃ СѓСЃС‚СЂРѕР№СЃС‚РІРѕРј С„СѓРЅРґР°РјРµРЅС‚РѕРІ",
+      "cover": "/assets/images/projects/road-signs/gallery-01.webp",
       "gallery": [
-        "/assets/images/projects/road-signs/page-08-01.jpeg",
-        "/assets/images/projects/road-signs/page-08-02.jpeg",
-        "/assets/images/projects/road-signs/page-08-03.jpeg",
-        "/assets/images/projects/road-signs/page-08-04.jpeg"
+        "/assets/images/projects/road-signs/gallery-01.webp",
+        "/assets/images/projects/road-signs/gallery-02.webp",
+        "/assets/images/projects/road-signs/gallery-03.webp",
+        "/assets/images/projects/road-signs/gallery-04.webp"
       ],
       "existing_update_fields": [
         "menuindex",
@@ -170,28 +170,28 @@
         "simplegallery"
       ],
       "warnings": [
-        "В PDF указан только март 2026; дата окончания не задана"
+        "Р’ PDF СѓРєР°Р·Р°РЅ С‚РѕР»СЊРєРѕ РјР°СЂС‚ 2026; РґР°С‚Р° РѕРєРѕРЅС‡Р°РЅРёСЏ РЅРµ Р·Р°РґР°РЅР°"
       ]
     },
     {
       "key": "reconstruction",
       "match_alias": "reconstruction",
-      "title": "Реконструкция здания",
+      "title": "Р РµРєРѕРЅСЃС‚СЂСѓРєС†РёСЏ Р·РґР°РЅРёСЏ",
       "menuindex": 60,
       "source_pages": [
         9
       ],
       "start_month": "2025-04",
       "end_month": "2025-05",
-      "period": "апрель — май 2025",
-      "location": "г. Подольск, ул. Ак. Доллежаля, д. 3, стр. 2",
-      "description": "Комплекс работ по монтажу металлоконструкций",
-      "cover": "/assets/images/projects/reconstruction/page-09-01.jpeg",
+      "period": "Р°РїСЂРµР»СЊ вЂ” РјР°Р№ 2025",
+      "location": "Рі. РџРѕРґРѕР»СЊСЃРє, СѓР». РђРє. Р”РѕР»Р»РµР¶Р°Р»СЏ, Рґ. 3, СЃС‚СЂ. 2",
+      "description": "РљРѕРјРїР»РµРєСЃ СЂР°Р±РѕС‚ РїРѕ РјРѕРЅС‚Р°Р¶Сѓ РјРµС‚Р°Р»Р»РѕРєРѕРЅСЃС‚СЂСѓРєС†РёР№",
+      "cover": "/assets/images/projects/reconstruction/gallery-01.webp",
       "gallery": [
-        "/assets/images/projects/reconstruction/page-09-01.jpeg",
-        "/assets/images/projects/reconstruction/page-09-02.jpeg",
-        "/assets/images/projects/reconstruction/page-09-03.jpeg",
-        "/assets/images/projects/reconstruction/page-09-04.jpeg"
+        "/assets/images/projects/reconstruction/gallery-01.webp",
+        "/assets/images/projects/reconstruction/gallery-02.webp",
+        "/assets/images/projects/reconstruction/gallery-03.webp",
+        "/assets/images/projects/reconstruction/gallery-04.webp"
       ],
       "existing_update_fields": [
         "menuindex",

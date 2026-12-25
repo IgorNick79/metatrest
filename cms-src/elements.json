@@ -540,6 +540,13 @@
             "name": "MetaTrestRelatedProjects",
             "file": "snippets/MetaTrestRelatedProjects.php",
             "sha256": ""
+        },
+        {
+            "kind": "snippets",
+            "id": 0,
+            "name": "MetaTrestPageContent",
+            "file": "snippets/MetaTrestPageContent.php",
+            "sha256": ""
         }
     ]
 }
