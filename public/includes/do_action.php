@@ -24,7 +24,7 @@ if(!$parts||!in_array($parts['scheme']??'',['http','https'],true)||strcasecmp($p
  $parts=parse_url($page);
  if(!$parts||strcasecmp($parts['host']??'',$requestHost)!==0)$page='Не определена';
 }
-$text.="IP: $ip\nДата и время: $when\nСтраница: $page\nНазвание страницы: $pageTitle\n";
+$text.="IP: $ip\nДата и время: $when\nСтраница: $page\n";
 $boundary='mt'.bin2hex(random_bytes(16));$headers=['From: MetaTrest <no-reply@metatrest.ru>','MIME-Version: 1.0','Content-Type: multipart/mixed; boundary="'.$boundary.'"'];
 if($email!=='')$headers[]='Reply-To: '.$email;
 $body="--$boundary\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n".chunk_split(base64_encode($text));

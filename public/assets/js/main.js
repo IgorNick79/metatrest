@@ -192,9 +192,9 @@ if (estimatePopup) {
   success.className = 'estimate-success';
   success.hidden = true;
   success.setAttribute('role', 'status');
-  success.innerHTML = '<h2 class="heading estimate-title" tabindex="-1">Заявка отправлена</h2><p class="body large">Спасибо за обращение! Мы свяжемся с вами по указанным контактам.</p><button class="button button--primary label" type="button"><span class="button-text">Закрыть</span><span class="button-icon" aria-hidden="true">×</span></button>';
+  success.innerHTML = '<h2 class="heading estimate-title" tabindex="-1">Заявка отправлена</h2><p class="body large">Спасибо за обращение! Мы свяжемся с вами по указанным контактам.</p>';
   estimateForm.after(success);
-  success.querySelector('button').addEventListener('click', () => estimatePopup.close());
+
   let estimateOpener = null;
   let backdropPress = false;
   const syncEstimateFields = () => {
@@ -248,13 +248,14 @@ if (estimatePopup) {
     const submit = estimateForm.querySelector('[type="submit"]');
     submit.disabled = true;
     estimateStatus.hidden = false;
-    estimateStatus.textContent = 'Отправляем…';
+    estimateStatus.textContent = '';
+    estimateStatus.hidden = true;
     try {
       const tokenResponse = await fetch('/includes/do_action.php', {credentials:'same-origin'});
       const token = await tokenResponse.json();
       const data = new FormData(estimateForm); data.set('token', token.token);
       data.set('page_url', location.href);
-      data.set('page_title', document.title);
+     
       const response = await fetch('/includes/do_action.php', {method:'POST', body:data, credentials:'same-origin'});
       const result = await response.json();
       estimateStatus.textContent = result.message;
@@ -267,7 +268,7 @@ if (estimatePopup) {
       }
     } catch {
       estimateStatus.textContent = 'Не удалось отправить заявку. Попробуйте позже или позвоните нам.';
-    } finally { submit.disabled = false; }
+    } finally { submit.disabled = false; status.hidden = !status.textContent; }
     estimateStatus.hidden = !success.hidden;
     if (success.hidden) estimateStatus.scrollIntoView({ block: 'nearest' });
   });
@@ -615,10 +616,10 @@ for (const form of document.querySelectorAll('form.request-form')) {
     event.preventDefault();
     const submit = form.querySelector('[type="submit"]');
     if (!submit || submit.disabled) return;
-    submit.disabled = true; status.hidden = false; status.textContent = 'Отправляем…';
+    submit.disabled = true; status.hidden = true; status.textContent = '';
     try {
       const token = await (await fetch('/includes/do_action.php', {credentials:'same-origin'})).json();
-      const data = new FormData(form); data.set('token', token.token); data.set('page_url', location.href); data.set('page_title', document.title);
+      const data = new FormData(form); data.set('token', token.token); data.set('page_url', location.href);
       const response = await fetch('/includes/do_action.php', {method:'POST', body:data, credentials:'same-origin'});
       const result = await response.json(); status.textContent = result.message;
       if (response.ok && result.ok) {
@@ -628,7 +629,7 @@ for (const form of document.querySelectorAll('form.request-form')) {
         form.after(success); form.hidden = true; success.querySelector('h2').focus({preventScroll:true});
       }
     } catch { status.textContent = 'Не удалось отправить заявку. Попробуйте позже или позвоните нам.'; }
-    finally { submit.disabled = false; }
+    finally { submit.disabled = false; status.hidden = !status.textContent; }
   });
 }
 
