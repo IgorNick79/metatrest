@@ -1546,3 +1546,7 @@ html { scrollbar-gutter: stable; }
 .partners-panel { border-bottom: 1px solid var(--line); }
 .about-media { position: relative; overflow: hidden; }
 .about-media > img { position: absolute; width: 146.2329%; height: 125.098%; max-width: none; left: -26.8836%; top: -25.098%; object-fit: cover; }
+/* Construction categories render three related projects. */
+@media (width > 1024px) {
+  .warehouse-related .case-related-track { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
