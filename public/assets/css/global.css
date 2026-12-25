@@ -1494,3 +1494,8 @@ main > .cms-breadcrumbs:first-child { padding-top: calc(var(--header-height) + 1
 html { scrollbar-gutter: stable; }
 
 .partners-row-offset { position: relative; left: calc((var(--partner-width) + 2 * var(--partner-pad-x) + var(--partner-gap)) / -2); }
+
+/* Stretch the native link over the card; dragging is handled by the track. */
+.build-card { position: relative; }
+.build-card-link::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+.build-card:focus-within { outline: 2px solid var(--accent); outline-offset: -2px; }
