@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru">{{Header? &pageTitle=`Склады и логистические комплексы — МетаТрест` &bodyClass=`catalog-page service-page warehouse-page frontend-page`}}
+<html lang="ru">{{Header? &pageTitle=`[*pagetitle*] — МетаТрест` &bodyClass=`catalog-page service-page warehouse-page frontend-page`}}
 {{MobileMenu}}
 <main>
 <section class="service-cover wrap" aria-labelledby="warehouse-title">

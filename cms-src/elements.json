@@ -533,6 +533,13 @@
             "name": "MetaTrestBreadcrumbs",
             "file": "snippets/MetaTrestBreadcrumbs.php",
             "sha256": ""
+        },
+        {
+            "kind": "snippets",
+            "id": 0,
+            "name": "MetaTrestRelatedProjects",
+            "file": "snippets/MetaTrestRelatedProjects.php",
+            "sha256": ""
         }
     ]
 }

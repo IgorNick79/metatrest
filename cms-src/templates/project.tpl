@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru">{{Header? &pageTitle=`Центр морских сооружений — МетаТрест` &bodyClass=`case-page frontend-page`}}
+<html lang="ru">{{Header? &pageTitle=`[*pagetitle*] — МетаТрест` &bodyClass=`case-page frontend-page`}}
 {{MobileMenu}}
 <main>
 <section class="case-cover wrap" aria-labelledby="case-title"><div class="case-cover-photo">[!MetaTrestProjectPage!]</div><div class="case-cover-content"><h1 class="display case-title" id="case-title">{{head}}</h1><ul class="case-meta body case-meta-text">[!MetaTrestProjectPage? &mode=`meta` !]</ul></div></section>
