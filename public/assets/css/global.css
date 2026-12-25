@@ -622,6 +622,9 @@ button, .button { cursor: pointer; }
 }
 .project-bottom { height: var(--project-bottom); }
 .project-bottom .caption {
+  align-self: stretch;
+  display: flex;
+  align-items: center;
   min-width: 0;
   padding: var(--project-caption-y) var(--build-pad-x);
   border-right: var(--hairline) solid var(--line-overlay);
