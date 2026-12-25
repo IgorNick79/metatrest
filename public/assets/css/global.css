@@ -1608,3 +1608,9 @@ html { scrollbar-gutter: stable; }
   .legal-page main > .cms-breadcrumbs:first-child { min-height: 48px; }
   .legal-page .cms-breadcrumbs li:not(:nth-child(3)) { display: block; }
 }
+/* Text fields use their existing underline as the focus indicator. */
+.request-field { transition: border-bottom-color 180ms ease; }
+.request-field:focus-within { border-bottom-color: var(--accent); }
+.request-field :is(input, select, textarea):focus,
+.request-field :is(input, select, textarea):focus-visible { outline: none; box-shadow: none; }
+@media (prefers-reduced-motion: reduce) { .request-field { transition: none; } }
