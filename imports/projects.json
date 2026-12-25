@@ -1,0 +1,208 @@
+{
+  "format": 1,
+  "source_sha256": "04dbb1ae7e884adc6057a8af1622aa296799ba568727b3e63b37257d2ea318d4",
+  "projects": [
+    {
+      "key": "hyundai-via-rus",
+      "match_alias": "hyundai-via-rus",
+      "title": "Завод «Хендэ Виа Рус»",
+      "menuindex": 10,
+      "source_pages": [
+        5
+      ],
+      "start_month": "2021-04",
+      "end_month": "2022-09",
+      "period": "апрель 2021 — сентябрь 2022",
+      "location": "г. Сестрорецк, Левашовское шоссе",
+      "description": "Монтаж металлоконструкций и кровельного профлиста, строительство склада промышленных отходов и облицовка стен с устройством отливов, парапета и доборных элементов",
+      "cover": "/assets/images/projects/hyundai-via-rus/page-05-01.jpeg",
+      "gallery": [
+        "/assets/images/projects/hyundai-via-rus/page-05-01.jpeg",
+        "/assets/images/projects/hyundai-via-rus/page-05-02.jpeg",
+        "/assets/images/projects/hyundai-via-rus/page-05-03.jpeg",
+        "/assets/images/projects/hyundai-via-rus/page-05-04.jpeg",
+        "/assets/images/projects/hyundai-via-rus/page-05-05.jpeg",
+        "/assets/images/projects/hyundai-via-rus/page-05-06.jpeg"
+      ],
+      "existing_update_fields": [
+        "menuindex",
+        "project_start_date",
+        "project_end_date",
+        "project_period",
+        "object_image",
+        "object_large_image",
+        "simplegallery"
+      ],
+      "warnings": []
+    },
+    {
+      "key": "new-holland",
+      "match_alias": "new-holland",
+      "title": "Новая Голландия",
+      "menuindex": 20,
+      "source_pages": [
+        2,
+        3,
+        4
+      ],
+      "start_month": "2025-12",
+      "end_month": "2026-06",
+      "period": "декабрь 2025 — июнь 2026",
+      "location": "СПб, наб. Адмиралтейского канала, 2",
+      "description": "Устройство стропильной системы кровли с разработкой КМД, изготовление и поставка металлоконструкций, демонтаж временной кровли. Подшивка и утепление кровли, изготовление и монтаж металлической лестницы, монтаж переходной антресоли. Строительство подземного мусоросборника.",
+      "cover": "/assets/images/projects/new-holland/page-02-01.jpeg",
+      "gallery": [
+        "/assets/images/projects/new-holland/page-02-01.jpeg",
+        "/assets/images/projects/new-holland/page-02-02.jpeg",
+        "/assets/images/projects/new-holland/page-02-03.jpeg",
+        "/assets/images/projects/new-holland/page-02-04.jpeg",
+        "/assets/images/projects/new-holland/page-03-05.jpeg",
+        "/assets/images/projects/new-holland/page-03-06.jpeg",
+        "/assets/images/projects/new-holland/page-03-07.jpeg",
+        "/assets/images/projects/new-holland/page-03-08.jpeg",
+        "/assets/images/projects/new-holland/page-04-09.jpeg",
+        "/assets/images/projects/new-holland/page-04-10.jpeg",
+        "/assets/images/projects/new-holland/page-04-11.jpeg",
+        "/assets/images/projects/new-holland/page-04-12.jpeg"
+      ],
+      "existing_update_fields": [
+        "menuindex",
+        "project_start_date",
+        "project_end_date",
+        "project_period",
+        "object_image",
+        "object_large_image",
+        "simplegallery"
+      ],
+      "warnings": []
+    },
+    {
+      "key": "marine-structures",
+      "match_alias": "marine-structures",
+      "title": "Центр строительства крупнотоннажных морских сооружений",
+      "menuindex": 30,
+      "source_pages": [
+        6
+      ],
+      "start_month": "2022-11",
+      "end_month": "2023-06",
+      "period": "ноябрь 2022 — июнь 2023",
+      "location": "Мурманская обл., село Белокаменка",
+      "description": "Комплекс работ по погружению шпунтовых свай длиной 19 м и 21 м, монтажу распределительного пояса и установке анкерных тяг",
+      "cover": "/assets/images/projects/marine-structures/page-06-01.jpeg",
+      "gallery": [
+        "/assets/images/projects/marine-structures/page-06-01.jpeg",
+        "/assets/images/projects/marine-structures/page-06-02.jpeg",
+        "/assets/images/projects/marine-structures/page-06-03.jpeg",
+        "/assets/images/projects/marine-structures/page-06-04.jpeg",
+        "/assets/images/projects/marine-structures/page-06-05.jpeg",
+        "/assets/images/projects/marine-structures/page-06-06.jpeg"
+      ],
+      "existing_update_fields": [
+        "menuindex",
+        "project_start_date",
+        "project_end_date",
+        "project_period",
+        "object_image",
+        "object_large_image",
+        "simplegallery"
+      ],
+      "warnings": []
+    },
+    {
+      "key": "ldm-etalon",
+      "match_alias": "ldm-etalon",
+      "title": "Жилой комплекс «ЛДМ», группа Эталон",
+      "menuindex": 40,
+      "source_pages": [
+        7
+      ],
+      "start_month": "2024-06",
+      "end_month": "2025-08",
+      "period": "июнь 2024 — август 2025",
+      "location": "СПб, ул. Профессора Попова, д. 47",
+      "description": "Монтаж распределительного пояса",
+      "cover": "/assets/images/projects/ldm-etalon/page-07-01.jpeg",
+      "gallery": [
+        "/assets/images/projects/ldm-etalon/page-07-01.jpeg",
+        "/assets/images/projects/ldm-etalon/page-07-02.jpeg",
+        "/assets/images/projects/ldm-etalon/page-07-03.jpeg",
+        "/assets/images/projects/ldm-etalon/page-07-04.jpeg"
+      ],
+      "existing_update_fields": [
+        "menuindex",
+        "project_start_date",
+        "project_end_date",
+        "project_period",
+        "object_image",
+        "object_large_image",
+        "simplegallery"
+      ],
+      "warnings": []
+    },
+    {
+      "key": "road-signs",
+      "match_alias": "road-signs",
+      "title": "Монтаж опор для дорожных знаков",
+      "menuindex": 50,
+      "source_pages": [
+        8
+      ],
+      "start_month": "2026-03",
+      "end_month": null,
+      "period": "март 2026",
+      "location": "КАД СПб, км 15+060",
+      "description": "Комплекс работ по монтажу опор с устройством фундаментов",
+      "cover": "/assets/images/projects/road-signs/page-08-01.jpeg",
+      "gallery": [
+        "/assets/images/projects/road-signs/page-08-01.jpeg",
+        "/assets/images/projects/road-signs/page-08-02.jpeg",
+        "/assets/images/projects/road-signs/page-08-03.jpeg",
+        "/assets/images/projects/road-signs/page-08-04.jpeg"
+      ],
+      "existing_update_fields": [
+        "menuindex",
+        "project_start_date",
+        "project_end_date",
+        "project_period",
+        "object_image",
+        "object_large_image",
+        "simplegallery"
+      ],
+      "warnings": [
+        "В PDF указан только март 2026; дата окончания не задана"
+      ]
+    },
+    {
+      "key": "reconstruction",
+      "match_alias": "reconstruction",
+      "title": "Реконструкция здания",
+      "menuindex": 60,
+      "source_pages": [
+        9
+      ],
+      "start_month": "2025-04",
+      "end_month": "2025-05",
+      "period": "апрель — май 2025",
+      "location": "г. Подольск, ул. Ак. Доллежаля, д. 3, стр. 2",
+      "description": "Комплекс работ по монтажу металлоконструкций",
+      "cover": "/assets/images/projects/reconstruction/page-09-01.jpeg",
+      "gallery": [
+        "/assets/images/projects/reconstruction/page-09-01.jpeg",
+        "/assets/images/projects/reconstruction/page-09-02.jpeg",
+        "/assets/images/projects/reconstruction/page-09-03.jpeg",
+        "/assets/images/projects/reconstruction/page-09-04.jpeg"
+      ],
+      "existing_update_fields": [
+        "menuindex",
+        "project_start_date",
+        "project_end_date",
+        "project_period",
+        "object_image",
+        "object_large_image",
+        "simplegallery"
+      ],
+      "warnings": []
+    }
+  ]
+}
