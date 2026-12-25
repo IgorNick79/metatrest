@@ -471,13 +471,13 @@ if (warehouseWorks) {
 }
 
 
-// Partners move only while hovered; keep the current position when paused.
+// Partners move automatically and pause on hover.
 for (const panel of document.querySelectorAll('.partners-panel')) {
   const rows = [...panel.querySelectorAll('.partners-row')];
   for (const row of rows) {
     const originals = [...row.children];
-    const appendRandom = () => {
-      const clone = originals[Math.floor(Math.random() * originals.length)].cloneNode(true);
+    const appendNext = () => {
+      const clone = originals[row.children.length % originals.length].cloneNode(true);
       clone.setAttribute('aria-hidden', 'true');
       if (clone.matches('a, button, [tabindex]')) clone.setAttribute('tabindex', '-1');
       clone.querySelectorAll('a, button, [tabindex]').forEach(el => el.setAttribute('tabindex', '-1'));
@@ -487,7 +487,7 @@ for (const panel of document.querySelectorAll('.partners-panel')) {
       const gap = parseFloat(getComputedStyle(row).columnGap) || 0;
       const tileWidth = originals[0].getBoundingClientRect().width || 160;
       const count = Math.ceil(Math.max(panel.clientWidth, 1920) / (tileWidth + gap)) + 2;
-      while (row.children.length < count) appendRandom();
+      while (row.children.length < count) appendNext();
     }
   }
   const tracks = rows.map(row => {
@@ -520,22 +520,23 @@ for (const panel of document.querySelectorAll('.partners-panel')) {
       const cycle = next && first ? next.offsetLeft - first.offsetLeft : 0;
       if (cycle > 0) {
         track.offset = (track.offset + elapsed * 28) % cycle;
-        track.row.style.transform = `translateX(${track.offset}px)`;
+        track.row.style.transform = `translateX(${-track.offset}px)`;
       }
     }
     frame = requestAnimationFrame(tick);
   }
   function start() {
-    if (hovered && !document.hidden && !reducedMotion.matches && !frame) frame = requestAnimationFrame(tick);
+    if (!hovered && !document.hidden && !reducedMotion.matches && !frame) frame = requestAnimationFrame(tick);
   }
   panel.addEventListener('pointerenter', event => {
     if (event.pointerType !== 'mouse') return;
     hovered = true;
-    start();
+    stop();
   });
-  panel.addEventListener('pointerleave', () => { hovered = false; stop(); });
+  panel.addEventListener('pointerleave', () => { hovered = false; start(); });
   document.addEventListener('visibilitychange', () => { stop(); start(); });
   reducedMotion.addEventListener('change', () => { stop(); start(); });
+  start();
 }
 
 // Catalog photo previews share the project gallery dialog.
