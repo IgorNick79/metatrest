@@ -1614,3 +1614,14 @@ html { scrollbar-gutter: stable; }
 .request-field :is(input, select, textarea):focus,
 .request-field :is(input, select, textarea):focus-visible { outline: none; box-shadow: none; }
 @media (prefers-reduced-motion: reduce) { .request-field { transition: none; } }
+/* Desktop hero: retain a visible strip of photo below the glass panel. */
+@media (width > 1024px) {
+  .home-page .hero-screen { --hero-photo-clearance: 40px; padding-bottom: var(--hero-photo-clearance); }
+  .home-page .hero-panel { top: 0; }
+}
+@media (1024px < width < 1760px) {
+  .home-page .hero-screen { --hero-photo-clearance: 24px; }
+}
+@media (1024px < width < 1440px) {
+  .home-page .hero-screen { --hero-photo-clearance: 16px; }
+}
