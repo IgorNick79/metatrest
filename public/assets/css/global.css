@@ -326,8 +326,9 @@ button, .button { cursor: pointer; }
 :is(.button--primary, .button--secondary):is(:disabled, [aria-disabled="true"]) { opacity: var(--button-disabled-opacity); }
 @media (hover: hover) {
   .button--primary:not(:disabled):not([aria-disabled="true"]):hover > :is(.button-text, .button-icon) {
-    background: transparent;
-    border-color: var(--button-line-hover);
+    background: #fff;
+    border-color: #fff;
+    color: var(--page);
   }
   .button--secondary:not(:disabled):not([aria-disabled="true"]):hover > :is(.button-text, .button-icon) {
     background: #fff;
@@ -1488,3 +1489,5 @@ main > .cms-breadcrumbs:first-child { padding-top: calc(var(--header-height) + 1
 
 /* Keep page width stable when dialogs lock document scrolling. */
 html { scrollbar-gutter: stable; }
+
+.partners-row-offset { position: relative; left: calc((var(--partner-width) + 2 * var(--partner-pad-x) + var(--partner-gap)) / -2); }
