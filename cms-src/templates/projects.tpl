@@ -43,7 +43,7 @@
       <input type="file" name="attachment" accept=".pdf,.doc,.docx,.xls,.xlsx,.zip" aria-label="Прикрепить ТЗ или проект">
     </label>
     <div class="request-submit flex flex-column">
-      <label class="request-consent flex"><input type="checkbox" name="consent" required><span class="body small consent">Даю согласие на обработку персональных данных в соответствии с <a class="request-policy" href="/privacy-policy/" target="_blank" rel="noopener noreferrer">Политикой конфиденциальности</a></span></label>
+      <label class="request-consent flex"><input type="checkbox" name="consent" required><span class="body small consent">Даю согласие на обработку персональных данных в соответствии с <a class="request-policy" href="/privacy-policy/">Политикой конфиденциальности</a></span></label>
       <button class="button button-primary label button-caption-lg" type="submit"><span class="button-text">Запросить расчёт</span><span class="button-icon"><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#arrow-link"></use></svg></span></button>
     </div>
   </form>
