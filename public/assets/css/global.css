@@ -1597,3 +1597,14 @@ html { scrollbar-gutter: stable; }
 @media (prefers-reduced-motion: reduce) {
   .build-card-footer, .build-card-arrow { transition: none; }
 }
+/* Legal pages have no cover: offset main, not the breadcrumb contents. */
+.legal-page main { padding-top: var(--header-height); }
+.legal-page main > .cms-breadcrumbs:first-child {
+  min-height: 54px;
+  padding: 0 var(--section-inset);
+  margin-inline: var(--gutter);
+}
+@media (width <= 1024px) {
+  .legal-page main > .cms-breadcrumbs:first-child { min-height: 48px; }
+  .legal-page .cms-breadcrumbs li:not(:nth-child(3)) { display: block; }
+}
