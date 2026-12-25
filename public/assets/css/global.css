@@ -600,7 +600,17 @@ button, .button { cursor: pointer; }
 .project-top, .project-bottom {
   position: relative;
   background: var(--overlay-tint);
-  backdrop-filter: blur(var(--glass-blur));
+  backdrop-filter: blur(60px);
+}
+.project-bottom::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: url('../img/grain-mono-sparse-35.webp');
+  background-size: 307px 307px;
+  opacity: .13;
+  pointer-events: none;
 }
 .project-top { height: var(--project-top); }
 .project-title {
