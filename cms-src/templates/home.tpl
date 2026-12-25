@@ -65,11 +65,11 @@
         <div class="about-media" aria-hidden="true"><img src="/assets/img/about-company.png" alt="" loading="lazy"></div>
         <ul class="about-stats grid">
           <li class="flex flex-column justify-between">
-            <p class="data metric">6 лет</p>
+            <p class="data metric">6 лет<span class="mobile-stat-sign">+</span></p>
             <p class="body medium stat-caption">работаем на рынке</p>
           </li>
           <li class="flex flex-column justify-between">
-            <p class="data metric">20<span class="mobile-stat-sign">+</span></p>
+            <p class="data metric">50k<span class="mobile-stat-sign">+</span></p>
             <p class="body medium stat-caption">производственных площадей</p>
           </li>
           <li class="flex flex-column justify-between">

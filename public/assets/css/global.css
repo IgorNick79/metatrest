@@ -1550,3 +1550,16 @@ html { scrollbar-gutter: stable; }
 @media (width > 1024px) {
   .warehouse-related .case-related-track { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+.about-stats .data.metric { display: flex; align-items: center; gap: 12px; font-size: var(--size-metric); line-height: .9; font-weight: 500; text-transform: uppercase; }
+.about-stats .mobile-stat-sign { color: var(--accent); }
+.about-stats .body.stat-caption { font-size: 12px; font-weight: 500; line-height: normal; letter-spacing: .06em; text-transform: uppercase; }
+@media (width > 1024px) {
+  .about-stats li { justify-content: center; gap: 12px; }
+  .about-stats li:nth-child(2) { border-color: var(--line-subtle); }
+}
+@media (width <= 1024px) {
+  .frontend-page .about-stats .data.metric { gap: 8px; }
+  .frontend-page .about-stats .mobile-stat-sign { margin-left: 0; }
+  .frontend-page .about-stats .body.stat-caption { font-size: var(--size-caps); }
+}
