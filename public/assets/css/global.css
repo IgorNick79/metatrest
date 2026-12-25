@@ -1529,3 +1529,17 @@ html { scrollbar-gutter: stable; }
 .warehouse-faq-item.faq-expanded .warehouse-faq-plus { display: none; }
 .warehouse-faq-item.faq-expanded .warehouse-faq-minus { display: block; }
 @media (prefers-reduced-motion: reduce) { .faq-transition { transition: none; } }
+/* One shared divider below services, including the photo half. */
+@media (width > 1024px) {
+  .home-page .services-grid { box-shadow: none; }
+  .home-page .services-list > :last-child { border-bottom: 0; }
+  .home-page .projects-section { position: relative; }
+  .home-page .projects-section::before {
+    content: '';
+    position: absolute;
+    inset: 0 0 auto;
+    height: 1px;
+    background: var(--line-subtle);
+    pointer-events: none;
+  }
+}
