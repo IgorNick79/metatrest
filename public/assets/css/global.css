@@ -1563,3 +1563,12 @@ html { scrollbar-gutter: stable; }
   .frontend-page .about-stats .mobile-stat-sign { margin-left: 0; }
   .frontend-page .about-stats .body.stat-caption { font-size: var(--size-caps); }
 }
+.legal-document { padding: 64px var(--section-inset); }
+.legal-document > h1 { margin-bottom: 40px; overflow-wrap: anywhere; }
+.legal-content { max-width: 1000px; line-height: 1.6; }
+.legal-content h2 { margin: 32px 0 12px; font-size: 24px; }
+.legal-content p { margin-bottom: 16px; }
+.legal-content a { text-decoration: underline; }
+.footer-policy-links { gap: 12px 24px; margin-bottom: 16px; }
+.footer-contact-line { display: inline-flex; align-items: center; gap: 8px; }
+.footer-contact-line > .icon { flex: none; width: 16px; height: 16px; }

@@ -43,7 +43,7 @@ if($mode==='import'){
  if($only!==null&&!$matched)throw new RuntimeException('Element not found in manifest: '.$only);
  if($conflicts){fwrite(STDERR,"Conflicting changes in DB and files:\n".implode("\n",$conflicts)."\nNothing imported.\n");exit(1);}
  if($pending){
-  $backup=$root.'/backups/elements-import-'.date('Ymd-His');mkdir($backup,0777,true);
+  $backup=$root.'/backups/elements-import-'.date('Ymd-His').'-'.bin2hex(random_bytes(3));mkdir($backup,0777,true);
   file_put_contents($backup.'/elements.json',json_encode(array_map(static fn($v)=>['table'=>$v['table'],'before'=>$v['before']],$pending),JSON_UNESCAPED_UNICODE|JSON_PRETTY_PRINT|JSON_THROW_ON_ERROR));
   foreach($pending as $item){$table=$item['table'];$field=$item['field'];if($item['id']){$q=$db->prepare("UPDATE `$table_prefix$table` SET `$field`=? WHERE id=?");$q->bind_param('si',$item['content'],$item['id']);}else{$nf=$item['nameField'];$q=$db->prepare("INSERT INTO `$table_prefix$table` (`$nf`,`$field`) VALUES (?,?)");$q->bind_param('ss',$item['name'],$item['content']);}$q->execute();}
   // Rebuild CMS caches through the supported API.
