@@ -1092,9 +1092,9 @@ button, .button { cursor: pointer; }
 .home-page .build-card-media { overflow: hidden; }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .home-page .project-card .project-photo,
-  .home-page .build-card-media img { transition: transform 300ms ease; }
+  .home-page .build-card-media img { transition: transform 650ms cubic-bezier(.2, .6, .3, 1); transform-origin: center; }
   .home-page .project-card:hover .project-photo,
-  .home-page .build-card:hover .build-card-media img { transform: scale(1.03); }
+  .home-page .build-card:hover .build-card-media img { transform: scale(1.01); }
 }
 
 /* Construction catalogue — Figma 1920. Shared Service and Process components. */
