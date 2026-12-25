@@ -11,8 +11,8 @@
           <li class="flex"><span class="footer-index" aria-hidden="true">3.5</span><button type="button" data-estimate-open aria-haspopup="dialog" aria-controls="estimate-popup">Запросить расчёт</button></li>
         </ul>
         <ul class="footer-links flex flex-column">
-          <li class="flex"><span class="footer-index" aria-hidden="true">4.1</span><span>Политика конфиденциальности</span></li>
-          <li class="flex"><span class="footer-index" aria-hidden="true">4.2</span><span>Согласие на обработку ПДн</span></li>
+          <li class="flex"><span class="footer-index" aria-hidden="true">4.1</span><a href="/privacy-policy/">Политика конфиденциальности</a></li>
+          <li class="flex"><span class="footer-index" aria-hidden="true">4.2</span><a href="/personal-data-consent/">Согласие на обработку ПДн</a></li>
           <li class="flex"><span class="footer-index" aria-hidden="true">4.3</span><span>Оферта</span></li>
           <li class="flex"><span class="footer-index" aria-hidden="true">4.4</span><span>Карта сайта</span></li>
           <li class="flex"><span class="footer-index" aria-hidden="true">4.5</span><span>Сертификат СРО</span></li>
