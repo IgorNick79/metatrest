@@ -522,7 +522,7 @@
   .case-page {
  --case-right: 56px; --case-meta-width: 300px;
   }
-.case-related-track { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.case-related-track { grid-template-columns: repeat(3,minmax(0,1fr)); }
 }
 
 @media (1025px <= width < 1760px) { .construction-page { --construction-section-height: 200px; --construction-section-bottom: 20px; } }

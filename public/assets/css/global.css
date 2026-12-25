@@ -1061,7 +1061,7 @@ button, .button { cursor: pointer; }
 .case-cta .button { width: 432px; max-width: calc(100% - 32px); }
 .case-related { padding-bottom: 40px; }
 .case-related > .section-heading { min-height: var(--case-related-top); height: auto; margin: 0; padding: 0 var(--section-inset); align-items: center; }
-.case-related-track { grid-template-columns: repeat(4,minmax(0,1fr)); gap: var(--case-gutter); padding: var(--case-related-gap) var(--section-inset) 0; }
+.case-related-track { grid-template-columns: repeat(3,minmax(0,1fr)); gap: var(--case-gutter); padding: var(--case-related-gap) var(--section-inset) 0; }
 .case-related-track .project-card { height: var(--case-card-height); }
 .case-related-track .project-title { padding: 24px 40px 20px 16px; }
 .case-related-track .project-years { padding: 16px; }
