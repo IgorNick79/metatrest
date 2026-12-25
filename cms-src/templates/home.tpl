@@ -3,7 +3,7 @@
 {{Header? &pageTitle=`МетаТрест — строительная компания` &bodyClass=`home-page frontend-page`}}
 
   {{MobileMenu}}
-  <main>{{Breadcrumbs}}
+  <main>
     <section class="hero-screen" aria-labelledby="hero-title">
       <div class="hero-media wrap" aria-hidden="true">
         <img class="cover" src="/assets/img/hero.webp" alt="">
