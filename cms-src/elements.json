@@ -526,6 +526,13 @@
             "name": "MetaTrestDownload",
             "file": "snippets/MetaTrestDownload.php",
             "sha256": "0d37f90e25710db204537b44f0870ba9948b2e54f8dec1dc46103bb9baf70593"
+        },
+        {
+            "kind": "snippets",
+            "id": 0,
+            "name": "MetaTrestBreadcrumbs",
+            "file": "snippets/MetaTrestBreadcrumbs.php",
+            "sha256": ""
         }
     ]
 }
