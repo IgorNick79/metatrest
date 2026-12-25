@@ -660,3 +660,37 @@ if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
     select.tabIndex=-1;select.classList.add('custom-select-native'); host.append(toggle,list);sync();
   });
 }
+
+// Keep details open during its closing transition; native details remains the fallback.
+for (const item of document.querySelectorAll('.warehouse-faq-item')) {
+  const summary = item.querySelector('summary');
+  const answer = item.querySelector('.warehouse-faq-answer');
+  if (!summary || !answer) continue;
+  const panel = document.createElement('div');
+  panel.className = 'faq-transition';
+  const inner = document.createElement('div');
+  inner.className = 'faq-transition-inner';
+  answer.before(panel); panel.append(inner); inner.append(answer);
+  let expanded = item.open;
+  let closingTimer = 0;
+  item.classList.toggle('faq-expanded', expanded);
+  summary.setAttribute('aria-expanded', String(expanded));
+  panel.inert = !expanded;
+  summary.addEventListener('click', event => {
+    event.preventDefault();
+    clearTimeout(closingTimer);
+    expanded = !expanded;
+    summary.setAttribute('aria-expanded', String(expanded));
+    panel.inert = !expanded;
+    if (expanded) {
+      item.open = true;
+      // Establish the collapsed grid before starting the opening transition.
+      panel.getBoundingClientRect();
+      item.classList.add('faq-expanded');
+    } else {
+      item.classList.remove('faq-expanded');
+      if (reducedMotion.matches) item.open = false;
+      else closingTimer = setTimeout(() => { if (!expanded) item.open = false; }, 360);
+    }
+  });
+}

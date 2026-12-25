@@ -1521,3 +1521,11 @@ html { scrollbar-gutter: stable; }
   outline: none;
   border-bottom-color: var(--accent);
 }
+.faq-transition { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 350ms ease; }
+.faq-transition-inner { min-height: 0; overflow: hidden; }
+.faq-expanded > .faq-transition { grid-template-rows: 1fr; }
+.warehouse-faq-item:has(> .faq-transition) .warehouse-faq-plus { display: block; }
+.warehouse-faq-item:has(> .faq-transition) .warehouse-faq-minus { display: none; }
+.warehouse-faq-item.faq-expanded .warehouse-faq-plus { display: none; }
+.warehouse-faq-item.faq-expanded .warehouse-faq-minus { display: block; }
+@media (prefers-reduced-motion: reduce) { .faq-transition { transition: none; } }
