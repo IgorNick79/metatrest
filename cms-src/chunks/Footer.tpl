@@ -29,8 +29,8 @@
     <div class="footer-bottom grid">
       <ul class="footer-socials flex flex-column label caps" aria-label="Социальные сети">
         
-        [[if? &separator=`^` &is=`[(client_max)]^notempty` &then=`<li><a href="[(client_max)]" target="_blank" rel="noopener noreferrer">Макс <span class="footer-social-desktop-arrow" aria-hidden="true">↗</span><svg class="icon mobile-only" aria-hidden="true"><use href="/assets/svg/sprite.svg#link-outline"></use></svg></a></li>`]]
-        [[if? &separator=`^` &is=`[(client_telegram)]^notempty` &then=`<li><a href="[(client_telegram)]" target="_blank" rel="noopener noreferrer">Телеграм <span class="footer-social-desktop-arrow" aria-hidden="true">↗</span><svg class="icon mobile-only" aria-hidden="true"><use href="/assets/svg/sprite.svg#link-outline"></use></svg></a></li>`]]
+        [!if? &separator=`^` &is=`[(client_max)]^notempty` &then=`<li><a href="[(client_max)]" target="_blank" rel="noopener noreferrer">Макс <span class="footer-social-desktop-arrow" aria-hidden="true">↗</span><svg class="icon mobile-only" aria-hidden="true"><use href="/assets/svg/sprite.svg#link-outline"></use></svg></a></li>`!]
+        [!if? &separator=`^` &is=`[(client_telegram)]^notempty` &then=`<li><a href="[(client_telegram)]" target="_blank" rel="noopener noreferrer">Телеграм <span class="footer-social-desktop-arrow" aria-hidden="true">↗</span><svg class="icon mobile-only" aria-hidden="true"><use href="/assets/svg/sprite.svg#link-outline"></use></svg></a></li>`!]
       </ul>
       <div class="footer-contacts" id="footer-contacts">
         <address class="footer-address flex flex-column">
