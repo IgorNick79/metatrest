@@ -10,6 +10,7 @@
     --project-meta-icon: 16px;
     --header-gap: 32px;
     --header-action-gap: 24px;
+    --header-contact-gap: 20px;
     --nav-gap: 24px;
     --photo-width: calc(100% + 5px);
     --hero-overlap: 36px;
@@ -44,6 +45,7 @@
     --project-meta-icon: 12px;
     --header-gap: 24px;
     --header-action-gap: 32px;
+    --header-contact-gap: 16px;
     --nav-gap: 16px;
     --panel-offset: 48px;
     --hero-overlap: 33px;
@@ -260,11 +262,11 @@
 @media (width < 1760px) {
   .build-section { --build-thumb-width: 1157px; --build-thumb-height: 5px; }
   .header-nav .icon { width: 12px; height: 12px; }
-  .site-header .button { margin-left: 0; }
+  .site-header .button { margin-left: calc(var(--header-action-gap) - var(--header-gap)); }
 }
 @media (width < 1440px) {
   .build-section { --build-thumb-width: 925px; --build-thumb-height: 4px; }
-  .site-header .button { margin-left: 8px; }
+  .site-header .button { margin-left: calc(var(--header-action-gap) - var(--header-gap)); }
 }
 
 /* Intermediate desktop sizes. Values between the Figma reference widths are interpolated. */

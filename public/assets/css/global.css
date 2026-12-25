@@ -359,13 +359,13 @@ button, .button { cursor: pointer; }
 }
 .header-logo { flex: none; }
 .header-logo img { height: var(--logo-height); width: var(--logo-width); }
-.header-contacts { min-width: 0; gap: var(--nav-gap); }
+.header-contacts { min-width: 0; gap: var(--header-contact-gap, var(--nav-gap)); }
 .header-address { color: var(--muted); overflow: hidden; text-overflow: ellipsis; }
 .header-nav { gap: var(--nav-gap); }
 .header-nav li { display: flex; align-items: center; gap: 8px; }
 .site-header .button {
   --size-button: var(--size-button-sm);
-  margin-left: 24px;
+  margin-left: calc(var(--header-action-gap) - var(--header-gap));
 }
 .header-nav .icon { opacity: .8; }
 
