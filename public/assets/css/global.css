@@ -1498,4 +1498,4 @@ html { scrollbar-gutter: stable; }
 /* Stretch the native link over the card; dragging is handled by the track. */
 .build-card { position: relative; }
 .build-card-link::after { content: ''; position: absolute; inset: 0; z-index: 1; }
-.build-card:focus-within { outline: 2px solid var(--accent); outline-offset: -2px; }
+.build-card-link:focus-visible { outline: 1px solid currentColor; outline-offset: 3px; }
