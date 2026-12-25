@@ -1513,3 +1513,11 @@ html { scrollbar-gutter: stable; }
 @media (hover: hover) {
   :is(.cms-breadcrumbs, .case-breadcrumbs, .service-breadcrumbs) a:hover { color: #fff; }
 }
+
+:is(.cms-breadcrumbs, .case-breadcrumbs, .service-breadcrumbs) a {
+  border-bottom: 1px solid transparent;
+}
+:is(.cms-breadcrumbs, .case-breadcrumbs, .service-breadcrumbs) a:focus-visible {
+  outline: none;
+  border-bottom-color: var(--accent);
+}
