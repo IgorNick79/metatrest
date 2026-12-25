@@ -1575,3 +1575,25 @@ html { scrollbar-gutter: stable; }
 @media (hover: hover) {
   .footer-policy-links a:hover { color: #fff; }
 }
+
+/* Header optical alignment from the desktop Figma reference coordinates. */
+@media (width >= 1760px) {
+  .header-logo { position: relative; top: -2.5px; }
+  .header-contacts > a { position: relative; top: -.5px; }
+  .header-address { position: relative; top: -1.5px; }
+  .header-inner > nav { position: relative; top: 1.5px; }
+  .site-header .button { position: relative; top: 1px; }
+}
+@media (1280px <= width < 1440px) {
+  .header-logo, .header-contacts { position: relative; top: -2px; }
+  .site-header .button { position: relative; top: -1px; }
+}
+.build-card-footer, .build-card-arrow { transition: background-color 250ms ease, color 250ms ease, border-color 250ms ease; }
+@media (hover: hover) {
+  .build-card:hover .build-card-footer,
+  .build-card:hover .build-card-arrow { background-color: #fff; color: var(--page); border-color: var(--page); }
+  .build-card:hover .build-card-link { color: var(--page); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .build-card-footer, .build-card-arrow { transition: none; }
+}
