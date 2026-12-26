@@ -1,0 +1,9 @@
+[
+  {
+    "id": "001_tv_schema",
+    "file": "001_tv_schema.php",
+    "dependencies": [
+      "001-tv-schema.json"
+    ]
+  }
+]

@@ -1,5 +1,10 @@
 # MetaTrest — Evolution CMS workspace
 
+Актуальное обновление DEV/STAGE/PROD: `php scripts/deploy.php --apply` после `git pull --ff-only`.
+Проверка без записи: `php scripts/deploy.php --dry-run`.
+Подробности: [единый деплой и миграции](docs/deployment.md).
+Статические public/*.html и scripts/sync_shared.py удалены; соответствующие разделы ниже описывают историю вёрстки, а не текущий процесс обновления CMS.
+
 Рабочий каталог: `C:\OSPanel_new\home\metatrest.local`.
 Корень сайта: `public/`. Git находится в корне проекта, не внутри `public/`.
 
