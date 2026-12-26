@@ -33,5 +33,12 @@
     "dependencies": [
       "005-marine-gallery-captions.json"
     ]
+  },
+  {
+    "id": "006_resource_content",
+    "file": "006_resource_content.php",
+    "dependencies": [
+      "006-resource-content-data.php"
+    ]
   }
 ]

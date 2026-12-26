@@ -788,5 +788,335 @@
         "rank": "107"
       }
     ]
+  },
+  {
+    "definition": {
+      "type": "text",
+      "name": "service_section_title",
+      "caption": "Заголовок состава работ",
+      "description": "Редактируется в соответствующем ресурсе. Для таблиц: кнопки добавления и удаления строк.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "200",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Услуга",
+        "rank": "200"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "textarea",
+      "name": "service_section_intro",
+      "caption": "Вводный текст состава работ",
+      "description": "Редактируется в соответствующем ресурсе. Для таблиц: кнопки добавления и удаления строк.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "201",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Услуга",
+        "rank": "201"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "textarea",
+      "name": "service_products",
+      "caption": "Состав работ / продукция",
+      "description": "Редактируется в соответствующем ресурсе. Для таблиц: кнопки добавления и удаления строк.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "202",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Услуга",
+        "rank": "202"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "textarea",
+      "name": "service_benefits",
+      "caption": "Преимущества",
+      "description": "Редактируется в соответствующем ресурсе. Для таблиц: кнопки добавления и удаления строк.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "203",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Услуга",
+        "rank": "203"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "text",
+      "name": "service_benefits_title",
+      "caption": "Заголовок преимуществ",
+      "description": "Редактируется в соответствующем ресурсе. Для таблиц: кнопки добавления и удаления строк.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "204",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Услуга",
+        "rank": "204"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "text",
+      "name": "service_stages_title",
+      "caption": "Заголовок этапов",
+      "description": "Редактируется в соответствующем ресурсе. Для таблиц: кнопки добавления и удаления строк.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "205",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Услуга",
+        "rank": "205"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "textarea",
+      "name": "service_stages_intro",
+      "caption": "Вводный текст этапов",
+      "description": "Редактируется в соответствующем ресурсе. Для таблиц: кнопки добавления и удаления строк.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "206",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Услуга",
+        "rank": "206"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "text",
+      "name": "context_title",
+      "caption": "Заголовок блока конструкции",
+      "description": "Редактируется в соответствующем ресурсе. Для таблиц: кнопки добавления и удаления строк.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "207",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Склад",
+        "rank": "207"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "textarea",
+      "name": "context_intro",
+      "caption": "Крупный вводный текст",
+      "description": "Редактируется в соответствующем ресурсе. Для таблиц: кнопки добавления и удаления строк.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "208",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Склад",
+        "rank": "208"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "textarea",
+      "name": "context_description",
+      "caption": "Описание конструкции",
+      "description": "Редактируется в соответствующем ресурсе. Для таблиц: кнопки добавления и удаления строк.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "209",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Склад",
+        "rank": "209"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "textarea",
+      "name": "context_factors",
+      "caption": "Факторы конструкции",
+      "description": "Редактируется в соответствующем ресурсе. Для таблиц: кнопки добавления и удаления строк.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "210",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Склад",
+        "rank": "210"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "textarea",
+      "name": "context_parameters_description",
+      "caption": "Технологические параметры объекта",
+      "description": "Редактируется в соответствующем ресурсе. Для таблиц: кнопки добавления и удаления строк.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "211",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Склад",
+        "rank": "211"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "image",
+      "name": "context_scheme_image",
+      "caption": "Схема: десктоп",
+      "description": "Редактируется в соответствующем ресурсе. Для таблиц: кнопки добавления и удаления строк.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "212",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Склад",
+        "rank": "212"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "image",
+      "name": "context_scheme_mobile",
+      "caption": "Схема: мобильная",
+      "description": "Редактируется в соответствующем ресурсе. Для таблиц: кнопки добавления и удаления строк.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "213",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Склад",
+        "rank": "213"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "text",
+      "name": "context_scheme_alt",
+      "caption": "Описание схемы для доступности",
+      "description": "Редактируется в соответствующем ресурсе. Для таблиц: кнопки добавления и удаления строк.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "214",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Склад",
+        "rank": "214"
+      }
+    ]
   }
 ]

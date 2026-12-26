@@ -28,9 +28,27 @@ mm_ddMultipleFields('faq_items', '', '', 'field,textarea', 'Вопрос,Отв�
 mm_createTab('FAQ', 'faq', '', '', '', '');
 mm_moveFieldsToTab('faq_items', 'faq', '', '');
 
-mm_createTab('Этапы', 'stages', '', '8,10', '', '');
-mm_ddMultipleFields('page_stages', '', '8,10', 'field,textarea,image', 'Название,Описание,Картинка', '250,450,200', '||', '::');
-mm_moveFieldsToTab('page_stages', 'stages', '', '8,10');
+// Resolve current template by name: DEV/STAGE IDs can differ.
+$currentContentTemplate=$modx->db->getValue($modx->db->query('SELECT templatename FROM '.$modx->getFullTableName('site_templates').' WHERE id='.(int)($content['template']??0)));
+if(in_array($currentContentTemplate,['Склад','Услуга'],true)) {
+    mm_createTab('Этапы', 'stages');
+    mm_ddMultipleFields('page_stages', '', '', 'field,textarea,image', 'Название,Описание,Картинка', '250,450,200', '||', '::');
+    mm_moveFieldsToTab('page_stages', 'stages');
+}
+if($currentContentTemplate==='Услуга') {
+    mm_createTab('Состав работ', 'service_content');
+    mm_ddMultipleFields('service_products', '', '', 'field,textarea,image', 'Название,Описание,Картинка (необязательно)', '250,450,200', '||', '::');
+    mm_moveFieldsToTab('service_section_title,service_section_intro,service_products', 'service_content');
+    mm_moveFieldsToTab('service_stages_title,service_stages_intro', 'stages');
+    mm_createTab('Преимущества', 'service_benefits');
+    mm_ddMultipleFields('service_benefits', '', '', 'field,textarea', 'Название,Описание', '300,600', '||', '::');
+    mm_moveFieldsToTab('service_benefits_title,service_benefits', 'service_benefits');
+}
+if($currentContentTemplate==='Склад') {
+    mm_createTab('Конструкция и схема', 'construction_context');
+    mm_ddMultipleFields('context_factors', '', '', 'field,textarea', 'Название,Описание', '300,600', '||', '::');
+    mm_moveFieldsToTab('context_title,context_intro,context_description,context_factors,context_parameters_description,context_scheme_image,context_scheme_mobile,context_scheme_alt', 'construction_context');
+}
 
 mm_createTab('Партнёры', 'partners', '', '4', '', '');
 mm_ddMultipleFields('partners_items', '', '4', 'image,field,field', 'Логотип,Ссылка,Название', '250,350,250', '||', '::');
