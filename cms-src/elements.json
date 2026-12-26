@@ -547,6 +547,20 @@
             "name": "MetaTrestPageContent",
             "file": "snippets/MetaTrestPageContent.php",
             "sha256": ""
+        },
+        {
+            "kind": "snippets",
+            "id": 0,
+            "name": "MetaTrestAbout",
+            "file": "snippets/MetaTrestAbout.php",
+            "sha256": ""
+        },
+        {
+            "kind": "chunks",
+            "id": 0,
+            "name": "AboutBlock",
+            "file": "chunks/AboutBlock.tpl",
+            "sha256": ""
         }
     ]
 }

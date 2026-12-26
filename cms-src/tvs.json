@@ -656,5 +656,137 @@
         "rank": "0"
       }
     ]
+  },
+  {
+    "definition": {
+      "type": "text",
+      "name": "about_stat_1_value",
+      "caption": "Показатель 1: значение",
+      "description": "Заполняется в ресурсе «О компании» внутри «Главная».",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "102",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Minimal Template",
+        "rank": "102"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "text",
+      "name": "about_stat_1_caption",
+      "caption": "Показатель 1: подпись",
+      "description": "Заполняется в ресурсе «О компании» внутри «Главная».",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "103",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Minimal Template",
+        "rank": "103"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "text",
+      "name": "about_stat_2_value",
+      "caption": "Показатель 2: значение",
+      "description": "Заполняется в ресурсе «О компании» внутри «Главная».",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "104",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Minimal Template",
+        "rank": "104"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "text",
+      "name": "about_stat_2_caption",
+      "caption": "Показатель 2: подпись",
+      "description": "Заполняется в ресурсе «О компании» внутри «Главная».",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "105",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Minimal Template",
+        "rank": "105"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "text",
+      "name": "about_stat_3_value",
+      "caption": "Показатель 3: значение",
+      "description": "Заполняется в ресурсе «О компании» внутри «Главная».",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "106",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Minimal Template",
+        "rank": "106"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "text",
+      "name": "about_stat_3_caption",
+      "caption": "Показатель 3: подпись",
+      "description": "Заполняется в ресурсе «О компании» внутри «Главная».",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "107",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Minimal Template",
+        "rank": "107"
+      }
+    ]
   }
 ]

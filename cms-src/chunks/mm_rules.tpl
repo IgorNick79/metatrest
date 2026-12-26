@@ -35,3 +35,22 @@ mm_moveFieldsToTab('page_stages', 'stages', '', '8,10');
 mm_createTab('Партнёры', 'partners', '', '4', '', '');
 mm_ddMultipleFields('partners_items', '', '4', 'image,field,field', 'Логотип,Ссылка,Название', '250,350,250', '||', '::');
 mm_moveFieldsToTab('partners_items', 'partners', '', '4');
+
+// Home About is edited entirely in one resource, independent of environment IDs.
+if (($content['alias'] ?? '') === 'home-about') {
+    $aboutFields='pagetitle,longtitle,introtext,content,object_image,about_stat_1_value,about_stat_1_caption,about_stat_2_value,about_stat_2_caption,about_stat_3_value,about_stat_3_caption';
+    mm_createTab('Блок о компании', 'home_about', '', '', 'Заголовок, тексты, фотография и три показателя главной страницы. Значение можно вводить со знаком +.');
+    mm_moveFieldsToTab($aboutFields, 'home_about');
+    mm_renameField('pagetitle', 'Название блока');
+    mm_renameField('longtitle', 'Крупный заголовок', '', '', 'Каждая новая строка станет переносом в заголовке.');
+    mm_renameField('introtext', 'Основной текст');
+    mm_renameField('content', 'Дополнительный текст');
+    mm_renameField('object_image', 'Фотография блока');
+    $otherTVs=[];
+    $aboutAllowed=explode(',',$aboutFields);
+    $aboutTVQuery=$modx->db->query('SELECT name FROM '.$modx->getFullTableName('site_tmplvars'));
+    while($aboutTVRow=$modx->db->getRow($aboutTVQuery)) if(!in_array($aboutTVRow['name'],$aboutAllowed,true))$otherTVs[]=$aboutTVRow['name'];
+    if($otherTVs)mm_hideFields(implode(',',$otherTVs));
+    mm_hideFields('description,menutitle,link_attributes,alias');
+    mm_hideTabs('seo,parameters,faq,stages,partners');
+}

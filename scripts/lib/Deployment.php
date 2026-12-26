@@ -107,6 +107,8 @@ final class Deployment
         if(!$pending&&!$changes&&!$tvChanges) echo "Already up to date.\n";
         $backup=($pending||$changes||$tvChanges)?$this->backup():'';
         if(!$exists&&$pending) $this->db->query("CREATE TABLE IF NOT EXISTS `$ledger` (migration_id VARCHAR(190) NOT NULL PRIMARY KEY, checksum CHAR(64) NOT NULL, status VARCHAR(20) NOT NULL, started_at DATETIME NOT NULL, applied_at DATETIME NULL, backup_path TEXT NOT NULL, error TEXT NULL) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
+        // Content migrations can seed values only after all declared TVs exist.
+        if($tvChanges) TVSchema::sync($this,true);
         foreach($pending as [$id,$checksum,$migration]) {
             $this->execute("INSERT INTO `$ledger` (migration_id,checksum,status,started_at,backup_path) VALUES (?,?,'applying',NOW(),?)",[$id,$checksum,$backup]);
             try {
@@ -118,7 +120,6 @@ final class Deployment
                 throw new RuntimeException("Migration $id failed: ".$e->getMessage()."; backup: $backup",0,$e);
             }
         }
-        if($tvChanges) TVSchema::sync($this,true);
         if($changes) $this->child([$this->root.'/scripts/sync_modx_elements.php','import','--deploy']);
         // Schema-only changes need cache clearing too, even when element importer is a no-op.
         $code='define("MODX_API_MODE",true);define("MODX_BASE_PATH",'.var_export(MODX_BASE_PATH,true).');define("MODX_BASE_URL","/");define("MODX_SITE_URL","http://localhost/");require MODX_BASE_PATH."index.php";$modx->clearCache("full");';

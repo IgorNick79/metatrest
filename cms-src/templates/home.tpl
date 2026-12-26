@@ -47,38 +47,7 @@
         <h2 class="heading section" id="partners-title">Партнёры и клиенты</h2>
       </div>
       [!MetaTrestPartners!]</section>
-    <section class="about-section wrap" aria-labelledby="about-title">
-      <div class="section-heading flex align-end">
-        <h2 class="heading section" id="about-title">О компании</h2>
-      </div>
-      <div class="about-grid grid">
-        <div class="about-copy flex flex-column justify-between align-start">
-          <div class="about-intro flex flex-column">
-            <h3 class="heading lead">МетаТрест —<br>сила конструкции <br>в каждом этапе</h3>
-            <p class="body medium">Работаем с 2020 года. Собственное производство и техника. Разрабатываем КМД, изготавливаем и монтируем — за счёт этого контролируем качество на каждом этапе.</p>
-          </div>
-          <a class="button button-inverse label button-caption-md" href="/about/">
-            <span class="button-text">Узнать больше о нас</span>
-            <span class="button-icon"><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#arrow-link"></use></svg></span>
-          </a>
-        </div>
-        <div class="about-media" aria-hidden="true"><img src="/assets/img/about-company.png" alt="" loading="lazy"></div>
-        <ul class="about-stats grid">
-          <li class="flex flex-column justify-between">
-            <p class="data metric">6 лет<span class="mobile-stat-sign">+</span></p>
-            <p class="body medium stat-caption">работаем на рынке</p>
-          </li>
-          <li class="flex flex-column justify-between">
-            <p class="data metric">50k<span class="mobile-stat-sign">+</span></p>
-            <p class="body medium stat-caption">производственных площадей</p>
-          </li>
-          <li class="flex flex-column justify-between">
-            <p class="data metric">120<span class="mobile-stat-sign">+</span></p>
-            <p class="body medium stat-caption">партнёров и клиентов в Санкт-Петербурге, ЛО и Москве</p>
-          </li>
-        </ul>
-      </div>
-    </section>
+    [!MetaTrestAbout!]
   </main>
   <!-- shared:footer -->
   {{Footer}}

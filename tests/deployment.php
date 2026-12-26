@@ -39,11 +39,11 @@ try {
     $d->execute("DELETE FROM {$testPrefix}site_tmplvar_templates WHERE tmplvarid=87654 AND templateid=?",[$first]);
     $d->execute("UPDATE {$testPrefix}site_tmplvar_templates SET rank=543 WHERE tmplvarid=87654");
     $drifted=$d->rows("SELECT * FROM {$testPrefix}site_tmplvars ORDER BY id");
-    verify(TVSchema::sync($d,false)===2,'Drift not detected');
+    verify(TVSchema::sync($d,false)===8,'Drift not detected');
     verify($drifted===$d->rows("SELECT * FROM {$testPrefix}site_tmplvars ORDER BY id"),'TV dry run wrote changes');
-    verify(TVSchema::sync($d,true)===2,'TV repair not applied');
+    verify(TVSchema::sync($d,true)===8,'TV repair not applied');
     verify(TVSchema::sync($d,false)===0,'TV repair is not idempotent');
-    verify((int)$d->rows("SELECT COUNT(*) AS n FROM {$testPrefix}site_tmplvars")[0]['n']===20,'Missing TV not recreated');
+    verify((int)$d->rows("SELECT COUNT(*) AS n FROM {$testPrefix}site_tmplvars")[0]['n']===26,'Missing TV not recreated');
     verify($d->uniqueId('site_tmplvars','name','partners_items')!==null,'Partners TV missing');
     $expected=json_decode(file_get_contents($d->root.'/cms-src/tvs.json'),true);
     $definition=array_values(array_filter($expected,static fn($e)=>$e['definition']['name']==='object_image'))[0]['definition'];
