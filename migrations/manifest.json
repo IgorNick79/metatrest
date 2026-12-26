@@ -19,5 +19,12 @@
     "dependencies": [
       "003-home-hero.json"
     ]
+  },
+  {
+    "id": "004_marine_gallery_caption",
+    "file": "004_marine_gallery_caption.php",
+    "dependencies": [
+      "004-marine-gallery-caption.json"
+    ]
   }
 ]
