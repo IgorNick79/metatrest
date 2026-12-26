@@ -11,4 +11,8 @@ for($i=1;$i<=3;$i++){
  $data['hero_stat_'.$i.'_value']=($greater?'<span class="metric-sign">&gt;</span>':'').$e($plus?rtrim(substr($value,0,-1)):$value).($plus?'<span class="metric-sign">+</span>':'');
  $data['hero_stat_'.$i.'_caption']=nl2br($e($values['about_stat_'.$i.'_caption']??''),false);
 }
+$data['hero_download']=$modx->runSnippet('MetaTrestDownload',['kind'=>'projects','class'=>'button button--secondary label button-caption-lg','label'=>'
+  <span class="button-text">Скачать наши проекты <svg class="icon pdf-badge" aria-hidden="true"><use href="/assets/svg/sprite.svg#pdf-badge"></use></svg></span>
+  <span class="button-icon"><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#arrow-download"></use></svg></span>
+']);
 return $modx->parseChunk('HeroBlock',$data,'[+','+]');

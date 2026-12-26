@@ -11,10 +11,7 @@
   <span class="button-text">Запросить расчёт</span>
   <span class="button-icon"><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#arrow-link"></use></svg></span>
 </button>
-            [!MetaTrestDownload? &kind=`projects` &class=`button button--secondary label button-caption-lg` &label=`
-  <span class="button-text">Скачать наши проекты <svg class="icon pdf-badge" aria-hidden="true"><use href="/assets/svg/sprite.svg#pdf-badge"></use></svg></span>
-  <span class="button-icon"><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#arrow-download"></use></svg></span>
-` !]
+            [+hero_download+]
           </div>
         </div>
         <ul class="hero-stats flex justify-between nowrap">

@@ -30,6 +30,7 @@ try {
  $modx=new class($adapter,$fixture,$d->root) {
   public array $config=['site_start'=>876001];
   public function __construct(public object $db,private string $prefix,private string $root){}
+  public function runSnippet($name,$args){if($name!=='MetaTrestDownload')throw new RuntimeException('Unexpected nested snippet');return '<a class="'.$args['class'].'" href="/projects.pdf">'.$args['label'].'</a>';}
   public function getFullTableName($name){return $this->prefix.$name;}
   public function parseChunk($name,$data,$start,$end){$html=file_get_contents($this->root.'/cms-src/chunks/'.$name.'.tpl');foreach($data as $k=>$v)$html=str_replace($start.$k.$end,$v,$html);return $html;}
  };
@@ -39,6 +40,7 @@ try {
  $check(str_contains($html,'42<span class="metric-sign">+</span>'),'Statistic edits not rendered');
  $check(substr_count($html,'class="data metric-l flex"')===3&&!str_contains($html,'[+'),'Incomplete block');
  $check(str_contains($html,'/assets/img/hero.webp'),'Image missing');
+ $check(!str_contains($html,'[!')&&str_contains($html,'href="/projects.pdf"'),'Download snippet leaked into output');
  $check(str_contains($html,'<span class="metric-sign">&gt;</span>15 000 т'),'Leading greater sign missing');
  $check(str_contains($html,'id="hero-title">Home fixture</h1>'),'Heading not copied from home');
  $modx->config['site_start']=1;$check($render($modx,$d->root)==='','Resource from another parent accepted');
