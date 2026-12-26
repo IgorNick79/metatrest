@@ -1,6 +1,6 @@
 <li class="build-card [+build_class+] grid">
           <div class="build-card-media">
-            <img src="/assets/img/[+build_class+].webp" alt="">
+            [+build_image_html+]
           </div>
           <div class="build-card-content flex flex-column">
             <div class="build-card-heading flex flex-column align-start flex-grow">
