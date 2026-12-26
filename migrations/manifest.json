@@ -40,5 +40,10 @@
     "dependencies": [
       "006-resource-content-data.php"
     ]
+  },
+  {
+    "id": "007_svg_schemes",
+    "file": "007_svg_schemes.php",
+    "dependencies": []
   }
 ]
