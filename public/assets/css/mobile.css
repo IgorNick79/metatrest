@@ -319,7 +319,6 @@
   .catalog-page .project-tags { gap: 8px; }
   .catalog-page .project-tags li { display: flex; align-items: center; min-height: 24px; }
   .catalog-page .catalog-project-info > .button { width: 100%; --button-size: 40px; --button-padding: 16px; }
-  .catalog-page .catalog-project:first-child { --catalog-detail-size: 16px; }
 
   /* Services retain their desktop DOM order; the single-column grid stacks it naturally. */
   .catalog-page .catalog-services { display: grid; gap: 32px; padding-bottom: 32px; }

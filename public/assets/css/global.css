@@ -903,6 +903,7 @@ button, .button { cursor: pointer; }
 .project-meta .icon { width: var(--project-meta-icon); height: var(--project-meta-icon); }
 .project-tags { gap: 8px; flex-wrap: wrap; margin-top: var(--catalog-project-text-gap); }
 .project-tags li { background: var(--brand); }
+.catalog-page .project-tags.label.tag { font-size: 14px; }
 .catalog-project-photos {
   min-width: 0;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -910,7 +911,6 @@ button, .button { cursor: pointer; }
   padding-block: var(--catalog-photo-top);
 }
 .catalog-project-photos img { min-width: 0; height: var(--catalog-photo-height); border-radius: var(--catalog-photo-radius, 6px); }
-.catalog-project:first-child { --catalog-detail-size: var(--size-body-small); }
 .catalog-more {
   --button-size: var(--catalog-button-height);
   --button-padding: 16px;
