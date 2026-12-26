@@ -1,0 +1,660 @@
+[
+  {
+    "definition": {
+      "type": "image",
+      "name": "card_image",
+      "caption": "Основное изображение карточки",
+      "description": "Путь к изображению в assets. Используется также на главной.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": null,
+      "rank": "0",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Проекты",
+        "rank": "0"
+      },
+      {
+        "templatename": "Услуги",
+        "rank": "0"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "textarea",
+      "name": "faq_items",
+      "caption": "FAQ: вопросы и ответы",
+      "description": "Таблица вопросов и ответов. Порядок строк задаёт порядок вывода.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "0",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Minimal Template",
+        "rank": "0"
+      },
+      {
+        "templatename": "Главная",
+        "rank": "0"
+      },
+      {
+        "templatename": "Контакты",
+        "rank": "0"
+      },
+      {
+        "templatename": "Проект",
+        "rank": "0"
+      },
+      {
+        "templatename": "Проекты",
+        "rank": "0"
+      },
+      {
+        "templatename": "Склад",
+        "rank": "0"
+      },
+      {
+        "templatename": "Строительство",
+        "rank": "0"
+      },
+      {
+        "templatename": "Тендеры",
+        "rank": "0"
+      },
+      {
+        "templatename": "Услуга",
+        "rank": "0"
+      },
+      {
+        "templatename": "Услуги",
+        "rank": "0"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "textarea",
+      "name": "meta_description",
+      "caption": "Meta description",
+      "description": "Meta description",
+      "editor_type": "0",
+      "category": "1",
+      "locked": "0",
+      "elements": "",
+      "rank": "0",
+      "display": "",
+      "display_params": "",
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Главная",
+        "rank": "0"
+      },
+      {
+        "templatename": "Проекты",
+        "rank": "0"
+      },
+      {
+        "templatename": "Услуги",
+        "rank": "0"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "text",
+      "name": "meta_keywords",
+      "caption": "Meta keywords",
+      "description": "Meta keywords",
+      "editor_type": "0",
+      "category": "1",
+      "locked": "0",
+      "elements": "",
+      "rank": "0",
+      "display": "",
+      "display_params": "",
+      "default_text": "[*pagetitle*]"
+    },
+    "templates": []
+  },
+  {
+    "definition": {
+      "type": "checkbox",
+      "name": "meta_noindex",
+      "caption": "Allow page indexing",
+      "description": "Meta robots",
+      "editor_type": "0",
+      "category": "1",
+      "locked": "0",
+      "elements": "No==<meta name=\"robots\" content=\"noindex, nofollow\">",
+      "rank": "0",
+      "display": "",
+      "display_params": "",
+      "default_text": ""
+    },
+    "templates": []
+  },
+  {
+    "definition": {
+      "type": "text",
+      "name": "meta_robots",
+      "caption": "SEO Robots",
+      "description": "index, follow / noindex, nofollow",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": null,
+      "rank": "0",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Главная",
+        "rank": "0"
+      },
+      {
+        "templatename": "Проекты",
+        "rank": "0"
+      },
+      {
+        "templatename": "Услуги",
+        "rank": "0"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "text",
+      "name": "meta_title",
+      "caption": "Meta title",
+      "description": "Meta title",
+      "editor_type": "0",
+      "category": "1",
+      "locked": "0",
+      "elements": "",
+      "rank": "0",
+      "display": "",
+      "display_params": "",
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Главная",
+        "rank": "0"
+      },
+      {
+        "templatename": "Проекты",
+        "rank": "0"
+      },
+      {
+        "templatename": "Услуги",
+        "rank": "0"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "image",
+      "name": "object_image",
+      "caption": "Картинка",
+      "description": "Изображение объекта",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "0",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Minimal Template",
+        "rank": "0"
+      },
+      {
+        "templatename": "Главная",
+        "rank": "0"
+      },
+      {
+        "templatename": "Контакты",
+        "rank": "0"
+      },
+      {
+        "templatename": "Проект",
+        "rank": "0"
+      },
+      {
+        "templatename": "Проекты",
+        "rank": "0"
+      },
+      {
+        "templatename": "Склад",
+        "rank": "0"
+      },
+      {
+        "templatename": "Строительство",
+        "rank": "0"
+      },
+      {
+        "templatename": "Тендеры",
+        "rank": "0"
+      },
+      {
+        "templatename": "Услуга",
+        "rank": "0"
+      },
+      {
+        "templatename": "Услуги",
+        "rank": "0"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "image",
+      "name": "object_large_image",
+      "caption": "Большая картинка",
+      "description": "Изображение первого экрана страницы объекта",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "0",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Minimal Template",
+        "rank": "0"
+      },
+      {
+        "templatename": "Главная",
+        "rank": "0"
+      },
+      {
+        "templatename": "Контакты",
+        "rank": "0"
+      },
+      {
+        "templatename": "Проект",
+        "rank": "0"
+      },
+      {
+        "templatename": "Проекты",
+        "rank": "0"
+      },
+      {
+        "templatename": "Склад",
+        "rank": "0"
+      },
+      {
+        "templatename": "Строительство",
+        "rank": "0"
+      },
+      {
+        "templatename": "Тендеры",
+        "rank": "0"
+      },
+      {
+        "templatename": "Услуга",
+        "rank": "0"
+      },
+      {
+        "templatename": "Услуги",
+        "rank": "0"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "dropdown",
+      "name": "object_type",
+      "caption": "Тип объекта",
+      "description": "",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "Промышленные объекты||Коммерческие объекты",
+      "rank": "0",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Minimal Template",
+        "rank": "0"
+      },
+      {
+        "templatename": "Главная",
+        "rank": "0"
+      },
+      {
+        "templatename": "Контакты",
+        "rank": "0"
+      },
+      {
+        "templatename": "Проект",
+        "rank": "0"
+      },
+      {
+        "templatename": "Проекты",
+        "rank": "0"
+      },
+      {
+        "templatename": "Склад",
+        "rank": "0"
+      },
+      {
+        "templatename": "Строительство",
+        "rank": "0"
+      },
+      {
+        "templatename": "Тендеры",
+        "rank": "0"
+      },
+      {
+        "templatename": "Услуга",
+        "rank": "0"
+      },
+      {
+        "templatename": "Услуги",
+        "rank": "0"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "listbox-multiple",
+      "name": "object_works",
+      "caption": "Работы по вкладкам",
+      "description": "Выберите услуги для вкладок блока работ. Ctrl — выбор нескольких пунктов.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "@SELECT pagetitle, id FROM {{table_prefix}}site_content WHERE parent = {{services_id}} AND published = 1 AND deleted = 0 ORDER BY menuindex, id",
+      "rank": "0",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Minimal Template",
+        "rank": "0"
+      },
+      {
+        "templatename": "Главная",
+        "rank": "0"
+      },
+      {
+        "templatename": "Контакты",
+        "rank": "0"
+      },
+      {
+        "templatename": "Проект",
+        "rank": "0"
+      },
+      {
+        "templatename": "Проекты",
+        "rank": "0"
+      },
+      {
+        "templatename": "Склад",
+        "rank": "0"
+      },
+      {
+        "templatename": "Строительство",
+        "rank": "0"
+      },
+      {
+        "templatename": "Тендеры",
+        "rank": "0"
+      },
+      {
+        "templatename": "Услуга",
+        "rank": "0"
+      },
+      {
+        "templatename": "Услуги",
+        "rank": "0"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "textarea",
+      "name": "page_stages",
+      "caption": "Этапы работы",
+      "description": "Название, описание и картинка этапа",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "0",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Склад",
+        "rank": "0"
+      },
+      {
+        "templatename": "Услуга",
+        "rank": "0"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "textarea",
+      "name": "partners_items",
+      "caption": "Партнёры и клиенты",
+      "description": "Логотипы: assets/images/partners. Ссылка необязательна.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "0",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Главная",
+        "rank": "0"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "text",
+      "name": "project_customer",
+      "caption": "Заказчик проекта",
+      "description": "Необязательно.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": null,
+      "rank": "3",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Проекты",
+        "rank": "0"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "date",
+      "name": "project_end_date",
+      "caption": "Дата окончания",
+      "description": "Пустое значение — настоящее время",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "0",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Проект",
+        "rank": "0"
+      },
+      {
+        "templatename": "Проекты",
+        "rank": "0"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "textarea",
+      "name": "project_gallery",
+      "caption": "Дополнительные фото проекта",
+      "description": "Один путь к изображению на строку, без HTML.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": null,
+      "rank": "1",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Проекты",
+        "rank": "0"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "text",
+      "name": "project_location",
+      "caption": "Местоположение проекта",
+      "description": "",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": null,
+      "rank": "2",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Проект",
+        "rank": "0"
+      },
+      {
+        "templatename": "Проекты",
+        "rank": "0"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "text",
+      "name": "project_period",
+      "caption": "Период реализации",
+      "description": "Например: апрель — май 2025. Годы извлекаются автоматически.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": null,
+      "rank": "4",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Проект",
+        "rank": "0"
+      },
+      {
+        "templatename": "Проекты",
+        "rank": "0"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "date",
+      "name": "project_start_date",
+      "caption": "Дата начала",
+      "description": "Для периода проекта используется месяц и год",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": "",
+      "rank": "0",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Проект",
+        "rank": "0"
+      },
+      {
+        "templatename": "Проекты",
+        "rank": "0"
+      }
+    ]
+  },
+  {
+    "definition": {
+      "type": "textarea",
+      "name": "project_tags",
+      "caption": "Виды работ проекта",
+      "description": "Один тег на строку, без HTML.",
+      "editor_type": "0",
+      "category": "0",
+      "locked": "0",
+      "elements": null,
+      "rank": "5",
+      "display": "",
+      "display_params": null,
+      "default_text": ""
+    },
+    "templates": [
+      {
+        "templatename": "Проекты",
+        "rank": "0"
+      }
+    ]
+  }
+]

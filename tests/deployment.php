@@ -28,6 +28,29 @@ try {
     $migration($d,true);
     verify($before===$d->rows("SELECT * FROM {$testPrefix}site_tmplvars ORDER BY id"),'Repeat changed definitions');
     verify($bindings===$d->rows("SELECT * FROM {$testPrefix}site_tmplvar_templates ORDER BY tmplvarid,templateid"),'Repeat duplicated bindings');
+    // Current schema reconciliation also runs after migrations have been applied.
+    $values=$d->rows("SELECT * FROM {$testPrefix}site_tmplvar_contentvalues");
+    $content=$d->rows("SELECT * FROM {$testPrefix}site_content");
+    $partners=$d->uniqueId('site_tmplvars','name','partners_items');
+    $d->execute("DELETE FROM {$testPrefix}site_tmplvar_templates WHERE tmplvarid=?",[$partners]);
+    $d->execute("DELETE FROM {$testPrefix}site_tmplvars WHERE id=?",[$partners]);
+    $d->execute("UPDATE {$testPrefix}site_tmplvars SET type='textarea',caption='Drift',elements='Drift',default_text='Drift',display_params='Drift' WHERE id=87654");
+    $first=$d->rows("SELECT templateid FROM {$testPrefix}site_tmplvar_templates WHERE tmplvarid=87654 ORDER BY templateid")[0]['templateid'];
+    $d->execute("DELETE FROM {$testPrefix}site_tmplvar_templates WHERE tmplvarid=87654 AND templateid=?",[$first]);
+    $d->execute("UPDATE {$testPrefix}site_tmplvar_templates SET rank=543 WHERE tmplvarid=87654");
+    $drifted=$d->rows("SELECT * FROM {$testPrefix}site_tmplvars ORDER BY id");
+    verify(TVSchema::sync($d,false)===2,'Drift not detected');
+    verify($drifted===$d->rows("SELECT * FROM {$testPrefix}site_tmplvars ORDER BY id"),'TV dry run wrote changes');
+    verify(TVSchema::sync($d,true)===2,'TV repair not applied');
+    verify(TVSchema::sync($d,false)===0,'TV repair is not idempotent');
+    verify((int)$d->rows("SELECT COUNT(*) AS n FROM {$testPrefix}site_tmplvars")[0]['n']===20,'Missing TV not recreated');
+    verify($d->uniqueId('site_tmplvars','name','partners_items')!==null,'Partners TV missing');
+    $expected=json_decode(file_get_contents($d->root.'/cms-src/tvs.json'),true);
+    $definition=array_values(array_filter($expected,static fn($e)=>$e['definition']['name']==='object_image'))[0]['definition'];
+    $actual=$d->rows("SELECT * FROM {$testPrefix}site_tmplvars WHERE id=87654")[0];
+    foreach($definition as $field=>$value) verify((string)$actual[$field]===(string)$value,'Unrepaired TV setting '.$field);
+    verify($values===$d->rows("SELECT * FROM {$testPrefix}site_tmplvar_contentvalues"),'TV reconciliation changed resource values');
+    verify($content===$d->rows("SELECT * FROM {$testPrefix}site_content"),'TV reconciliation changed resources');
     $ledger=$testPrefix.'deployment_migrations';
     $d->db->query("CREATE TABLE `$ledger` (migration_id VARCHAR(190) PRIMARY KEY,checksum CHAR(64),status VARCHAR(20))");$created[]=$ledger;
     $d->execute("INSERT INTO `$ledger` VALUES ('001_tv_schema',?,'applied')",[str_repeat('0',64)]);
@@ -37,7 +60,7 @@ try {
     $d->execute("UPDATE `$ledger` SET checksum=?,status='failed'",[hash_final($ctx)]);
     try { $d->run(false); throw new RuntimeException('Failed migration accepted'); }
     catch(RuntimeException $e) { verify(str_contains($e->getMessage(),'Incomplete migration'),'Unexpected failure guard: '.$e->getMessage()); }
-    echo "PASS: dry run, missing TVs, different IDs, preserved content, idempotence, immutable history, failed migration guard.\n";
+    echo "PASS: dry run, missing TVs, configuration drift, bindings/ranks, different IDs, preserved content, idempotence, immutable history, failed migration guard.\n";
 } finally {
     foreach(array_reverse($created) as $table) {
         if(!str_starts_with($table,$testPrefix)) throw new RuntimeException('Unsafe fixture cleanup');
