@@ -3,3 +3,6 @@ cms-src/**/*.tpl -text
 # Preserve exported SVG bytes for deployment checksum validation on Windows/Linux.
 public/assets/img/warehouse/diagram.svg text eol=lf
 public/assets/img/warehouse/diagram-mobile.svg text eol=lf
+
+# PDFs contain byte offsets and must never undergo text line-ending conversion.
+*.pdf binary
