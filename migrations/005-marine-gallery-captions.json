@@ -1,0 +1,35 @@
+{
+  "alias": "marine-structures",
+  "photos": [
+    {
+      "image": "assets/images/projects/marine-structures/gallery-01.webp",
+      "sha256": "bbadb73d7e72bf192e2b32c96abff53001b2ff6cc261ad324648cce015224d90",
+      "previous": "Фото объекта 1",
+      "caption": "Общий вид объекта"
+    },
+    {
+      "image": "assets/images/projects/marine-structures/gallery-02.webp",
+      "sha256": "a90c62732e41bd2c4efe9d89ac9458ae5b8693b04f9036836eaa93506db2a6e0",
+      "previous": "Фото объекта 2",
+      "caption": "Погружение шпунта Л-5УМ 18м. 22м."
+    },
+    {
+      "image": "assets/images/projects/marine-structures/gallery-04.webp",
+      "sha256": "449686d06ec338d923d75591f4f29e3611171414becf60c5242d71ef76bb3fce",
+      "previous": "Фото объекта 4",
+      "caption": "Монтаж анкерных тяг с обратной засыпкой"
+    },
+    {
+      "image": "assets/images/projects/marine-structures/gallery-05.webp",
+      "sha256": "c5977063d6447d189b515fa1ff0b8e7a57aa48152e6e2d5692803a76e7dfd23c",
+      "previous": "Фото объекта 5",
+      "caption": "Погружение шпунта Л-5УМ 18м. 22м."
+    },
+    {
+      "image": "assets/images/projects/marine-structures/gallery-06.webp",
+      "sha256": "fab508d0bd5f217c36e4a3422892607e3db534a9792f54ad7e3ad659e82d1879",
+      "previous": "Фото объекта 6",
+      "caption": "Погружение шпунта 18м. 22м."
+    }
+  ]
+}

@@ -26,5 +26,12 @@
     "dependencies": [
       "004-marine-gallery-caption.json"
     ]
+  },
+  {
+    "id": "005_marine_gallery_captions",
+    "file": "005_marine_gallery_captions.php",
+    "dependencies": [
+      "005-marine-gallery-captions.json"
+    ]
   }
 ]
