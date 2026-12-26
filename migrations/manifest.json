@@ -12,5 +12,12 @@
     "dependencies": [
       "002-home-about.json"
     ]
+  },
+  {
+    "id": "003_home_hero",
+    "file": "003_home_hero.php",
+    "dependencies": [
+      "003-home-hero.json"
+    ]
   }
 ]

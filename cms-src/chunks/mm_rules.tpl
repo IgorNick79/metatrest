@@ -37,9 +37,10 @@ mm_ddMultipleFields('partners_items', '', '4', 'image,field,field', 'Логот�
 mm_moveFieldsToTab('partners_items', 'partners', '', '4');
 
 // Home About is edited entirely in one resource, independent of environment IDs.
-if (($content['alias'] ?? '') === 'home-about') {
+if (in_array($content['alias'] ?? '', ['home-about','home-hero'], true)) {
+    $homeBlockLabel=($content['alias']==='home-hero')?'Верхний блок':'Блок о компании';
     $aboutFields='pagetitle,longtitle,introtext,content,object_image,about_stat_1_value,about_stat_1_caption,about_stat_2_value,about_stat_2_caption,about_stat_3_value,about_stat_3_caption';
-    mm_createTab('Блок о компании', 'home_about', '', '', 'Заголовок, тексты, фотография и три показателя главной страницы. Значение можно вводить со знаком +.');
+    mm_createTab($homeBlockLabel, 'home_about', '', '', 'Заголовок, тексты, фотография и три показателя главной страницы. Значение можно вводить со знаком + в конце и > в начале.');
     mm_moveFieldsToTab($aboutFields, 'home_about');
     mm_renameField('pagetitle', 'Название блока');
     mm_renameField('longtitle', 'Крупный заголовок', '', '', 'Каждая новая строка станет переносом в заголовке.');
