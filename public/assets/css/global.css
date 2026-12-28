@@ -1306,8 +1306,8 @@ button, .button { cursor: pointer; }
 .contacts-messengers, .contacts-requisites { min-width: 0; padding: var(--contacts-tile-pad) var(--section-inset) var(--contacts-tile-bottom); }
 .contacts-requisites { border-left: 1px solid var(--line); }
 .contacts-messenger-list { margin-top: var(--contacts-gap); gap: var(--contacts-extra-gap); }
-.contacts-messenger-list li > span { gap: 8px; }
-.contacts-messenger-list .icon { width: var(--section-link-icon); height: var(--section-link-icon); }
+.contacts-messenger-list li > span, .contacts-messenger-list li > a { gap: 8px; }
+.contacts-messenger-list .icon { flex: none; width: var(--section-link-icon); height: var(--section-link-icon); }
 .contacts-requisite-text { color: var(--footer-muted); margin-top: var(--contacts-gap); }
 .contacts-download { margin-top: var(--contacts-extra-gap); width: max-content; min-width: min(var(--contacts-download-width),100%); max-width: 100%; }
 .contacts-request .request-intro-text { max-width: var(--request-intro-width); }

@@ -2,9 +2,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>[+pageTitle+]</title>
-  <link rel="stylesheet" href="/assets/css/global.css?v=2">
-  <link rel="stylesheet" href="/assets/css/adaptives.css?v=2">
-  <link rel="stylesheet" href="/assets/css/mobile.css?v=2">
+  <link rel="stylesheet" href="/assets/css/global.css?v=3">
+  <link rel="stylesheet" href="/assets/css/adaptives.css?v=3">
+  <link rel="stylesheet" href="/assets/css/mobile.css?v=3">
   <script src="/assets/js/main.js?v=2" defer></script>
 </head>
 <body class="[+bodyClass+]">
