@@ -1,4 +1,4 @@
-<head><base href="[(site_url)]">
+<head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>[+pageTitle+]</title>
