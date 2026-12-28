@@ -1047,7 +1047,10 @@ button, .button { cursor: pointer; }
 .case-share > span:first-child { color: #6b7280; }
 .case-share a, .case-share button { display: inline-flex; align-items: center; gap: 8px; text-decoration: underline; background: none; color: inherit; padding: 0; font: inherit; }
 .case-share img { width: 18px; height: 18px; }
-.case-copy-status { position: absolute; bottom: 0; right: var(--section-inset); }
+.case-copy-control { position: relative; display: inline-flex; }
+.case-copy-status { position: absolute; z-index: 2; bottom: calc(100% + 10px); left: 0; width: max-content; max-width: min(240px, calc(100vw - 32px)); padding: 8px 12px; border-radius: 4px; background: #020623; color: #fff; font-size: 14px; line-height: 1.4; text-decoration: none; pointer-events: none; box-shadow: 0 2px 8px rgb(0 0 0 / 15%); }
+.case-copy-status:empty { display: none; }
+.case-copy-status::after { content: ''; position: absolute; top: 100%; left: 24px; border: 6px solid transparent; border-top-color: #020623; }
 .case-gallery { background: white; color: #1a1d21; padding-bottom: var(--case-photo-bottom); }
 .case-gallery-title { padding: var(--case-gallery-top) var(--section-inset) var(--case-gallery-bottom); border-top: 1px solid #dbdbd6; }
 .case-gallery-track { gap: var(--case-photo-gap); padding: 0 var(--section-inset) var(--case-photo-bottom); overflow-x: auto; scrollbar-width: none; }

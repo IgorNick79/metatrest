@@ -429,6 +429,7 @@ if (casePage) {
   shareURL.hash = '';
   casePage.querySelector('[data-case-share="telegram"]').href = 'https://t.me/share/url?url=' + encodeURIComponent(shareURL.href) + '&text=' + encodeURIComponent(document.title);
   casePage.querySelector('[data-case-share="vk"]').href = 'https://vk.com/share.php?url=' + encodeURIComponent(shareURL.href);
+  let copyStatusTimer;
   casePage.querySelector('[data-case-copy]').addEventListener('click', async () => {
     const status = casePage.querySelector('.case-copy-status');
     try {
@@ -447,6 +448,8 @@ if (casePage) {
       }
       status.textContent = 'Ссылка скопирована';
     } catch { status.textContent = 'Скопируйте адрес из строки браузера'; }
+    clearTimeout(copyStatusTimer);
+    copyStatusTimer = setTimeout(() => { status.textContent = ''; }, 5000);
   });
 }
 // Warehouse service rows: all visible on desktop, one expanded row on mobile.
