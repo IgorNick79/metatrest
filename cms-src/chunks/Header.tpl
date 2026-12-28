@@ -11,7 +11,7 @@
   <!-- shared:header -->
   <header class="site-header wrap glass">
     <div class="header-inner flex align-center">
-      <a class="header-logo" href="/[~1~]"><img class="header-logo-desktop" src="/assets/svg/logo.svg" alt="МетаТрест"><img class="header-logo-mobile" src="/assets/svg/logo-mobile.svg" width="44" height="31.625" alt="МетаТрест"></a>
+      <a class="header-logo" href="/"><img class="header-logo-desktop" src="/assets/svg/logo.svg" alt="МетаТрест"><img class="header-logo-mobile" src="/assets/svg/logo-mobile.svg" width="44" height="31.625" alt="МетаТрест"></a>
       <div class="header-contacts flex flex-grow align-center nowrap">
         <a class="body large" href="tel:+79219119511">+7 (921) 911-95-11</a>
         <span class="label ui header-address">Санкт-Петербург, пр. Елизарова, д. 34</span>

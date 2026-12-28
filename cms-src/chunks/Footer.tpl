@@ -4,7 +4,7 @@
         <ul class="footer-links flex flex-column">[!DocLister? &parents=`16` &depth=`1` &display=`0` &orderBy=`menuindex ASC,id ASC` &prepare=`MetaTrestListingData` &tpl=`@CODE:<li class="flex"><span class="footer-index">1.[+iteration+]</span><a href="/[~[+id+]~]">[+safe_pagetitle+]</a></li>` !]</ul>
         <ul class="footer-links flex flex-column">[!DocLister? &parents=`3` &depth=`1` &display=`0` &orderBy=`menuindex ASC,id ASC` &prepare=`MetaTrestListingData` &tpl=`@CODE:<li class="flex"><span class="footer-index">2.[+iteration+]</span><a href="/[~[+id+]~]">[+safe_pagetitle+]</a></li>` !]</ul>
         <ul class="footer-links flex flex-column">
-          <li class="flex"><span class="footer-index" aria-hidden="true">3.1</span><a href="/[~1~]#about-title">О компании</a></li>
+          <li class="flex"><span class="footer-index" aria-hidden="true">3.1</span><a href="/#about-title">О компании</a></li>
           <li class="flex"><span class="footer-index" aria-hidden="true">3.2</span><a href="/[~2~]">Проекты</a></li>
           <li class="flex"><span class="footer-index" aria-hidden="true">3.3</span><a href="/[~21~]">Тендеры</a></li>
           <li class="flex"><span class="footer-index" aria-hidden="true">3.4</span><a href="/[~20~]">Контакты</a></li>

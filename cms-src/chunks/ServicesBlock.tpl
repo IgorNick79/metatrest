@@ -7,7 +7,7 @@
         <ol id="services-items" class="services-list grid">
           [+dl.wrap+]
         </ol>
-        <a class="services-media" id="service-preview" href="/[~[*id*]~]#" aria-label="Подробнее об услуге">
+        <a class="services-media" id="service-preview" href="#" aria-label="Подробнее об услуге">
           <img class="cover" src="/assets/img/services-metal.webp" alt="Монтаж стальных металлоконструкций">
           <span class="data service-preview-number" aria-hidden="true">01</span>
         </a>

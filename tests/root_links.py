@@ -28,6 +28,8 @@ class Links(HTMLParser):
                 continue
             if value and not value.startswith(('/', '#')) and not urlsplit(value).scheme:
                 errors.append((path, tag, name, value))
+            if value.startswith('//'):
+                errors.append((path, 'Unexpected double-slash URL', tag, name, value))
             if name == 'href' and value.startswith('/') and not value.startswith('//'):
                 target = urlsplit(value).path
                 if target.startswith(('/assets/', '/manager/', '/includes/')):
