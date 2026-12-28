@@ -1,5 +1,5 @@
 /* Desktop reference modes. Intermediate widths retain the nearest smaller layout. */
-@media (width < 1760px) {
+@media (max-width: 1759.999px) {
   :root {
     --header-height: 80px;
     --logo-height: 28px;
@@ -30,7 +30,7 @@
   }
 }
 
-@media (width < 1440px) {
+@media (max-width: 1439.999px) {
   :root {
     --inset: 28px;
     --hero-panel-inset: 32px;
@@ -73,7 +73,7 @@
 
 
 /* Build types and services */
-@media (width < 1760px) {
+@media (max-width: 1759.999px) {
   :root {
     --size-section: 28px;
     --size-section-link: 12px;
@@ -105,7 +105,7 @@
   }
 }
 
-@media (width < 1440px) {
+@media (max-width: 1439.999px) {
   :root {
     --size-section: 20px;
     --size-section-link: 9px;
@@ -142,7 +142,7 @@
 
 
 /* Projects and partners */
-@media (width < 1760px) {
+@media (max-width: 1759.999px) {
   :root {
     --size-project: 40px;
     --size-caption: 14px;
@@ -169,7 +169,7 @@
   }
 }
 
-@media (width < 1440px) {
+@media (max-width: 1439.999px) {
   :root {
     --size-project: 32px;
     --size-caption: 12px;
@@ -197,7 +197,7 @@
 }
 
 /* About and Footer */
-@media (width < 1760px) {
+@media (max-width: 1759.999px) {
   :root {
     --size-lead: 48px;
     --size-body-medium: 16px;
@@ -228,7 +228,7 @@
   }
 }
 
-@media (width < 1440px) {
+@media (max-width: 1439.999px) {
   :root {
     --size-lead: 40px;
     --size-body-medium: 12px;
@@ -259,18 +259,18 @@
   }
 }
 
-@media (width < 1760px) {
+@media (max-width: 1759.999px) {
   .build-section { --build-thumb-width: 1157px; --build-thumb-height: 5px; }
   .header-nav .icon { width: 12px; height: 12px; }
   .site-header .button { margin-left: calc(var(--header-action-gap) - var(--header-gap)); }
 }
-@media (width < 1440px) {
+@media (max-width: 1439.999px) {
   .build-section { --build-thumb-width: 925px; --build-thumb-height: 4px; }
   .site-header .button { margin-left: calc(var(--header-action-gap) - var(--header-gap)); }
 }
 
 /* Intermediate desktop sizes. Values between the Figma reference widths are interpolated. */
-@media (1760px <= width < 1920px) {
+@media (min-width: 1760px) and (max-width: 1919.999px) {
   :root {
     --size-display: clamp(58px, calc(3.75vw - 8px), 64px);
     --size-body: clamp(18px, calc(1.25vw - 4px), 20px);
@@ -283,7 +283,7 @@
   }
 }
 
-@media (1440px <= width < 1600px) {
+@media (min-width: 1440px) and (max-width: 1599.999px) {
   :root {
     --size-display: clamp(46px, calc(3.75vw - 8px), 52px);
     --hero-panel-inset: 32px;
@@ -294,7 +294,7 @@
   .hero-actions .button { --button-padding: 16px; }
 }
 
-@media (1024px < width < 1280px) {
+@media (min-width: 1024.001px) and (max-width: 1279.999px) {
   :root {
     --header-height: 104px;
     --header-gap: 20px;
@@ -349,7 +349,7 @@
   }
 }
 /* Catalogue reference modes */
-@media (width < 1760px) {
+@media (max-width: 1759.999px) {
   .catalog-page {
     --size-page: 128px;
     --catalog-heading-height: 416px;
@@ -403,7 +403,7 @@
     --request-consent-height: 20px;
   }
 }
-@media (width < 1440px) {
+@media (max-width: 1439.999px) {
   .catalog-page {
     --size-page: 100px;
     --catalog-heading-height: 336px;
@@ -460,7 +460,7 @@
     --request-consent-height: 17px;
   }
 }
-@media (1024px < width < 1280px) {
+@media (min-width: 1024.001px) and (max-width: 1279.999px) {
   .catalog-project { grid-template-columns: minmax(0, 42%) minmax(0, 1fr); }
   .catalog-project-content { max-width: 100%; }
   .catalog-project-photos { gap: 12px; }
@@ -476,7 +476,7 @@
 }
 
 /* Project case: Figma 1600 and 1280 reference modes. */
-@media (1025px <= width < 1760px) {
+@media (min-width: 1025px) and (max-width: 1759.999px) {
   .case-page {
 
     --case-cover-height: 752px; --case-title-size: 60px; --case-headline-size: 40px;
@@ -494,7 +494,7 @@
 .case-detail summary img { width: 24px; height: 24px; }
 }
 
-@media (1025px <= width < 1440px) {
+@media (min-width: 1025px) and (max-width: 1439.999px) {
   .case-page {
 
     --case-cover-height: 600px; --case-title-size: 48px; --case-headline-size: 32px;
@@ -518,17 +518,17 @@
 .case-detail summary img { width: 20px; height: 20px; }
 }
 
-@media (1025px <= width < 1280px) {
+@media (min-width: 1025px) and (max-width: 1279.999px) {
   .case-page {
  --case-right: 56px; --case-meta-width: 300px;
   }
 .case-related-track { grid-template-columns: repeat(3,minmax(0,1fr)); }
 }
 
-@media (1025px <= width < 1760px) { .construction-page { --construction-section-height: 200px; --construction-section-bottom: 20px; } }
-@media (1025px <= width < 1440px) { .construction-page { --construction-section-height: 160px; --construction-section-bottom: 16px; } }
+@media (min-width: 1025px) and (max-width: 1759.999px) { .construction-page { --construction-section-height: 200px; --construction-section-bottom: 20px; } }
+@media (min-width: 1025px) and (max-width: 1439.999px) { .construction-page { --construction-section-height: 160px; --construction-section-bottom: 16px; } }
 /* Service detail: the three desktop modes are measured in Figma. */
-@media (1024px < width < 1760px) {
+@media (min-width: 1024.001px) and (max-width: 1759.999px) {
   .service-page {
     --size-page: 128px;
     --service-cover-height: 752px;
@@ -558,7 +558,7 @@
   }
   .service-projects { padding-bottom: 32px; }
 }
-@media (1024px < width < 1440px) {
+@media (min-width: 1024.001px) and (max-width: 1439.999px) {
   .service-page {
     --size-page: 100px;
     --service-cover-height: 600px;
@@ -591,14 +591,14 @@
   .service-breadcrumbs ol { gap: 12px; }
 }
 /* Below the 1280 reference, preserve readable columns instead of shrinking type. */
-@media (1024px < width < 1280px) {
+@media (min-width: 1024.001px) and (max-width: 1279.999px) {
   .service-page { --size-page: clamp(72px,7.8vw,100px); }
   .service-stages-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .service-production-lead { padding-right: 12%; }
   .service-copy-break { display: none; }
 }
 /* Construction detail: warehouses, Figma 1600 and 1280. */
-@media (1024px < width < 1760px) {
+@media (min-width: 1024.001px) and (max-width: 1759.999px) {
   .warehouse-page {
     --service-cover-height: 864px; --service-cover-panel: 434px;
     --warehouse-photo-height: 564px; --warehouse-photo-top: -46px;
@@ -615,7 +615,7 @@
   }
   .warehouse-related { padding-bottom: 32px; }
 }
-@media (1024px < width < 1440px) {
+@media (min-width: 1024.001px) and (max-width: 1439.999px) {
   .warehouse-page {
     --service-cover-height: 696px; --service-cover-panel: 340px;
     --warehouse-photo-height: 452px; --warehouse-photo-top: -36px;
@@ -636,7 +636,7 @@
   .warehouse-case-meta { top: 24px; }
   .warehouse-case-meta li { padding-block: 8px; }
 }
-@media (1024px < width < 1280px) {
+@media (min-width: 1024.001px) and (max-width: 1279.999px) {
   .warehouse-page { --warehouse-case-right: 32px; }
   .warehouse-factors { grid-template-columns: minmax(0,1fr); }
   .warehouse-factors li { padding: 20px; }
@@ -646,7 +646,7 @@
   .warehouse-case-info { padding-top: 20px; }
 }
 /* Contacts — 1600 / 1280 reference frames. */
-@media (1024px < width < 1760px) {
+@media (min-width: 1024.001px) and (max-width: 1759.999px) {
   .contacts-page {
     --contacts-panel-height: 800px; --contacts-intro-height: 280px;
     --contacts-intro-pad: 24px; --contacts-tile-pad: 32px;
@@ -658,7 +658,7 @@
   }
   .contacts-intro { gap: 12px; }
 }
-@media (1024px < width < 1440px) {
+@media (min-width: 1024.001px) and (max-width: 1439.999px) {
   .contacts-page {
     --contacts-panel-height: 640px; --contacts-intro-height: 224px;
     --contacts-intro-pad: 20px; --contacts-tile-pad: 24px;
@@ -669,7 +669,7 @@
     --contacts-extra-height: 204px; --contacts-extra-gap: 12px;
   }
 }
-@media (1024px < width < 1280px) {
+@media (min-width: 1024.001px) and (max-width: 1279.999px) {
   .contacts-page { --contacts-tile-pad: 20px; }
   .contacts-grid { grid-template-columns: minmax(0,1fr); }
   .contacts-panel { height: auto; min-height: var(--contacts-panel-height); }
@@ -681,7 +681,7 @@
   .contacts-tile .contacts-value { grid-column: 2; margin: 0; }
 }
 /* Tenders — confirmed 1600 and 1280 modes. */
-@media (1024px < width < 1760px) {
+@media (min-width: 1024.001px) and (max-width: 1759.999px) {
   .tenders-page {
     --service-heading-size: 40px; --service-item-size: 24px; --service-copy-size: 16px;
     --tender-lead-size: 18px; --tender-number-size: 18px;
@@ -692,7 +692,7 @@
     --process-height: 304px; --tender-request-height: 685px;
   }
 }
-@media (1024px < width < 1440px) {
+@media (min-width: 1024.001px) and (max-width: 1439.999px) {
   .tenders-page {
     --service-heading-size: 32px; --service-item-size: 18px; --service-copy-size: 12px;
     --tender-lead-size: 16px; --tender-number-size: 16px;
@@ -703,12 +703,12 @@
     --tender-request-height: 538px;
   }
 }
-@media (1024px < width < 1280px) {
+@media (min-width: 1024.001px) and (max-width: 1279.999px) {
   .tender-action { grid-template-columns: minmax(0,1fr); }
   .tender-action > .button { margin-left: 56px; }
 }
 /* Estimate dialog: Figma 1600 and 1280. */
-@media (1024px < width < 1760px) {
+@media (min-width: 1024.001px) and (max-width: 1759.999px) {
   .estimate-popup {
     --estimate-width: 730px; --estimate-height: 745px; --estimate-header-height: 115px;
     --estimate-title-size: 40px; --estimate-note-size: 16px; --estimate-upload-size: 18px;
@@ -723,7 +723,7 @@
   }
   .estimate-popup::backdrop { background-image: url('../svg/estimate/backdrop-1600.svg'); }
 }
-@media (1024px < width < 1440px) {
+@media (min-width: 1024.001px) and (max-width: 1439.999px) {
   .estimate-popup {
     --estimate-width: 620px; --estimate-height: 591px; --estimate-header-height: 92px;
     --estimate-title-size: 32px; --estimate-note-size: 12px; --estimate-upload-size: 16px;
@@ -739,11 +739,11 @@
   .estimate-popup::backdrop { background-image: url('../svg/estimate/backdrop-1280.svg'); }
 }
 
-@media (1024px < width < 1760px) {
+@media (min-width: 1024.001px) and (max-width: 1759.999px) {
   .case-lightbox { --gallery-x: 50px; --gallery-y: 32px; --gallery-pad: 32px; --gallery-header: 72px; --gallery-title: 28px; --gallery-caption: 20px; --gallery-caption-height: 72px; --gallery-close: 36px; --gallery-rail: 115px; --gallery-thumb: 72px; --gallery-thumb-pad: 32px; --gallery-arrow: 40px; --gallery-arrow-icon: 20px; --gallery-arrow-pad: 20px; }
   .case-lightbox::backdrop { background-image: url('../svg/estimate/backdrop-1600.svg'); }
 }
-@media (1024px < width < 1440px) {
+@media (min-width: 1024.001px) and (max-width: 1439.999px) {
   .case-lightbox { --gallery-x: 40px; --gallery-y: 24px; --gallery-pad: 24px; --gallery-header: 56px; --gallery-title: 24px; --gallery-caption: 16px; --gallery-caption-height: 62px; --gallery-close: 32px; --gallery-rail: 85px; --gallery-thumb: 56px; --gallery-thumb-pad: 24px; --gallery-arrow: 32px; --gallery-arrow-icon: 16px; --gallery-arrow-pad: 16px; }
   .case-lightbox::backdrop { background-image: url('../svg/estimate/backdrop-1280.svg'); }
   .gallery-popup-header [data-case-close] img { width: 12px; height: 12px; }

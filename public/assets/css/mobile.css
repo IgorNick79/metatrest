@@ -1,6 +1,6 @@
 /* Shared mobile foundation: Figma «Главная [375]», 14329:21914.
    The same layout reflows through 1024px; widths other than 375px are not separate Figma frames. */
-@media (width <= 1024px) {
+@media (max-width: 1024px) {
   .frontend-page {
     --gutter: 0px;
     --inset: 16px;
@@ -246,13 +246,13 @@
 }
 
 /* Below the 375px reference, reserve enough width for the unchanged 32px phone type. */
-@media (width <= 360px) {
+@media (max-width: 360px) {
   .frontend-page { --footer-up-width: 48px; }
 }
 
 /* Projects 14669:2 and Services 14612:631 — 375px reference.
    Intermediate mobile/tablet widths reflow this composition without inventing new type sizes. */
-@media (width <= 1024px) {
+@media (max-width: 1024px) {
   .catalog-page {
     --size-page: 48px;
     --size-filter: 16px;
@@ -352,7 +352,7 @@
 }
 
 /* Project case: Figma 375. Wider mobile/tablet widths reflow this composition. */
-@media (width <= 1024px) {
+@media (max-width: 1024px) {
   .case-page {
     --case-title-size: 48px; --case-headline-size: 32px; --case-intro-size: 18px;
     --case-question-size: 20px; --case-answer-size: 16px; --case-share-size: 18px;
@@ -399,9 +399,9 @@
   .case-related-track .project-arrow { width: 44px; }
 }
 
-@media (width <= 1024px) { .case-related-track .project-top { height: auto; min-height: 84px; } .case-related-track .project-years { width: 51px; } .case-related-track .project-years span { height: 12px; } }
+@media (max-width: 1024px) { .case-related-track .project-top { height: auto; min-height: 84px; } .case-related-track .project-years { width: 51px; } .case-related-track .project-years span { height: 12px; } }
 
-@media (width <= 1024px) {
+@media (max-width: 1024px) {
   .construction-page { --construction-section-height: 116px; --construction-section-bottom: 12px; }
   .construction-heading .construction-eyebrow { display: none; }
   .construction-card .catalog-service-photo { height: 280px; }
@@ -410,7 +410,7 @@
   .construction-card + .construction-card { margin-top: 24px; }
 }
 /* Service detail, Figma «Металлоконструкции [375]»; wider mobile/tablet flows naturally. */
-@media (width <= 1024px) {
+@media (max-width: 1024px) {
   .service-page {
     --size-page: 48px;
     --service-cover-height: 798px;
@@ -478,7 +478,7 @@
   .service-cta::before { background-size: 980px 560px; mask-image: none; }
 }
 /* Construction detail: «Склады и логистические комплексы [375]». */
-@media (width <= 1024px) {
+@media (max-width: 1024px) {
   .warehouse-page {
     --warehouse-lead-size: 18px; --warehouse-meta-size: 16px;
     --warehouse-faq-answer-size: 18px;
@@ -550,7 +550,7 @@
   .warehouse-related .project-card { flex: 0 0 300px; height: 420px; }
 }
 /* Contacts — Figma 375. Tablet widths reflow the same composition. */
-@media (width <= 1024px) {
+@media (max-width: 1024px) {
   .contacts-page {
     --contacts-heading-size: 32px; --contacts-item-size: 22px;
     --contacts-note-size: 18px; --contacts-value-size: 18px;
@@ -578,7 +578,7 @@
   .contacts-request .request-intro-text { max-width: none; }
 }
 /* Tenders — Figma «Тендеры [375]». */
-@media (width <= 1024px) {
+@media (max-width: 1024px) {
   .tenders-page {
     --service-heading-size: 32px; --service-item-size: 22px; --service-copy-size: 16px;
     --tender-lead-size: 18px; --tender-number-size: 20px;
@@ -603,7 +603,7 @@
   .tender-request-section .service-section-heading { height: 116px; min-height: 116px; padding-top: 0; }
 }
 /* Estimate popup: full-screen card, header stays visible while the form scrolls. */
-@media (width <= 1024px) {
+@media (max-width: 1024px) {
   .estimate-popup {
     --estimate-title-size: 32px; --estimate-note-size: 18px; --estimate-upload-size: 16px;
     --estimate-header-height: 163px; --estimate-close-size: 56px;
@@ -627,7 +627,7 @@
   .estimate-form .request-submit .button { --button-padding: 16px; }
 }
 
-@media (width <= 1024px) {
+@media (max-width: 1024px) {
   .case-lightbox { --gallery-x: 0px; --gallery-y: 0px; --gallery-pad: 16px; --gallery-header: 56px; --gallery-title: 22px; --gallery-caption: 16px; --gallery-close: 56px; --gallery-thumb: 48px; --gallery-thumb-pad: 12px; border-radius: 0; }
   .gallery-popup-header { gap: 16px; }
   .gallery-popup-count { display: block; white-space: nowrap; }

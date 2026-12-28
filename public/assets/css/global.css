@@ -1531,7 +1531,7 @@ html { scrollbar-gutter: stable; }
 .warehouse-faq-item.faq-expanded .warehouse-faq-minus { display: block; }
 @media (prefers-reduced-motion: reduce) { .faq-transition { transition: none; } }
 /* One shared divider below services, including the photo half. */
-@media (width > 1024px) {
+@media (min-width: 1024.001px) {
   .home-page .services-grid { box-shadow: none; }
   .home-page .services-list > :last-child { border-bottom: 0; }
   .home-page .projects-section { position: relative; }
@@ -1548,18 +1548,18 @@ html { scrollbar-gutter: stable; }
 .about-media { position: relative; overflow: hidden; }
 .about-media > img { position: absolute; width: 146.2329%; height: 125.098%; max-width: none; left: -26.8836%; top: -25.098%; object-fit: cover; }
 /* Construction categories render three related projects. */
-@media (width > 1024px) {
+@media (min-width: 1024.001px) {
   .warehouse-related .case-related-track { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 .about-stats .data.metric { display: flex; align-items: center; gap: 12px; font-size: var(--size-metric); line-height: .9; font-weight: 500; text-transform: uppercase; }
 .about-stats .mobile-stat-sign { color: var(--accent); }
 .about-stats .body.stat-caption { font-size: 12px; font-weight: 500; line-height: normal; letter-spacing: .06em; text-transform: uppercase; }
-@media (width > 1024px) {
+@media (min-width: 1024.001px) {
   .about-stats li { justify-content: center; gap: 12px; }
   .about-stats li:nth-child(2) { border-color: var(--line-subtle); }
 }
-@media (width <= 1024px) {
+@media (max-width: 1024px) {
   .frontend-page .about-stats .data.metric { gap: 8px; }
   .frontend-page .about-stats .mobile-stat-sign { margin-left: 0; }
   .frontend-page .about-stats .body.stat-caption { font-size: var(--size-caps); }
@@ -1578,14 +1578,14 @@ html { scrollbar-gutter: stable; }
 }
 
 /* Header optical alignment from the desktop Figma reference coordinates. */
-@media (width >= 1760px) {
+@media (min-width: 1760px) {
   .header-logo { position: relative; top: -2.5px; }
   .header-contacts > a { position: relative; top: -.5px; }
   .header-address { position: relative; top: -1.5px; }
   .header-inner > nav { position: relative; top: 1.5px; }
   .site-header .button { position: relative; top: 1px; }
 }
-@media (1280px <= width < 1440px) {
+@media (min-width: 1280px) and (max-width: 1439.999px) {
   .header-logo, .header-contacts { position: relative; top: -2px; }
   .site-header .button { position: relative; top: -1px; }
 }
@@ -1605,7 +1605,7 @@ html { scrollbar-gutter: stable; }
   padding: 0 var(--section-inset);
   margin-inline: var(--gutter);
 }
-@media (width <= 1024px) {
+@media (max-width: 1024px) {
   .legal-page main > .cms-breadcrumbs:first-child { min-height: 48px; }
   .legal-page .cms-breadcrumbs li:not(:nth-child(3)) { display: block; }
 }
@@ -1616,16 +1616,16 @@ html { scrollbar-gutter: stable; }
 .request-field :is(input, select, textarea):focus-visible { outline: none; box-shadow: none; }
 @media (prefers-reduced-motion: reduce) { .request-field { transition: none; } }
 /* Desktop photo ends above the viewport bottom; the panel keeps its overlap. */
-@media (width > 1024px) {
+@media (min-width: 1024.001px) {
   .home-page .hero-screen {
     --hero-viewport-clearance: 40px;
     min-height: min(56.25vw, 1080px, calc(100svh - var(--hero-viewport-clearance)));
   }
 }
-@media (1024px < width < 1760px) {
+@media (min-width: 1024.001px) and (max-width: 1759.999px) {
   .home-page .hero-screen { --hero-viewport-clearance: 24px; }
 }
-@media (1024px < width < 1440px) {
+@media (min-width: 1024.001px) and (max-width: 1439.999px) {
   .home-page .hero-screen { --hero-viewport-clearance: 16px; }
 }
 /* Text-only service descriptions and native project accordions. */
