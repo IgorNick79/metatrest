@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ru">{{Header? &pageTitle=`Контакты — МетаТрест` &bodyClass=`catalog-page contacts-page frontend-page`}}
 {{MobileMenu}}
-<main>{{Breadcrumbs}}
+<main>
   <div class="catalog-heading contacts-page-heading wrap flex align-end"><h1 class="display page">{{head}}</h1></div>
   <section class="contacts-panel wrap grid" aria-labelledby="contacts-address-title">
     <div class="contacts-map" role="img" aria-label="Карта: Санкт-Петербург, проспект Елизарова, дом 34"><img class="contacts-map-image" src="/assets/img/contacts/map.webp" alt="" fetchpriority="high"><span class="contacts-map-pin" aria-hidden="true"><img class="contacts-pin-shape" src="/assets/img/contacts/pin-shape.svg" alt=""><span class="contacts-pin-mark"><span><img src="/assets/img/contacts/pin-mark.svg" alt=""></span></span><img class="contacts-pin-shadow" src="/assets/img/contacts/pin-shadow.svg" alt=""></span></div>

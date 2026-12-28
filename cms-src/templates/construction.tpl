@@ -2,7 +2,7 @@
 <html lang="ru">
 {{Header? &pageTitle=`Строительство — МетаТрест` &bodyClass=`catalog-page construction-page frontend-page`}}
 {{MobileMenu}}
-<main>{{Breadcrumbs}}<div class="catalog-heading construction-heading wrap flex flex-column justify-end"><p class="label construction-eyebrow">Строительные работы для промышленных и коммерческих объектов</p><h1 class="display page">{{head}}</h1></div>[!MetaTrestConstructionGroups!]<section class="process-section wrap" aria-labelledby="process-title">
+<main><div class="catalog-heading construction-heading wrap flex flex-column justify-end"><p class="label construction-eyebrow">Строительные работы для промышленных и коммерческих объектов</p><h1 class="display page">{{head}}</h1></div>[!MetaTrestConstructionGroups!]<section class="process-section wrap" aria-labelledby="process-title">
   <div class="section-heading flex align-end"><h2 class="heading section" id="process-title">Как мы работаем</h2></div>
   <ol class="process-grid grid" tabindex="0" aria-label="Этапы работы">
     <li><span class="data process-number">01.</span><h3 class="heading service-name process-name">Заявка и исходные данные</h3><p class="body process-description">Получаем ТЗ, проект, ведомость объёмов, сроки и информацию об условиях площадки</p></li>

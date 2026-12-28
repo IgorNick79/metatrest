@@ -2,7 +2,7 @@
 <html lang="ru">
 {{Header? &pageTitle=`Услуги — МетаТрест` &bodyClass=`catalog-page services-page frontend-page`}}
   {{MobileMenu}}
-  <main>{{Breadcrumbs}}
+  <main>
 <div class="catalog-heading wrap flex align-end"><h1 class="display page">{{head}}</h1></div>
 <section class="catalog-services wrap" aria-label="Список услуг">
 [!DocLister? &parents=`3` &depth=`1` &display=`0` &orderBy=`menuindex ASC,id ASC` &tvList=`object_image` &prepare=`MetaTrestListingData` &tpl=`ServicesCatalogBody` !]

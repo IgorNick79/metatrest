@@ -2,7 +2,7 @@
 <html lang="ru">
 {{Header? &pageTitle=`Проекты — МетаТрест` &bodyClass=`catalog-page projects-page frontend-page`}}
   {{MobileMenu}}
-  <main>{{Breadcrumbs}}
+  <main>
 <div class="catalog-heading wrap flex align-end"><h1 class="display page">{{head}}</h1></div>
 <div class="project-filters wrap flex label filter" tabindex="0" aria-label="Фильтры проектов">
 <span class="project-filter is-current" aria-current="true">Все</span>
