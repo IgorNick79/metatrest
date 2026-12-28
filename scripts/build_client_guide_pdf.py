@@ -4,7 +4,7 @@ root=Path(__file__).resolve().parents[1]
 # Standard Python packages are preferred; local tooling cache is optional.
 if (root/'tmp/pdf-libs').is_dir():sys.path.insert(0,str(root/'tmp/pdf-libs'))
 from markdown_it import MarkdownIt
-from reportlab.platypus import BaseDocTemplate,PageTemplate,Frame,Paragraph,Spacer,PageBreak,Table,TableStyle,ListFlowable,ListItem,KeepTogether
+from reportlab.platypus import BaseDocTemplate,PageTemplate,Frame,Paragraph,Spacer,PageBreak,Table,TableStyle,ListFlowable,ListItem,KeepTogether,Image
 from reportlab.platypus.tableofcontents import TableOfContents
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib import colors
@@ -72,7 +72,16 @@ while i<len(tokens):
   level=int(t.tag[1:]);s=inline(tokens[i+1]);i+=3
   if level==1:continue
   story.append(Paragraph(s,styles['h2' if level==2 else 'h3']));continue
- if t.type=='paragraph_open':story.append(Paragraph(inline(tokens[i+1]),styles['body']));i+=3;continue
+ if t.type=='paragraph_open':
+  children=tokens[i+1].children or []
+  if len(children)==1 and children[0].type=='image':
+   image_path=(root/'docs'/children[0].attrGet('src')).resolve()
+   if not image_path.is_relative_to((root/'docs').resolve()):raise ValueError('Image outside docs')
+   img=Image(str(image_path));ratio=doc.width/img.imageWidth
+   img.drawWidth=doc.width;img.drawHeight=img.imageHeight*ratio
+   story.append(KeepTogether([img,Spacer(1,5),Paragraph(html.escape(children[0].content),styles['note'])]))
+  else:story.append(Paragraph(inline(tokens[i+1]),styles['body']))
+  i+=3;continue
  if t.type in ['bullet_list_open','ordered_list_open']:
   ordered=t.type=='ordered_list_open';end=t.type.replace('open','close');depth=1;items=[];j=i+1;current=[]
   while j<len(tokens):
