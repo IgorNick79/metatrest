@@ -4,7 +4,6 @@ function metatrestSendMail(string $text,string $replyTo='',?array $attachment=nu
  define('MODX_API_MODE',true);
  define('MODX_BASE_PATH',dirname(__DIR__).'/');
  define('MODX_BASE_URL','/');
- define('MODX_SITE_URL','https://metatrest.local/');
  global $modx, $dbase, $database_user, $database_password, $database_connection_charset, $database_server, $database_type, $table_prefix, $database_connection_method;
  require_once MODX_BASE_PATH.'index.php';
  global $modx;
@@ -20,8 +19,9 @@ function metatrestSendMail(string $text,string $replyTo='',?array $attachment=nu
    $mail->isSMTP();$mail->Host=$host;$mail->Port=$port;$mail->SMTPAuth=true;$mail->Username=$login;$mail->Password=$settings['smtp_password']??'';
    $mail->SMTPSecure=$port===465?'ssl':'tls';
   }else $mail->isMail();
-  $from=filter_var($login,FILTER_VALIDATE_EMAIL)?$login:'no-reply@metatrest.ru';
-  $recipient=trim($settings['recipient']??'inikanorov@gmail.com');if(!filter_var($recipient,FILTER_VALIDATE_EMAIL)){error_log('MetaTrest: invalid recipient');return false;}
+  $from=$login;
+  if(!filter_var($from,FILTER_VALIDATE_EMAIL)){error_log('MetaTrest: sender email is not configured');return false;}
+  $recipient=trim($settings['recipient']??'');if(!filter_var($recipient,FILTER_VALIDATE_EMAIL)){error_log('MetaTrest: invalid recipient');return false;}
   $mail->setFrom($from,'МетаТрест');$mail->addAddress($recipient);
   if($replyTo!=='')$mail->addReplyTo($replyTo);
   $senderName=trim(preg_replace('/[\r\n]+/u',' ',strip_tags($senderName)));

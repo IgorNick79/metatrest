@@ -5,7 +5,7 @@
   <link rel="stylesheet" href="/assets/css/global.css?v=2">
   <link rel="stylesheet" href="/assets/css/adaptives.css?v=2">
   <link rel="stylesheet" href="/assets/css/mobile.css?v=2">
-  <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/js/main.js?v=2" defer></script>
 </head>
 <body class="[+bodyClass+]">
   <!-- shared:header -->

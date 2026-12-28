@@ -1,5 +1,5 @@
 <?php
-// Same-origin form endpoint. PHP mail() uses the server's configured sendmail.
+// Same-origin form endpoint. Mail transport is configured through ClientSettings.
 declare(strict_types=1);
 session_start(['cookie_httponly'=>true,'cookie_samesite'=>'Lax','cookie_secure'=>(!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS']!=='off')]);
 header('Content-Type: application/json; charset=utf-8'); header('Cache-Control: no-store');
@@ -25,18 +25,15 @@ if(!$parts||!in_array($parts['scheme']??'',['http','https'],true)||strcasecmp($p
  if(!$parts||strcasecmp($parts['host']??'',$requestHost)!==0)$page='Не определена';
 }
 $text.="IP: $ip\nДата и время: $when\nСтраница: $page\n";
-$boundary='mt'.bin2hex(random_bytes(16));$headers=['From: MetaTrest <no-reply@metatrest.ru>','MIME-Version: 1.0','Content-Type: multipart/mixed; boundary="'.$boundary.'"'];
-if($email!=='')$headers[]='Reply-To: '.$email;
-$body="--$boundary\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n".chunk_split(base64_encode($text));
 $f=$_FILES['attachment']??null;
 if($f&&($f['error']??UPLOAD_ERR_NO_FILE)!==UPLOAD_ERR_NO_FILE){
  if(!is_int($f['error'])||$f['error']!==UPLOAD_ERR_OK||$f['size']>20*1024*1024||!is_uploaded_file($f['tmp_name']))reply(422,'Не удалось принять файл. Лимит — 20 МБ.');
  $ext=strtolower(pathinfo($f['name'],PATHINFO_EXTENSION));$mime=(new finfo(FILEINFO_MIME_TYPE))->file($f['tmp_name']);
  $allowed=['pdf'=>['application/pdf'],'zip'=>['application/zip','application/x-zip-compressed'],'doc'=>['application/msword','application/x-ole-storage','application/CDFV2'],'xls'=>['application/vnd.ms-excel','application/x-ole-storage','application/CDFV2'],'docx'=>['application/zip','application/vnd.openxmlformats-officedocument.wordprocessingml.document'],'xlsx'=>['application/zip','application/vnd.openxmlformats-officedocument.spreadsheetml.sheet']];
  if(!isset($allowed[$ext])||!in_array($mime,$allowed[$ext],true))reply(422,'Допустимы PDF, DOC, DOCX, XLS, XLSX и ZIP.');
- $filename='attachment.'.$ext;$body.="--$boundary\r\nContent-Type: $mime\r\nContent-Disposition: attachment; filename=\"$filename\"\r\nContent-Transfer-Encoding: base64\r\n\r\n".chunk_split(base64_encode(file_get_contents($f['tmp_name'])));
+ $filename='attachment.'.$ext;
 }
-$body.="--$boundary--\r\n";$_SESSION['estimate_last']=time();
+$_SESSION['estimate_last']=time();
 session_write_close();
 require_once __DIR__.'/mail.php';
 $sent=metatrestSendMail($text,$email,isset($filename)?['path'=>$f['tmp_name'],'name'=>$filename]:null,$name);
