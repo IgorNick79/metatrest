@@ -1,4 +1,4 @@
-<a href="[~[+id+]~]" class="project-card flex flex-column justify-between">
+<a href="/[~[+id+]~]" class="project-card flex flex-column justify-between">
           [+project_image_html+]
           <header class="project-top glass flex">
             <div class="project-title flex align-center flex-grow">

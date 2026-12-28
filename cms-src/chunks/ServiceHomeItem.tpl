@@ -7,7 +7,7 @@
   <div class="service-details" id="service-details-[+id+]" hidden>
     <div class="service-detail-copy flex flex-column">
       <p class="body medium">[+card_description+]</p>
-      <a class="button button-outline label button-caption-md" href="[~3~]#service-[+id+]"><span class="button-text">Подробнее</span><span class="button-icon"><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#mobile-arrow"></use></svg></span></a>
+      <a class="button button-outline label button-caption-md" href="/[~3~]#service-[+id+]"><span class="button-text">Подробнее</span><span class="button-icon"><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#mobile-arrow"></use></svg></span></a>
     </div>
   </div>
 </li>

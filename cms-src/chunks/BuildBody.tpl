@@ -8,7 +8,7 @@
               <span class="build-tag label tag">[+build_type+]</span>
             </div>
             <div class="build-card-footer flex align-center justify-between label button-caption">
-              <a class="build-card-link" href="[~[+id+]~]">Подробнее об объектах</a>
+              <a class="build-card-link" href="/[~[+id+]~]">Подробнее об объектах</a>
               <span class="build-card-arrow flex align-center justify-center"><svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#arrow-link"></use></svg></span>
             </div>
           </div>
