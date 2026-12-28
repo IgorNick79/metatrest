@@ -29,7 +29,7 @@ final class TVSchema
                 if($tid===null) throw new RuntimeException('Missing template '.$template);
                 $rank=filter_var($binding['rank'],FILTER_VALIDATE_INT);
                 if($rank===false||$rank<0) throw new RuntimeException('Invalid binding rank: '.$name);
-                $found=$id===null?[]:$d->rows("SELECT rank FROM {$d->prefix}site_tmplvar_templates WHERE tmplvarid=? AND templateid=?",[$id,$tid]);
+                $found=$id===null?[]:$d->rows("SELECT `rank` FROM {$d->prefix}site_tmplvar_templates WHERE tmplvarid=? AND templateid=?",[$id,$tid]);
                 if(count($found)>1) throw new RuntimeException('Duplicate database binding: '.$name.' / '.$template);
                 if(!$found||(int)$found[0]['rank']!==$rank) $bindings[]=[$tid,$rank,(bool)$found,$template];
             }
@@ -49,8 +49,8 @@ final class TVSchema
                 $d->execute("UPDATE {$d->prefix}site_tmplvars SET ".implode(',',array_map(static fn($f)=>"`$f`=?",array_keys($changes))).' WHERE id=?',array_merge(array_values($changes),[$id]));
             }
             foreach($bindings as [$tid,$rank,$exists]) {
-                if($exists) $d->execute("UPDATE {$d->prefix}site_tmplvar_templates SET rank=? WHERE tmplvarid=? AND templateid=?",[$rank,$id,$tid]);
-                else $d->execute("INSERT INTO {$d->prefix}site_tmplvar_templates (tmplvarid,templateid,rank) VALUES (?,?,?)",[$id,$tid,$rank]);
+                if($exists) $d->execute("UPDATE {$d->prefix}site_tmplvar_templates SET `rank`=? WHERE tmplvarid=? AND templateid=?",[$rank,$id,$tid]);
+                else $d->execute("INSERT INTO {$d->prefix}site_tmplvar_templates (`tmplvarid`,`templateid`,`rank`) VALUES (?,?,?)",[$id,$tid,$rank]);
             }
         }
         echo count($plan)." TVs require configuration changes.\n";
