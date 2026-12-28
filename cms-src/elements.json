@@ -575,6 +575,13 @@
             "name": "HeroBlock",
             "file": "chunks/HeroBlock.tpl",
             "sha256": ""
+        },
+        {
+            "kind": "snippets",
+            "id": 0,
+            "name": "MetaTrestContactTelegram",
+            "file": "snippets/MetaTrestContactTelegram.php",
+            "sha256": "89fe648e127901d1daae390feb594e4a1b74c96828e75ffd093ad8ef84d9ef51"
         }
     ]
 }
