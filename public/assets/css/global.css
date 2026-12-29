@@ -1652,3 +1652,11 @@ html { scrollbar-gutter: stable; }
 @media (min-width: 1024.001px) {
   .header-logo { transform: translateY(-2px); }
 }
+
+.utility-main { padding-top: var(--header-height); min-height: 80vh; }
+.sitemap-tree > ul { margin: 0; padding-left: 24px; list-style: disc; }
+.sitemap-tree ul ul { margin: 12px 0 16px; padding-left: 28px; list-style: circle; }
+.sitemap-tree li { margin: 10px 0; padding-left: 4px; }
+.sitemap-tree > ul > li { margin-bottom: 20px; }
+.sitemap-tree a { text-underline-offset: 3px; }
+.sitemap-tree a:hover { color: var(--accent); }

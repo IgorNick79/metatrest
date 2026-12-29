@@ -14,7 +14,7 @@
           <li class="flex"><span class="footer-index" aria-hidden="true">4.1</span><a href="/privacy-policy/">Политика конфиденциальности</a></li>
           <li class="flex"><span class="footer-index" aria-hidden="true">4.2</span><a href="/personal-data-consent/">Согласие на обработку ПДн</a></li>
           <li class="flex"><span class="footer-index" aria-hidden="true">4.3</span><span>Оферта</span></li>
-          <li class="flex"><span class="footer-index" aria-hidden="true">4.4</span><span>Карта сайта</span></li>
+          <li class="flex"><span class="footer-index" aria-hidden="true">4.4</span><a href="/sitemap/">Карта сайта</a></li>
           <li class="flex"><span class="footer-index" aria-hidden="true">4.5</span><span>Сертификат СРО</span></li>
           <li class="flex"><span class="footer-index" aria-hidden="true">4.6</span><span>Допуски НАКС</span></li>
           <li class="flex"><span class="footer-index" aria-hidden="true">4.7</span><span>Страховка ответственности</span></li>
