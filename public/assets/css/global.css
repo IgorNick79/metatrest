@@ -1647,3 +1647,8 @@ html { scrollbar-gutter: stable; }
 .service-cover[data-service="service-4"] .service-cover-photo img { object-position: center top; }
 .service-cover[data-service="service-7"] .service-cover-photo img { object-position: 30% 20%; }
 .case-lightbox .gallery-active-image { object-fit: contain; }
+
+/* Optical alignment of the full logo; mobile mark retains its current position. */
+@media (min-width: 1024.001px) {
+  .header-logo { transform: translateY(-2px); }
+}
