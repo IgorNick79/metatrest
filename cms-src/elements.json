@@ -596,6 +596,13 @@
             "name": "MetaTrestSitemap",
             "file": "snippets/MetaTrestSitemap.php",
             "sha256": "f6da10314de8722e5c0245cc9432559788be61cb170a22d9ca2297c44d95f9b5"
+        },
+        {
+            "kind": "snippets",
+            "id": 0,
+            "name": "MetaTrestUtilityContent",
+            "file": "snippets/MetaTrestUtilityContent.php",
+            "sha256": "4f7ffda6d34d3c12f80a2593b902c1b2495d6e780cb71ef90fc5186422f35367"
         }
     ]
 }
