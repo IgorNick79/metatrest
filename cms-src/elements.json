@@ -582,6 +582,20 @@
             "name": "MetaTrestContactTelegram",
             "file": "snippets/MetaTrestContactTelegram.php",
             "sha256": "89fe648e127901d1daae390feb594e4a1b74c96828e75ffd093ad8ef84d9ef51"
+        },
+        {
+            "kind": "snippets",
+            "id": 0,
+            "name": "MetaTrestUtilityRobots",
+            "file": "snippets/MetaTrestUtilityRobots.php",
+            "sha256": "6a2f133dcedac29645e7773b00e8b7c7802a6fba2af2c35003dc32f0da416890"
+        },
+        {
+            "kind": "snippets",
+            "id": 0,
+            "name": "MetaTrestSitemap",
+            "file": "snippets/MetaTrestSitemap.php",
+            "sha256": "f6da10314de8722e5c0245cc9432559788be61cb170a22d9ca2297c44d95f9b5"
         }
     ]
 }
