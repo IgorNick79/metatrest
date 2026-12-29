@@ -3,7 +3,7 @@
 {{Header? &pageTitle=`[*pagetitle*] — МетаТрест` &bodyClass=`service-page frontend-page`}}
 {{MobileMenu}}
 <main>
-  <section class="service-cover wrap" aria-labelledby="service-title">
+  <section class="service-cover wrap" aria-labelledby="service-title" data-service="[*alias*]">
     <div class="service-cover-photo">[!MetaTrestObjectData!]</div>
     <div class="service-cover-content glass">
       <h1 class="display page" id="service-title">{{head}}</h1>

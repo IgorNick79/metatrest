@@ -52,5 +52,12 @@
     "dependencies": [
       "008-project-details.json"
     ]
+  },
+  {
+    "id": "009_client_content",
+    "file": "009_client_content.php",
+    "dependencies": [
+      "009-client-content.json"
+    ]
   }
 ]

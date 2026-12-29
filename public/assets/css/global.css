@@ -1642,3 +1642,8 @@ html { scrollbar-gutter: stable; }
 .project-filter { cursor: pointer; }
 .catalog-page .catalog-project[hidden] { display: none; }
 .project-filter-empty { padding: 24px var(--section-inset); }
+
+/* Preserve photo geometry and show complete gallery originals. */
+.service-cover[data-service="service-4"] .service-cover-photo img { object-position: center top; }
+.service-cover[data-service="service-7"] .service-cover-photo img { object-position: 30% 20%; }
+.case-lightbox .gallery-active-image { object-fit: contain; }
