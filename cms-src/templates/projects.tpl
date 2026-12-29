@@ -5,13 +5,12 @@
   <main>
 <div class="catalog-heading wrap flex align-end"><h1 class="display page">{{head}}</h1></div>
 <div class="project-filters wrap flex label filter" tabindex="0" aria-label="Фильтры проектов">
-<span class="project-filter is-current" aria-current="true">Все</span>
-<span class="project-filter">Металлоконструкции</span>
-<span class="project-filter">Шпунтовые работы</span>
-<span class="project-filter">Кровля</span>
-<span class="project-filter">КМД / Проектирование</span>
-<span class="project-filter">Монолитные работы</span>
-<span class="project-filter">Область применения<svg class="icon" aria-hidden="true"><use href="/assets/svg/sprite.svg#chevron"></use></svg></span>
+<button type="button" class="project-filter is-current" data-project-filter="all" aria-pressed="true">Все</button>
+<button type="button" class="project-filter" data-project-filter="metal" aria-pressed="false">Металлоконструкции</button>
+<button type="button" class="project-filter" data-project-filter="pile" aria-pressed="false">Шпунтовые работы</button>
+<button type="button" class="project-filter" data-project-filter="roof" aria-pressed="false">Кровля</button>
+<button type="button" class="project-filter" data-project-filter="design" aria-pressed="false">КМД / Проектирование</button>
+<button type="button" class="project-filter" data-project-filter="concrete" aria-pressed="false">Монолитные работы</button>
 </div>
 <section class="catalog-projects wrap" aria-label="Список проектов">
 [!DocLister? &parents=`35` &depth=`1` &display=`0` &orderBy=`menuindex ASC, id ASC` &tvList=`object_image,card_image,project_location,project_customer,project_tags,project_start_date,project_end_date` &prepare=`MetaTrestCatalogData` &tpl=`ProjectCatalogCard` !]
@@ -21,6 +20,7 @@
 
 
 </section>
+<p class="project-filter-empty wrap body" role="status" hidden>По выбранному виду работ проектов пока нет.</p>
 <!-- shared:request -->
 <section class="request-section wrap grid" aria-labelledby="request-title">
   <div class="request-intro flex flex-column">

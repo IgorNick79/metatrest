@@ -698,3 +698,26 @@ for (const item of document.querySelectorAll('.warehouse-faq-item')) {
     }
   });
 }
+// Project catalog filters use editable project tags; no navigation or page reload.
+const projectFilters = document.querySelector('.project-filters');
+if (projectFilters) {
+  const buttons = [...projectFilters.querySelectorAll('[data-project-filter]')];
+  const cards = [...document.querySelectorAll('.catalog-project')];
+  const empty = document.querySelector('.project-filter-empty');
+  const patterns = { metal: /металлоконструк/iu, pile: /шпунт/iu, roof: /кровл/iu, design: /кмд|проектир/iu, concrete: /монолит|бетон/iu };
+  for (const button of buttons) button.addEventListener('click', () => {
+    const kind = button.dataset.projectFilter;
+    for (const item of buttons) {
+      const active = item === button;
+      item.classList.toggle('is-current', active);
+      item.setAttribute('aria-pressed', String(active));
+    }
+    let visible = 0;
+    for (const card of cards) {
+      const matches = kind === 'all' || Boolean(patterns[kind]?.test(card.dataset.projectTags || ''));
+      card.hidden = !matches;
+      if (matches) visible++;
+    }
+    if (empty) empty.hidden = visible > 0;
+  });
+}

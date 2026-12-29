@@ -1,4 +1,4 @@
-<article class="catalog-project grid" id="project-[+id+]">
+<article class="catalog-project grid" id="project-[+id+]" data-project-tags="[+project_filter_tags+]">
   <div class="catalog-project-info flex flex-column justify-between align-start">
     <div class="catalog-project-content">
       <h2 class="heading project"><a href="/[~[+id+]~]">[+card_pagetitle+]</a></h2>

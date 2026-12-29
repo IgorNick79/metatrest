@@ -45,5 +45,12 @@
     "id": "007_svg_schemes",
     "file": "007_svg_schemes.php",
     "dependencies": []
+  },
+  {
+    "id": "008_project_details",
+    "file": "008_project_details.php",
+    "dependencies": [
+      "008-project-details.json"
+    ]
   }
 ]
