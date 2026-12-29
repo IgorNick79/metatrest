@@ -18,7 +18,7 @@
           <li class="flex"><span class="footer-index" aria-hidden="true">4.5</span><span>Сертификат СРО</span></li>
           <li class="flex"><span class="footer-index" aria-hidden="true">4.6</span><span>Допуски НАКС</span></li>
           <li class="flex"><span class="footer-index" aria-hidden="true">4.7</span><span>Страховка ответственности</span></li>
-          <li class="flex"><span class="footer-index" aria-hidden="true">4.8</span><span>Реквизиты</span></li>
+          <li class="flex"><span class="footer-index" aria-hidden="true">4.8</span>[!MetaTrestDownload? &kind=`requisites` &class=`footer-requisites-link` &label=`Реквизиты`!]</li>
         </ul>
       </nav>
       <button class="footer-up grid label caps caps-link" type="button">
