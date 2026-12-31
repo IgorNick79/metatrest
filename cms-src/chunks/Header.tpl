@@ -3,7 +3,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   [!MetaTrestUtilityRobots!]
   <title>[+pageTitle+]</title>
-  <link rel="stylesheet" href="/assets/css/global.css?v=14">
+  <link rel="stylesheet" href="/assets/css/global.css?v=15">
   <link rel="stylesheet" href="/assets/css/adaptives.css?v=11">
   <link rel="stylesheet" href="/assets/css/mobile.css?v=11">
   <script src="/assets/js/main.js?v=5" defer></script>

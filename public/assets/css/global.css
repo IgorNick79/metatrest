@@ -682,12 +682,15 @@ button, .button { cursor: pointer; }
 .partner-tile-swap img { grid-area: 1 / 1; }
 .partner-tile-swap .partner-color { opacity: 0; }
 @media (prefers-reduced-motion: no-preference) {
+  .partner-tile { transition: background-color 350ms ease; }
   .partner-tile-swap img { transition: opacity 350ms ease; }
 }
 @media (hover: hover) {
+  .partner-tile:hover { background-color: #F2F2F5; cursor: pointer; }
   .partner-tile-swap:hover img:first-child { opacity: 0; }
   .partner-tile-swap:hover .partner-color { opacity: 1; }
 }
+.partner-tile:focus-visible { background-color: #F2F2F5; }
 .partner-tile-swap:focus-visible img:first-child { opacity: 0; }
 .partner-tile-swap:focus-visible .partner-color { opacity: 1; }
 
