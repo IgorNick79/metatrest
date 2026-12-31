@@ -600,8 +600,9 @@ button, .button { cursor: pointer; }
 }
 .project-top, .project-bottom {
   position: relative;
-  background: var(--overlay-tint);
-  backdrop-filter: blur(60px);
+  background: rgb(2 6 35 / 6%);
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  backdrop-filter: blur(var(--glass-blur));
 }
 .project-bottom::after {
   content: '';
@@ -677,6 +678,18 @@ button, .button { cursor: pointer; }
 }
 
 
+
+.partner-tile-swap img { grid-area: 1 / 1; }
+.partner-tile-swap .partner-color { opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .partner-tile-swap img { transition: opacity 350ms ease; }
+}
+@media (hover: hover) {
+  .partner-tile-swap:hover img:first-child { opacity: 0; }
+  .partner-tile-swap:hover .partner-color { opacity: 1; }
+}
+.partner-tile-swap:focus-visible img:first-child { opacity: 0; }
+.partner-tile-swap:focus-visible .partner-color { opacity: 1; }
 
 /* 16. About */
 .about-grid {
@@ -1252,11 +1265,12 @@ button, .button { cursor: pointer; }
 .warehouse-requirements-intro h3 { max-width: 469px; }
 .warehouse-requirements-intro p { margin-top: 12px; }
 .warehouse-requirements-list { border-left: 1px solid var(--line); }
-.warehouse-requirements-list li { min-height: var(--warehouse-requirement-height); align-items: center; padding: var(--warehouse-requirement-pad) var(--section-inset); gap: var(--warehouse-requirement-gap); }
+.warehouse-requirements-list li { min-height: var(--warehouse-requirement-height); align-items: baseline; padding: var(--warehouse-requirement-pad) var(--section-inset); gap: var(--warehouse-requirement-gap); }
 .warehouse-requirements-list li + li { border-top: 1px solid var(--line); }
-.warehouse-requirement-index { flex: 0 0 40px; color: var(--accent); align-self: start; }
+.warehouse-requirement-index { flex: 0 0 40px; color: var(--accent); align-self: baseline; }
 .warehouse-requirements-list .body { margin-top: var(--service-text-pair-gap); color: var(--footer-muted); }
-.warehouse-process .process-grid { background: linear-gradient(var(--page) 50%,var(--brand) 118.46%); }
+.warehouse-process { background: linear-gradient(var(--page) 50%, var(--brand)); }
+.warehouse-process .process-note { background: transparent; }
 .warehouse-process .process-grid .body { margin-top: var(--service-copy-gap); color: var(--footer-muted); }
 .warehouse-faq-item { box-shadow: inset 0 -1px var(--line-subtle); }
 .warehouse-faq-item summary { cursor: pointer; list-style: none; box-shadow: none; }
@@ -1594,7 +1608,7 @@ html { scrollbar-gutter: stable; }
 .build-card-footer, .build-card-arrow { transition: background-color 250ms ease, color 250ms ease, border-color 250ms ease; }
 @media (hover: hover) {
   .build-card:hover .build-card-footer,
-  .build-card:hover .build-card-arrow { background-color: #fff; color: var(--page); border-color: var(--page); }
+  .build-card:hover .build-card-arrow { background-color: #fff; color: var(--page); border-color: transparent; }
   .build-card:hover .build-card-link { color: var(--page); }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -1659,3 +1673,24 @@ html { scrollbar-gutter: stable; }
 .sitemap-tree > ul > li { margin-bottom: 20px; }
 .sitemap-tree a { text-underline-offset: 3px; }
 .sitemap-tree a:hover { color: var(--accent); }
+
+.footer-socials a { display: inline-flex; align-items: center; gap: 8px; }
+.footer-socials .icon { width: 16px; height: 16px; }
+.footer-location .icon { opacity: .6; }
+@media (min-width: 1024.001px) {
+  .footer-contact-details { display: flex; align-items: center; flex-wrap: wrap; }
+  .footer-contact-separator { display: inline-block; color: currentColor; }
+  .warehouse-context-intro, .warehouse-factors {
+    background: rgb(2 6 35 / 8%);
+    -webkit-backdrop-filter: blur(var(--glass-blur));
+    backdrop-filter: blur(var(--glass-blur));
+    box-shadow: inset -1px 0 var(--line-overlay);
+  }
+}
+.construction-card .catalog-more .button-icon .icon,
+.warehouse-page .button-small.button-inverse .button-icon .icon { width: 12px; height: 12px; }
+.projects-page .project-filter-empty[hidden] + .request-section { border-top: 0; }
+.estimate-form .question-field { height: auto; gap: 8px; }
+.question-field textarea { width: 100%; padding: 0; background: transparent; border: 0; resize: vertical; }
+.question-field:focus-within { border-color: var(--accent); box-shadow: inset 0 -1px var(--accent); }
+.question-field textarea:focus { outline: none; }

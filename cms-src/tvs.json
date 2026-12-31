@@ -470,7 +470,7 @@
       "type": "textarea",
       "name": "partners_items",
       "caption": "Партнёры и клиенты",
-      "description": "Логотипы: assets/images/partners. Ссылка необязательна.",
+      "description": "Выберите логотипы из assets/images/partners. Цветное лого по наведению и ссылку можно оставить пустыми.",
       "editor_type": "0",
       "category": "0",
       "locked": "0",

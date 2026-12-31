@@ -51,7 +51,7 @@ if($currentContentTemplate==='Склад') {
 }
 
 mm_createTab('Партнёры', 'partners', '', '4', '', '');
-mm_ddMultipleFields('partners_items', '', '4', 'image,field,field', 'Логотип,Ссылка,Название', '250,350,250', '||', '::');
+mm_ddMultipleFields('partners_items', '', '4', 'image,field,field,image', 'Логотип (ЧБ),Ссылка,Название,Лого по наведению', '220,250,200,220', '||', '::');
 mm_moveFieldsToTab('partners_items', 'partners', '', '4');
 
 // Home About is edited entirely in one resource, independent of environment IDs.

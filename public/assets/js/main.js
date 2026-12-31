@@ -195,11 +195,35 @@ if (estimatePopup) {
   success.innerHTML = '<h2 class="heading estimate-title" tabindex="-1">Заявка отправлена</h2><p class="body large">Спасибо за обращение! Мы свяжемся с вами по указанным контактам.</p>';
   estimateForm.after(success);
 
+  const question = estimateForm.elements.question;
+  const questionLabels = [
+    ['#estimate-title', 'Задать вопрос'],
+    ['#estimate-description', 'Оставьте контакты и напишите вопрос. Мы свяжемся с вами.'],
+    ['[type="submit"] .button-text', 'Отправить вопрос'],
+    ['.estimate-success h2', 'Вопрос отправлен']
+  ].map(([selector, label]) => {
+    const node = estimatePopup.querySelector(selector);
+    return { node, label, original: node.textContent };
+  });
+  const setQuestionMode = active => {
+    question.disabled = !active;
+    question.closest('label').hidden = !active;
+    for (const name of ['comment', 'work', 'object', 'attachment']) {
+      estimateForm.querySelectorAll('[name="' + name + '"]').forEach(input => {
+        input.closest('label').hidden = active;
+        input.disabled = active;
+      });
+    }
+    syncEstimateFields();
+    for (const entry of questionLabels) entry.node.textContent = active ? entry.label : entry.original;
+    estimateForm.setAttribute('aria-label', active ? 'Задать вопрос' : 'Запрос расчёта');
+    estimatePopup.querySelector('[data-estimate-close]').setAttribute('aria-label', 'Закрыть');
+  };
   let estimateOpener = null;
   let backdropPress = false;
   const syncEstimateFields = () => {
-    estimatePopup.querySelectorAll('[data-estimate-desktop]').forEach(field => { field.disabled = mobileLayout.matches; });
-    estimatePopup.querySelectorAll('[data-estimate-mobile]').forEach(field => { field.disabled = !mobileLayout.matches; });
+    estimatePopup.querySelectorAll('[data-estimate-desktop]').forEach(field => { field.disabled = mobileLayout.matches || (!question.disabled && field.name === 'object'); });
+    estimatePopup.querySelectorAll('[data-estimate-mobile]').forEach(field => { field.disabled = !mobileLayout.matches || !question.disabled; });
     estimatePopup.querySelector('[data-estimate-name]').placeholder = mobileLayout.matches ? 'Как к вам обращаться' : 'Фамилия, имя';
   };
   syncEstimateFields();
@@ -209,6 +233,7 @@ if (estimatePopup) {
     if (!opener || estimatePopup.open) return;
     event.preventDefault();
     estimateOpener = opener;
+    setQuestionMode(opener.hasAttribute('data-question'));
     success.hidden = true;
     estimateForm.hidden = false;
     estimatePopup.classList.remove('estimate-sent');
@@ -245,6 +270,10 @@ if (estimatePopup) {
   });
   estimateForm.addEventListener('submit', async event => {
     event.preventDefault();
+    if (!question.disabled && !question.value.trim()) {
+      question.focus();
+      return;
+    }
     const submit = estimateForm.querySelector('[type="submit"]');
     submit.disabled = true;
     estimateStatus.hidden = false;

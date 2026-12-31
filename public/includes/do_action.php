@@ -14,7 +14,11 @@ $name=field('name',200);$tel=field('tel',100);$email=field('email',254);$company
 if($name===''||strlen(preg_replace('/\D/','',$tel))<7||empty($_POST['consent']))reply(422,'Укажите имя, телефон и согласие на обработку данных.');
 if($email!==''&&!filter_var($email,FILTER_VALIDATE_EMAIL))reply(422,'Проверьте Email.');
 $text="Организация: $company\nИмя: $name\nТелефон: $tel\nEmail: $email\n";
-foreach(['object'=>'Объект','work'=>'Вид работ','comment'=>'Комментарий'] as $key=>$label)$text.=$label.': '.field($key)."\n";
+if (isset($_POST['question'])) {
+    $question = field('question');
+    if ($question === '') reply(422, 'Введите вопрос.');
+    $text .= "Вопрос: ".$question."\n";
+} else foreach(['object'=>'Объект','work'=>'Вид работ','comment'=>'Комментарий'] as $key=>$label)$text.=$label.': '.field($key)."\n";
 $ip=$_SERVER['REMOTE_ADDR']??'';
 $when=(new DateTimeImmutable('now',new DateTimeZone('Europe/Moscow')))->format('d.m.Y H:i:s').' (Москва, UTC+3)';
 $page=field('page_url',2000);$pageTitle=field('page_title',500);

@@ -1,1 +1,1 @@
-<ul class="mobile-menu-dynamic">[+wrap+]</ul>
+<ul class="mobile-menu-dynamic">[+wrap+]<li><a class="mobile-menu-row heading service-name" href="/[~21~]">Тендеры</a></li></ul>

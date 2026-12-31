@@ -1,1 +1,1 @@
-<ul class="header-nav flex align-center nowrap label ui">[+wrap+]</ul>
+<ul class="header-nav flex align-center nowrap label ui">[+wrap+]<li><a href="/[~21~]">Тендеры</a></li></ul>
